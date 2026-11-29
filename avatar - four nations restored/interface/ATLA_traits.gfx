@@ -1183,28 +1183,36 @@ spriteTypes = {
 
 	spriteType = {
 		name = "GFX_trait_focus_master_spiritual"
-		texturefile = "gfx/traits/avatar_focus_spiritual.dds"
+		texturefile = "gfx/traits/focus_master_spiritual.dds"
 		noOfFrames = 1
 		norefcount = yes
 		effectFile = "gfx/FX/buttonstate.lua"
 	}
 	spriteType = {
 		name = "GFX_trait_focus_master_political"
-		texturefile = "gfx/traits/avatar_focus_political.dds"
+		texturefile = "gfx/traits/focus_master_political.dds"
 		noOfFrames = 1
 		norefcount = yes
 		effectFile = "gfx/FX/buttonstate.lua"
 	}
 	spriteType = {
 		name = "GFX_trait_focus_master_wandering"
-		texturefile = "gfx/traits/avatar_focus_wandering.dds"
+		texturefile = "gfx/traits/focus_master_wandering.dds"
 		noOfFrames = 1
 		norefcount = yes
 		effectFile = "gfx/FX/buttonstate.lua"
 	}
 	spriteType = {
 		name = "GFX_trait_focus_master_martial"
-		texturefile = "gfx/traits/avatar_focus_martial.dds"
+		texturefile = "gfx/traits/focus_master_martial.dds"
+		noOfFrames = 1
+		norefcount = yes
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+
+	spriteType = {
+		name = "GFX_trait_conqueror_mantle"
+		texturefile = "gfx/traits/warlord_of_chin.dds"
 		noOfFrames = 1
 		norefcount = yes
 		effectFile = "gfx/FX/buttonstate.lua"

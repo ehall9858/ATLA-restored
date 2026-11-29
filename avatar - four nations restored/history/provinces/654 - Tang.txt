@@ -12,9 +12,9 @@ b_tung = tribal
 
 # Misc
 culture = earth_islander
-religion = followers_of_kyoshi
-
+religion = earth_spirituality
 #History
+518.2.13 = { religion = followers_of_kyoshi }
 574.2.18 = { b_fan = temple }
 603.1.13 = { b_tung = castle }
 688.9.14 = { religion = earth_spirituality }

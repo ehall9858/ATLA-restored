@@ -14,10 +14,11 @@ b_yongji = castle
 
 # Misc
 culture = southern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 terrain = forest
 
 #History
+556.1.1 = { religion = way_of_chin }
 583.7.8 = { b_hexi = temple }
 583.7.8 = { religion = earth_spirituality }
 602.5.16 = { b_kutobao = city }

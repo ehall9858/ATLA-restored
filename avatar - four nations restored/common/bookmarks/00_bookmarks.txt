@@ -1,3 +1,143 @@
+bm_yangchen = {
+	name = "BM_YANGCHEN"
+	desc = "BM_BM_YANGCHEN_DESC"
+	date = 440.1.1
+
+	era = yes
+	picture = GFX_pick_era_image_1
+
+	# Important Characters: Yangchen
+	selectable_character = {
+		id = 39 # Yangchen
+		age = 25
+		name = ERA_CHAR_NAME_39
+		title = d_avatar
+		title_name = d_avatar
+
+		character = {
+			dna = "00000000000"
+			properties = "00000000000000"
+			female = yes
+			religion = "air_spirituality"
+			culture = "customPortrait_aang"
+			government = avatar_team_government
+			dynasty = 1159
+		}
+	}
+
+	selectable_character = {
+		id = 700000
+		age = 20
+		name = ERA_CHAR_NAME_700000
+		title = e_fire_nation
+		title_name = e_fire_nation
+		character = {
+			dna = "rnbpmaoyxeq"
+			properties = "si00jb00000000"
+			religion = "fire_spirituality"
+			culture = "fire_islander"
+			government = fire_feudal_government
+			dynasty = 7
+		}
+
+	}
+
+	selectable_character = {
+		id = 700107
+		age = 25
+		name = ERA_CHAR_NAME_700107
+		title = d_yonaguni
+		title_name = d_yonaguni
+		character = {
+			dna = "blbgzhdpqax"
+			properties = "fijad000000000"
+			religion = "pirate_faith"
+			culture = "southern_water_culture"
+			government = pirate_cartel
+			dynasty = 7200
+		}
+
+	}
+
+	selectable_character = {
+		id = 241
+		age = 31
+		name = ERA_CHAR_NAME_241
+		title = k_earth_kingdom
+		title_name = k_earth_kingdom
+		character = {
+			dna = "0000a000d01"
+			properties = "0f0bj000000000"
+			religion = "earth_monarchism"
+			culture = "ba_sing_se_culture"
+			government = chinese_imperial_government
+			dynasty = 1366
+		}
+
+	}
+
+	selectable_character = {
+		id = 650000
+		age = 33
+		name = ERA_CHAR_NAME_650000
+		title = k_dahexi
+		title_name = k_dahexi
+		character = {
+			dna = "000000d0002"
+			properties = "ei0ace00000000"
+			religion = "earth_spirituality"
+			culture = "southern_earth_culture"
+			government = merchant_republic_government
+			dynasty = 7103
+		}
+
+	}
+
+	selectable_character = {
+		id = 700100
+		age = 35
+		name = ERA_CHAR_NAME_700100
+		title = k_sha_hai
+		title_name = k_sha_hai
+		character = {
+			dna = "00a000f0003"
+			properties = "0f0b0000000000"
+			female = yes
+			religion = "children_of_si_wong"
+			culture = "sandbender_culture"
+			government = desert_tribal_government
+			dynasty = 1193
+		}
+
+	}
+
+}
+
+bm_reign_of_chin = {
+	name = "BM_REIGN_OF_CHIN"
+	desc = "BM_BM_REIGN_OF_CHIN_DESC"
+	date = 555.1.1
+
+	era = no
+
+	# Important Characters: Chin, Avatar Kyoshi, Earth King, Firelord Zoryu, Northern Water Chief
+	selectable_character = {
+		id = 40 # Chin
+	}
+	selectable_character = {
+		id = 34 # Avatar Kyoshi
+	}
+	selectable_character = {
+		id = 35 # Earth King
+	}
+	selectable_character = {
+		id = 52018 # Firelord Zoryu
+	}
+	selectable_character = {
+		id = 5082 # Northern Water Chief
+	}
+}
+
 bm_fall_of_chin = {
 	name = "BM_CHIN"
 	desc = "BM_BM_CHIN_DESC"

@@ -57,6 +57,8 @@ modernism_DESC;In the past, the people have called for, or even worshipped, the 
 equalism;Equalism;;;;;;;;;;;;x
 equalism_DESC;Very rapidly, a cult of personality formed around the revolutionary leader known as Amon, a man who claims to speak for them and bear their gifts, all for the purpose of his divine mission to cleanse the world of benders.;;;;;;;;;;;;x
 pirate_faith;Tagaka's Legacy;;;;;;;;;;;;x
+pirates_code;The Pirate's Code;;;;;;;;;;;;x
+pirates_code_DESC;The Pirate's Code is the law of the free seas, sworn by the captains of the Fifth Nation when their fleets ruled from the polar ice to the eastern isles. Before Tagaka, the pirates were not scattered raiders but a power in their own right: a confederation of cartels bound by the Code, by the spirits of wind and wave, and by the promise that no captain would bow to a king. Their gods are the spirits of the sea, their scripture is the Code, and their creed is that the free are never prey.;;;;;;;;;;;;x
 pirate_faith_DESC;Piracy has long been a plague to maritime trade, especially in times of conflict, where those few equipped to stop it have been too preoccupied. Pirates are simply driven to plunder the trade of the oceans, though these days they prefer the term "high risk traders".;;;;;;;;;;;;x
 barbarism;Barbarism;;;;;;;;;;;;x
 barbarism_DESC;There are the many tribes which hail from the harsh mountains of the Northern Earth Kingdom. Surviving the fierce conditions of the wilderness has made these people hardy, but also made them bitter. Generations long feuds have created an unreasonable dislike for outsiders, as has it created a burning hatred for the Waterbenders further northward.;;;;;;;;;;;;x
@@ -187,3 +189,6 @@ fortune_telling_leader;The Great Seer;;;;;;;;;;;;
 fortune_telling_leader_desc;The followers of the Great Seer believe that the Seer is blessed with the ability to accurately predict future events.;;;;;;;;;;;;
 secretly_imperialism;Secret Imperialist;;;;;;;;;;;;x
 secretly_imperialism_desc;Despite saying otherwise, this character is still loyal to the old Imperialist ways, looking down n the lesser peoples and yearning for the restoration of the Fire Nation as it once was.;;;;;;;;;;;;x
+way_of_the_conqueror;Way of the Conqueror;;;;;;;;;;;;x
+way_of_the_conqueror_DESC;Before Chin, and after him, there were those who sought to bind the world by force. The Way of the Conqueror is the doctrine they share: that the strong rule, that the world is a prize, and that anyone can take what they can hold.;;;;;;;;;;;;x
+jasmine_spirituality_DESC;On the remote island of Jasmine Island, the golden jasmine flower is revered as a gift of the spirits. Its blossoms are brewed with tea in ceremonies of welcome, and every cup shared is held to bind guest and host to the same community. The faith honors the sea and the moon that guard the island, and teaches that the spirits bestow water, fire, and earth bending on the island's children as they see fit. Hospitality is sacred, and the Jasmine Keepers tend the flower, the tea, and the old shrines.;;;;;;;;;;;x

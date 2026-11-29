@@ -1,1 +1,239 @@
-#Reference default CK2 Spread & mimic for all religions & cultures in ATLA
+# Generic alternate-start spread for the Avatar world.
+# Base structure follows the vanilla/AGOT files, without their map- or
+# setting-specific culture, religion, region and province references.
+
+adjacencies = {
+	108 = 107 # Far Islands Crescent Island-Ichiban
+	107 = 106 # Far Islands Ichiban-Jang Hui
+	106 = 105 # Far Islands Jang Hui-Shu Jing
+	105 = 104 # Penghu Islands Shu Jing-Hiraa
+	104 = 103 # Penghu Islands Hiraa-Ninago
+	103 = 102 # Penghu Islands Ni'nago-Penghu
+	68 = 69 # Ember Sea Yonaga - Ember Island
+	68 = 70 # Ember Sea Yonaga - Jooshima
+	93 = 86 # Hono Sound North Hono - Yuya
+	94 = 85 # Hono Sound Odai - Samjosan
+	13 = 557 # Artic Ice Shelf Olikpok
+	13 = 556 # Artic Ice Shelf Olikpok
+	16 = 9 # North Moon Bay Niglitok - Taktok
+	20 = 23 # SouthWaterTribe
+	30 = 29 # SouthWaterTribe
+	37 = 668 # chonden-baingoin
+	162 = 163 # Alxa-Yinchuan
+	175 = 266 # SerpentPass
+	227 = 549 # West Earth Coast Wafangdian-Pakshi
+	606 = 59 # West Air Sea Legshey-Tuyuhum
+	597 = 58 # ZhangZhung
+	597 = 57 # ZhangZhung
+	253 = 254 # South Mo Ce Sea Senlin-Daishan
+	256 = 616 # Nagar Sea Jianghe-Baowei Islands
+	256 = 615 # Nagar Sea Jianghe-Tangchun
+	141 = 142 # Taizigou-Nan
+	65 = 61 # Dragon Sound Dragon Island- Fire Capital
+	647 = 648 # North Shiguai - Chiyuan Island
+	569 = 649 # xi longa - tong daiyuan
+	656 = 574 # tonh -bielak island
+	660 = 662 # resak - itakshir
+	40 = 666 # kalsang-sambhota
+	669 = 670 # west baingoin-palsang
+	37 = 671 # baingoin-palkyi
+	38 = 39 # sangria-lhari
+	33 = 673 # kangrinboqe-tsultrim
+	672 = 674 # tsewang-pema
+	32 = 676 # namtso-sangmo
+	34 = 679 # kangaroo-island-tselha
+	33 = 34 # kangaroo-kangrinboqe
+	57 = 595 # ladakh-shiyama within d_west_air_islands
+	21 = 676 # island culture link: Arctic island cluster
+	22 = 668 # island culture link: Northern Water Tribe islands
+	27 = 668 # island culture link: Qixak
+	60 = 57 # island culture link: Fire Nation archipelago
+	68 = 595 # island culture link: Ember Sea islands
+	73 = 57 # island culture link: Feixi
+	83 = 57 # island culture link: Ryutozan-Somonyama
+	85 = 34 # island culture link: Hono Sound islands
+	87 = 57 # island culture link: Burning Point
+	89 = 595 # island culture link: Tokida-Sakiyama-Shiroyama
+	105 = 254 # island culture link: Shu Jing
+	382 = 360 # island culture link: Penghu
+	384 = 360 # island culture link: Shei-Pa
+	575 = 385 # island culture link: Chwa-Hennauke
+	648 = 161 # island culture link: Chiyuan Island
+	649 = 359 # island culture link: Tong Daiyuan
+	658 = 360 # island culture link: Ayai
+	660 = 377 # island culture link: Resak-Itakshir
+	663 = 338 # island culture link: East Whaletail Island
+}
+
+culture_group_spread = {
+	factor = 1000
+
+	modifier = {
+		factor = 10
+		num_culture_provinces < 20
+	}
+	modifier = {
+		factor = 0.8
+		num_culture_provinces > 30
+	}
+	modifier = {
+		factor = 0.8
+		num_culture_provinces > 40
+	}
+	modifier = {
+		factor = 0.8
+		num_culture_provinces > 50
+	}
+}
+
+culture_spread = {
+	factor = 1000
+
+	modifier = {
+		factor = 10
+		num_culture_provinces < 3
+	}
+	modifier = {
+		factor = 0.8
+		num_culture_provinces > 5
+	}
+	modifier = {
+		factor = 0.8
+		num_culture_provinces > 10
+	}
+	modifier = {
+		factor = 0.8
+		num_culture_provinces > 15
+	}
+	modifier = {
+		factor = 0.8
+		num_culture_provinces > 20
+	}
+}
+
+religion_group_spawn = {
+	factor = 1000
+
+	modifier = {
+		factor = 0.001
+		any_religion_distance < 200
+	}
+	modifier = {
+		factor = 0.1
+		any_religion_distance < 350
+	}
+}
+
+religion_group_spread = {
+	factor = 1000
+
+	modifier = {
+		factor = 10
+		num_religion_provinces < 5
+	}
+	modifier = {
+		factor = 0.8
+		num_religion_provinces > 20
+	}
+	modifier = {
+		factor = 0.8
+		num_religion_provinces > 40
+	}
+	modifier = {
+		factor = 0.8
+		num_religion_provinces > 60
+	}
+}
+
+religion_spread = {
+	factor = 1000
+
+	modifier = {
+		factor = 10
+		num_religion_provinces < 2
+	}
+	modifier = {
+		factor = 0.8
+		num_religion_provinces > 10
+	}
+	modifier = {
+		factor = 0.8
+		num_religion_provinces > 20
+	}
+	modifier = {
+		factor = 0.8
+		num_religion_provinces > 30
+	}
+}
+
+dejure_kingdom_spread = {
+	factor = 100
+
+	modifier = {
+		factor = 5
+		distance = { where = FROM value < 100 }
+	}
+	modifier = {
+		factor = 0.6
+		distance = { where = FROM value > 200 }
+	}
+	modifier = {
+		factor = 0.6
+		distance = { where = FROM value > 300 }
+	}
+	modifier = {
+		factor = 0.6
+		distance = { where = FROM value > 400 }
+	}
+}
+
+dejure_empire_spread = {
+	factor = 100
+
+	modifier = {
+		factor = 5
+		distance = { where = FROM value < 100 }
+	}
+	modifier = {
+		factor = 0.6
+		distance = { where = FROM value > 200 }
+	}
+	modifier = {
+		factor = 0.6
+		distance = { where = FROM value > 300 }
+	}
+	modifier = {
+		factor = 0.6
+		distance = { where = FROM value > 400 }
+	}
+}
+
+holy_site_spread = {
+	factor = 100
+
+	# Three holy sites within the religion's borders, two outside
+	modifier = {
+		factor = 0
+		NOT = { religion = FROM }
+		FROM = { num_holy_sites_generated < 1 }
+	}
+	modifier = {
+		factor = 0.01
+		NOT = { religion = FROM }
+		NOT = { parent_religion = { religion = FROM } }
+		FROM = { num_holy_sites_generated < 3 }
+	}
+	modifier = {
+		factor = 0.001
+		NOT = { religion_group = FROM }
+		FROM = { num_holy_sites_generated < 3 }
+	}
+	modifier = {
+		factor = 0.001
+		FROM = { num_holy_sites_generated >= 3 }
+	}
+}
+
+holding_spread = {
+	factor = 100
+}

@@ -1,0 +1,28 @@
+namespace = atla_earthrule
+
+# Reverts the Southeastern Earth culture to Southern Earth when the game rule
+# is set to Original.
+character_event = {
+	id = atla_earthrule.1
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		has_game_rule = {
+			name = atla_earth_cultures
+			value = original
+		}
+	}
+
+	immediate = {
+		any_province = {
+			limit = { culture = huizhou_culture }
+			culture = southern_earth_culture
+		}
+		any_character = {
+			limit = { culture = huizhou_culture }
+			culture = southern_earth_culture
+			set_graphical_culture = southern_earth_culture
+		}
+	}
+}

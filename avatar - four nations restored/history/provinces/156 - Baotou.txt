@@ -12,9 +12,10 @@ b_hanshu = tribal
 
 # Misc
 culture = eastern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 661.8.6 = { b_hanshu = castle }
 661.8.6 = { religion = earth_spirituality }
 725.3.6 = { b_jijo = temple }

@@ -1,0 +1,22 @@
+# c_jasmine_island
+
+# County Title
+title = c_jasmine_island
+
+# Settlements
+max_settlements = 6
+
+b_jasmine_island = city
+b_jasmine_harbor = city
+b_jasmine_temple = temple
+
+# Misc
+culture = jasmine_islander
+religion = jasmine_spirituality
+terrain = plains
+
+#History
+440.1.1 = {
+	b_jasmine_island = ct_shipyard_1
+	b_jasmine_island = golden_jasmine_fields
+}

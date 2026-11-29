@@ -4871,6 +4871,13 @@
 1159 = {
 	name = "Zhad Snang"
 	culture = western_air_nomad
+	coat_of_arms = {
+		data = {
+			0 0 0 12 4 7 1
+		}
+		religion = air_spirituality
+	}
+
 }
 1160 = {
 	name = "Skyes Dman"

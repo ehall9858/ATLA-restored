@@ -1361,6 +1361,7 @@
 	culture = customPortrait_kyoshi
 	female = yes
 	disallow_random_traits = yes
+	trait = canon_character
 	trait = fullyrealisedavatar
 	trait = martial_avatar
 	trait = earthbender
@@ -1513,6 +1514,7 @@
 	religion = tui_and_la
 	culture = customPortrait_kyoshi
 	disallow_random_traits = yes
+	trait = canon_character
 	trait = fullyrealisedavatar
 	trait = waterbender
 	trait = avatar_earthbender
@@ -1551,6 +1553,7 @@
 	properties = "00000000000000"
 	female = yes
 	disallow_random_traits = yes
+	trait = canon_character
 	trait = fullyrealisedavatar
 	trait = airbender
 	trait = avatar_waterbender
@@ -1564,6 +1567,14 @@
 	415.1.1 = {
 		birth = yes
 		culture = western_air_nomad
+		effect = {
+			clr_global_flag = avatar_fire
+			clr_global_flag = avatar_earth
+			clr_global_flag = avatar_water
+			set_global_flag = avatar_air
+			set_character_flag = yangchen_no_skybison
+			add_artifact = petWingedLemurs
+		}
 	}
 	421.1.1 = {
 		create_bloodline = {
@@ -1576,6 +1587,7 @@
 }
 40 = {
 	name = "Chin"
+	hist = yes
 	dynasty = 336
         father = 50505
 	religion = "way_of_chin"
@@ -1609,11 +1621,11 @@
 		effect = {
 			add_artifact = crownChin
 		}
-	}
-	560.12.12 = {
 		create_bloodline = {
 			type = blood_of_chin
 		}
+	}
+	560.12.13 = {
 		death = {
 			death_reason = death_murder_fall
 			killer = 34
@@ -2816,7 +2828,7 @@
 	name = "Ukano"
 	dynasty = 2071
 	religion = "fire_nation_imperialism"
-	culture = "fire_islander"
+	culture = "far_islander"
 	father = 9975
 	mother = 9978
 	disallow_random_traits = yes
@@ -2841,7 +2853,7 @@
 	name = "Mai"
 	dynasty = 2071
 	religion = "fire_nation_imperialism"
-	culture = "fire_islander"
+	culture = "far_islander"
 	father = 72
 	mother = 71
 	female = yes
@@ -2887,7 +2899,7 @@
 	name = "Tom-Tom"
 	dynasty = 2071
 	religion = "fire_nation_imperialism"
-	culture = "fire_islander"
+	culture = "far_islander"
 	father = 72
 	mother = 71
 	928.2.7 = {
@@ -4079,6 +4091,7 @@
 120 = {
 	name = "Lu"
 	dynasty = 1
+	father = 610098
 	religion = earth_spirituality
 	culture = southern_earth_culture
 	trait = midas_touched
@@ -5111,7 +5124,7 @@
 	name = "Piandao"
 	dynasty = 495
 	religion = fire_nation_imperialism
-	culture = fire_islander
+	culture = far_islander
 	disallow_random_traits = yes
 	trait = fussy
 	trait = conscientious
@@ -5159,7 +5172,7 @@
 	name = "Noren"
 	dynasty = 495
 	religion = fire_spirituality
-	culture = fire_islander
+	culture = far_islander
 	father = 162
 	934.4.3 = {
 		birth = yes
@@ -5172,7 +5185,7 @@
 	name = "Qin Lee"
 	dynasty = 495
 	religion = fire_spirituality
-	culture = fire_islander
+	culture = far_islander
 	father = 163
 	957.9.1 = {
 		birth = yes
@@ -5186,7 +5199,7 @@
 	dynasty = 495
 	female = yes
 	religion = fire_spirituality
-	culture = fire_islander
+	culture = "far_islander"
 	father = 163
 	964.6.4 = {
 		birth = yes
@@ -5199,7 +5212,7 @@
 	name = "Ding"
 	dynasty = 495
 	religion = fire_spirituality
-	culture = fire_islander
+	culture = "far_islander"
 	father = 164
 	984.10.15 = {
 		birth = yes
@@ -5213,7 +5226,7 @@
 	dynasty = 495
 	female = yes
 	religion = fire_spirituality
-	culture = fire_islander
+	culture = "far_islander"
 	father = 164
 	987.2.7 = {
 		birth = yes

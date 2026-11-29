@@ -26,6 +26,11 @@ technology = {
 		d_ngawang
 		d_jamtso
 	}
+	440 = {
+		military = 0.5
+		economy = 1.0
+		culture = 1.0
+	}
 	560 = {
 		military = 1.0
 		economy = 1.5

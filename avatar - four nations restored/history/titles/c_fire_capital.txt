@@ -19,6 +19,9 @@
 370.6.3 = { #Yosor
 	holder = 52016
 }
+421.1.1 = { #Gonryu
+	holder = 700000
+}
 479.12.13 = { #Chaeryu
 	holder = 52017
 	law = law_voting_power_1

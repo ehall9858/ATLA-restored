@@ -11,9 +11,9 @@ b_hennauke = castle
 
 # Misc
 culture = earth_islander
-religion = pirate_faith
-
+religion = pirates_code
 #History
+560.1.1 = { religion = pirate_faith }
 664.5.17 = { religion = earth_spirituality }
 901.2.6 = { b_banh = city }
 1001.12.6 = { religion = barbarism }

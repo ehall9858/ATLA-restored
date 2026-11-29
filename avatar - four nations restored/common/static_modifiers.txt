@@ -907,3 +907,48 @@ outside_capital_empire = {
 taught_healing = {
 	society_influence = 1
 }
+
+ember_islander_culture_modifier = {
+	monthly_character_prestige = 0.1
+	fertility = 0.1
+	culture_flex = 0.1
+	religion_flex = 0.1
+	fire_benders_offensive = 0.05
+	disease_defence = 0.05
+}
+
+shimane_culture_modifier = {
+	global_tax_modifier = 0.1
+	galleys_perc = 0.1
+	tech_growth_modifier = 0.05
+	disease_defence = 0.1
+	culture_flex = 0.1
+}
+
+
+tenri_culture_modifier = {
+	land_organisation = 0.1
+	tech_growth_modifier = 0.05
+	culture_flex = 0.1
+	fire_benders_offensive = 0.05
+}
+hono_islander_culture_modifier = {
+	fire_benders_offensive = 0.1
+	fire_benders_morale = 0.1
+	defense = 0.05
+	supply_limit = 0.05
+}
+far_islander_culture_modifier = {
+	global_tax_modifier = 0.1
+	galleys_perc = 0.15
+	tech_growth_modifier = 0.05
+	disease_defence = 0.05
+}
+
+huizhou_culture_modifier = {
+	tech_growth_modifier = 0.1
+	culture_flex = 0.15
+	religion_flex = 0.1
+	global_tax_modifier = 0.05
+	monthly_character_piety = 0.1
+}

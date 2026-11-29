@@ -1,0 +1,74 @@
+atla_jasmine_fu_effect = {
+	culture = jasmine_islander
+	set_graphical_culture = jasmine_islander
+	if = {
+		limit = {
+			NOT = { trait = avatar }
+			NOT = { trait = avatar_on_training }
+		}
+		remove_trait = waterbender
+		remove_trait = earthbender
+		remove_trait = airbender
+		if = {
+			limit = { NOT = { trait = firebender } }
+			add_trait = firebender
+		}
+		atla_jasmine_bending_tier_effect = yes
+	}
+}
+
+atla_jasmine_jin_effect = {
+	culture = jasmine_islander
+	set_graphical_culture = jasmine_islander
+	if = {
+		limit = {
+			NOT = { trait = avatar }
+			NOT = { trait = avatar_on_training }
+		}
+		remove_trait = waterbender
+		remove_trait = firebender
+		remove_trait = airbender
+		if = {
+			limit = { NOT = { trait = earthbender } }
+			add_trait = earthbender
+		}
+		atla_jasmine_bending_tier_effect = yes
+	}
+}
+
+atla_jasmine_qi_effect = {
+	culture = jasmine_islander
+	set_graphical_culture = jasmine_islander
+	if = {
+		limit = {
+			NOT = { trait = avatar }
+			NOT = { trait = avatar_on_training }
+		}
+		remove_trait = firebender
+		remove_trait = earthbender
+		remove_trait = airbender
+		if = {
+			limit = { NOT = { trait = waterbender } }
+			add_trait = waterbender
+		}
+		atla_jasmine_bending_tier_effect = yes
+	}
+}
+
+atla_jasmine_bending_tier_effect = {
+	if = {
+		limit = {
+			NOT = { trait = incompetent_bender }
+			NOT = { trait = competent_bender }
+			NOT = { trait = powerful_bender }
+			NOT = { trait = master_bender }
+			NOT = { trait = legendary_bender }
+		}
+		random_list = {
+			900 = { add_trait = competent_bender }
+			80  = { add_trait = powerful_bender }
+			15  = { add_trait = master_bender }
+			5   = { add_trait = legendary_bender }
+		}
+	}
+}

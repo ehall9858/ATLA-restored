@@ -1,5 +1,6 @@
 12000 = {
 	name = "Penden"
+	father = 610111
 	religion = "air_spirituality"
 	culture = "eastern_air_nomad"
 	female = yes
@@ -741,6 +742,7 @@
 }
 12055 = {
 	name = "Yangchen"
+	father = 610105
 	religion = "air_spirituality"
 	culture = "eastern_air_nomad"
 	female = yes
@@ -1392,6 +1394,7 @@
 }
 12103 = {
 	name = "Ninguerre"
+	father = 610416
 	religion = "air_spirituality"
 	culture = "eastern_air_nomad"
 	female = yes
@@ -2040,6 +2043,7 @@
 
 12162 = {
 	name = "Pemala"
+	father = 610080
 	religion = "air_spirituality"
 	culture = "eastern_air_nomad"
 	female = yes
@@ -2598,6 +2602,7 @@
 
 12212 = {
 	name = "Nele"
+	father = 610213
 	religion = "air_spirituality"
 	culture = "eastern_air_nomad"
 	female = yes
@@ -3283,6 +3288,7 @@
 
 12266 = {
 	name = "Taoge"
+	father = 610316
 	religion = "air_spirituality"
 	culture = "eastern_air_nomad"
 	female = yes
@@ -3751,6 +3757,7 @@
 
 12317 = {
 	name = "Lubugu"
+	father = 610212
 	religion = "air_spirituality"
 	culture = "eastern_air_nomad"
 	female = yes
@@ -4255,6 +4262,7 @@
 
 12367 = {
 	name = "Changshou"
+	father = 610276
 	religion = "air_spirituality"
 	culture = "eastern_air_nomad"
 	female = yes
@@ -4687,6 +4695,7 @@
 
 12407 = {
 	name = "Ui"
+	father = 610277
 	religion = "air_spirituality"
 	culture = "eastern_air_nomad"
 	female = yes

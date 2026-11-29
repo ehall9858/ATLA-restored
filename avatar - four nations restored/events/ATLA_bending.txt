@@ -2075,6 +2075,7 @@ character_event = {
 				has_artifact_flag = pet
 			}
 		}
+		NOT = { has_character_flag = yangchen_no_skybison }
 	}
 	option = {
 		name = EVTOPTAbending.93
@@ -2424,6 +2425,10 @@ character_event = {
 					culture = northern_water_culture
 				}
 				modifier = {
+					factor = 0.5
+					culture = jasmine_islander
+				}
+				modifier = {
 					factor = 3
 					trait = brave
 				}
@@ -2508,6 +2513,9 @@ character_event = {
 						NOT = {
 							culture_group = fire_nation_cultures
 						}
+						NOT = {
+							culture = jasmine_islander
+						}
 						true_father_even_if_dead = {
 							NOT = {
 								trait = firebender
@@ -2553,6 +2561,10 @@ character_event = {
 					NOT = {
 						culture_group = fire_nation_cultures
 					}
+				}
+				modifier = {
+					factor = 0.6
+					culture = jasmine_islander
 				}
 				modifier = {
 					factor = 3
@@ -2688,6 +2700,9 @@ character_event = {
 						NOT = {
 							culture_group = earth_kingdom_cultures
 						}
+						NOT = {
+							culture = jasmine_islander
+						}
 						true_father_even_if_dead = {
 							NOT = {
 								trait = earthbender
@@ -2733,6 +2748,10 @@ character_event = {
 					NOT = {
 						culture_group = earth_kingdom_cultures
 					}
+				}
+				modifier = {
+					factor = 0.3
+					culture = jasmine_islander
 				}
 				modifier = {
 					factor = 3
@@ -2884,6 +2903,10 @@ character_event = {
 					NOT = {
 						culture_group = air_nomad_cultures
 					}
+				}
+				modifier = {
+					factor = 0
+					culture = jasmine_islander
 				}
 				modifier = {
 					factor = 2
@@ -3832,6 +3855,16 @@ character_event = {
 		if = {
 			limit = {
 				FROM = {
+					trait = master_bender
+				}
+			}
+			FROM = {
+				try_become_legendary_bender_effect = yes
+			}
+		}
+		if = {
+			limit = {
+				FROM = {
 					trait = competent_bender
 				}
 			}
@@ -4092,6 +4125,12 @@ character_event = {
 				trait = powerful_bender
 			}
 			try_become_master_bender_effect = yes
+		}
+		if = {
+			limit = {
+				trait = master_bender
+			}
+			try_become_legendary_bender_effect = yes
 		}
 		if = {
 			limit = {

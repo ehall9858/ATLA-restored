@@ -12,10 +12,11 @@ b_sup = tribal
 
 # Misc
 culture = eastern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 terrain = hills
 
 #History
+556.1.1 = { religion = way_of_chin }
 672.8.3 = { b_sup = castle }
 672.8.3 = { religion = earth_spirituality }
 725.6.7 = { b_mori = temple }

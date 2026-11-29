@@ -12,7 +12,7 @@ b_ma'inka = tribal
 #b_inutabu = castle
 
 # Misc
-culture = fire_islander
+culture = far_islander
 religion = bhanti_spirituality
 
 #History

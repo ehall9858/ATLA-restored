@@ -1,0 +1,15 @@
+city = {
+	golden_jasmine_fields = {
+		desc = golden_jasmine_fields_desc
+		potential = {
+			FROMFROM = {
+				title = b_jasmine_island
+			}
+		}
+		trigger = { always = yes }
+		add_number_to_name = no
+		gold_cost = 400
+		build_time = 369
+		tax_income = 5
+	}
+}

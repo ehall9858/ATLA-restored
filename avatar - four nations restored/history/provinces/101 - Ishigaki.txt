@@ -11,7 +11,7 @@ b_ishigaki = tribal
 #b_bisezaki = temple
 
 # Misc
-culture = fire_islander
+culture = far_islander
 religion = bhanti_spirituality
 
 #History

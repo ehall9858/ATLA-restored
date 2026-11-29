@@ -3,8 +3,10 @@ d_shuhon_island;Shuhon Island;Shuhon Island;Shuhon Island;;Shuhon Island;;;;;;;;
 d_shuhon_island_adj;Shuhoni Islander;;Shuhoni Islander;;;;;;;;;;;x
 d_amdo_islands;Amdo Islands;Amdo Islands;Amdo Islands;;Amdo Islands;;;;;;;;;x
 d_amdo_islands_adj;Amdo Islander;;Amdo Islandser;;;;;;;;;;;x
-d_ansai;Ansai;Ansai;Ansai;;Ansai;;;;;;;;;x
-d_ansai_adj;Ansai;;anser;;;;;;;;;;;x
+d_ansai;Bin-Er;Bin-Er;Bin-Er;;Bin-Er;;;;;;;;;x
+d_ansai_adj;Bin-Er;;bin-er;;;;;;;;;;;x
+DUCHY_ANSAI;Ansai;Ansai;Ansai;;Ansai;;;;;;;;;x
+DUCHY_ANSAI_ADJ;Ansai;;anser;;;;;;;;;;;x
 d_aztlan_islands;Aztlan Islands;Aztlan Islands;Aztlan Islands;;Aztlan Islands;;;;;;;;;x
 d_aztlan_islands_adj;Aztlan Islander;;Aztlan Islandser;;;;;;;;;;;x
 d_badaji;Badaji;Badaji;Badaji;;Badaji;;;;;;;;;x

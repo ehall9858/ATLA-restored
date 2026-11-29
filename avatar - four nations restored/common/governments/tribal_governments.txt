@@ -76,7 +76,13 @@ tribal_governments = {
 		frame_suffix = "_water"
 		#title_prefix = "tribal_"
 		potential = {
+			NOR = {
+				has_landed_title = e_united_republic
+				has_landed_title = e_united_republic_of_nations
+				has_landed_title = c_republic_city
+			}
 			culture_group = water_tribe_cultures
+			NOT = { culture = jasmine_islander }
 			NOT = { religion_group = air_religions }
 			higher_tier_than = BARON
 			is_patrician = no
@@ -128,7 +134,13 @@ tribal_governments = {
 		frame_suffix = "_tribal"
 		#title_prefix = "tribal_"
 		potential = {
+			NOR = {
+				has_landed_title = e_united_republic
+				has_landed_title = e_united_republic_of_nations
+				has_landed_title = c_republic_city
+			}
 			NOT = { culture_group = water_tribe_cultures }
+			NOT = { culture = jasmine_islander }
 			NOT = { religion_group = air_religions }
 			NOT = { culture = sandbender_culture }
 			NOT = { culture = pirate_culture }

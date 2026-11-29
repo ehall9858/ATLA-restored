@@ -12,7 +12,7 @@ b_xiuxi_guiya = tribal
 #b_keyi_shuo_chu_ni = castle
 
 # Misc
-culture = fire_islander
+culture = hono_islander
 religion = fire_spirituality
 
 #History

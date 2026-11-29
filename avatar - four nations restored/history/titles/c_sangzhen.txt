@@ -1,9 +1,25 @@
+440.1.1 = {
+	holder = 600324
+	law = succ_elective_gavelkind
+	law = cognatic_succession
+	law = law_voting_power_1
+	law = war_voting_power_1
+}
+475.1.1 = {
+	holder = 610327
+}
 511.2.7 = {
 	holder = 40293
 	law = succ_elective_gavelkind
 	law = cognatic_succession
 	law = law_voting_power_1
 	law = war_voting_power_1
+}
+551.10.1 = {
+	liege = e_chin_empire
+}
+560.12.12 = {
+	liege = 0
 }
 571.2.26 = {
 	holder = 40304

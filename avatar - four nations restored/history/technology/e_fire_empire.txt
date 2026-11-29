@@ -18,6 +18,12 @@ technology = {
 		d_penghu_islands
 		d_aztlan_islands
 	}
+	440 = {
+		military = 0.5
+		economy = 0.5
+		culture = 0.5
+		TECH_NAVAL = 0.6
+	}
 	560 = {
 		military = 1.0
 		economy = 1.0
@@ -39,6 +45,11 @@ technology = {
 technology = {
 	titles = {
 		d_capital_province
+	}
+	440 = {
+		military = 0.5
+		economy = 0.5
+		culture = 0.5
 	}
 	560 = {
 		military = 1.0

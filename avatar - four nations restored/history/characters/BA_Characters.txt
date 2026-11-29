@@ -1,6 +1,7 @@
 17000 = {
 	name = "Cheng"
 	dynasty = 2464
+	father = 610074
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	514.11.1 = {
@@ -1387,6 +1388,7 @@
 17092 = {
 	name = "Wang"
 	dynasty = 2467
+	father = 610447
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	trait = earthbender
@@ -3112,6 +3114,7 @@
 17197 = {
 	name = "Lee-Shen"
 	dynasty = 2470
+	father = 610158
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	trait = earthbender
@@ -4398,6 +4401,7 @@
 17283 = {
 	name = "Qin"
 	dynasty = 2475
+	father = 610117
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	511.2.4 = {
@@ -5710,6 +5714,7 @@
 17370 = {
 	name = "Shen-Qi"
 	dynasty = 2478
+	father = 610250
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	513.1.24 = {
@@ -6914,6 +6919,7 @@
 17449 = {
 	name = "Sang-Min"
 	dynasty = 2484
+	father = 610415
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	trait = earthbender
@@ -8356,6 +8362,7 @@
 17536 = {
 	name = "Deguang"
 	dynasty = 2488
+	father = 610054
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	trait = earthbender
@@ -9998,6 +10005,7 @@
 17635 = {
 	name = "Bei"
 	dynasty = 2493
+	father = 610210
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	trait = earthbender
@@ -11455,6 +11463,7 @@
 17724 = {
 	name = "Ganbat"
 	dynasty = 2498
+	mother = 610187
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 		father = 50610
@@ -13000,6 +13009,7 @@
 17826 = {
 	name = "Jia"
 	dynasty = 2501
+	father = 610034
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	507.6.24 = {
@@ -14120,6 +14130,7 @@
 17901 = {
 	name = "Ji"
 	dynasty = 2504
+	father = 610388
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	trait = earthbender
@@ -15550,6 +15561,7 @@
 17988 = {
 	name = "Nogai"
 	dynasty = 2507
+	father = 610453
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	trait = earthbender
@@ -17097,6 +17109,7 @@
 18082 = {
 	name = "Fuling"
 	dynasty = 2510
+	father = 610109
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	trait = earthbender
@@ -18506,6 +18519,7 @@
 18168 = {
 	name = "Koza"
 	dynasty = 2514
+	father = 610083
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	513.9.11 = {
@@ -19874,6 +19888,7 @@
 18257 = {
 	name = "Roi"
 	dynasty = 2518
+	mother = 610035
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 		father = 50704
@@ -21278,6 +21293,7 @@
 18348 = {
 	name = "Min"
 	dynasty = 2521
+	father = 610152
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	trait = earthbender
@@ -22685,6 +22701,7 @@
 18434 = {
 	name = "She"
 	dynasty = 2524
+	father = 610247
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	trait = earthbender
@@ -23983,6 +24000,7 @@
 18513 = {
 	name = "Tao-Long"
 	dynasty = 2527
+	father = 610089
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	trait = earthbender
@@ -25099,6 +25117,7 @@
 18582 = {
 	name = "Qian"
 	dynasty = 2533
+	father = 610476
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	trait = earthbender
@@ -26635,6 +26654,7 @@
 18674 = {
 	name = "Tumen"
 	dynasty = 2536
+	father = 610085
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	trait = earthbender
@@ -28395,6 +28415,7 @@
 18780 = {
 	name = "Okhotur"
 	dynasty = 2542
+	father = 610367
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	trait = earthbender
@@ -29952,6 +29973,7 @@
 18874 = {
 	name = "Gaye"
 	dynasty = 2547
+	father = 610330
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	trait = earthbender
@@ -31406,6 +31428,8 @@
 18962 = {
 	name = "Ho-Tun"
 	dynasty = 2551
+	father = 610130
+	mother = 610061
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	trait = earthbender
@@ -32633,6 +32657,8 @@
 19038 = {
 	name = "Bai"
 	dynasty = 2555
+	father = 610490
+	mother = 610088
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	514.8.11 = {
@@ -34274,6 +34300,8 @@
 19146 = {
 	name = "Kaili"
 	dynasty = 2558
+	father = 610430
+	mother = 610255
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	trait = earthbender
@@ -36044,6 +36072,8 @@
 19253 = {
 	name = "Ukhuna"
 	dynasty = 2562
+	father = 610501
+	mother = 610497
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	trait = earthbender
@@ -37416,6 +37446,8 @@
 19337 = {
 	name = "Roi"
 	dynasty = 2565
+	father = 610084
+	mother = 610020
 	religion = "earth_monarchism"
 	culture = ba_sing_se_culture
 	507.7.6 = {

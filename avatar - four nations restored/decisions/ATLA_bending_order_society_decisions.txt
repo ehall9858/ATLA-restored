@@ -55,7 +55,7 @@ targeted_decisions = {
 				detract_society_currency_minor_effect = yes
 			}
 			ROOT = {
-				character_event = { id = atla_bending_society.10 days = 7 }
+				letter_event = { id = atla_bending_society.10 days = 7 }
 			}
 		}
 
@@ -109,7 +109,7 @@ targeted_decisions = {
 				detract_society_currency_minor_effect = yes
 			}
 			ROOT = {
-				character_event = { id = atla_bending_society.11 days = 7 }
+				letter_event = { id = atla_bending_society.11 days = 7 }
 			}
 		}
 

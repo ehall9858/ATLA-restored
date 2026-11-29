@@ -1,0 +1,58 @@
+decisions = {
+	atla_claim_the_mantle = {
+		potential = {
+			ai = no
+			is_ruler = yes
+			independent = yes
+			is_adult = yes
+			culture = northern_earth_culture
+			trait = earthbender
+			year < 540
+			NOT = { trait = conqueror_mantle }
+			NOT = { has_character_flag = conqueror_mantle }
+			NOT = { has_global_flag = conqueror_mantle_risen }
+			NOT = { has_global_flag = northern_conqueror_started }
+		}
+		allow = {
+			tier = king
+			realm_size >= 40
+			prestige = 6000
+			martial = 12
+			custom_tooltip = {
+				text = atla_claim_the_mantle_requires_xin
+				any_demesne_title = {
+					count = 2
+					tier = KING
+					de_jure_liege = e_xin
+				}
+			}
+		}
+		effect = {
+			character_event = { id = atla_conqueror.1 }
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	atla_claim_earth_kingdom = {
+		potential = {
+			ai = no
+			has_landed_title = k_ba_sing_se
+			NOT = { has_landed_title = e_earth_kingdom }
+			OR = {
+				has_character_flag = conqueror_heir_earthking
+				father_even_if_dead = { trait = conqueror_mantle }
+				mother_even_if_dead = { trait = conqueror_mantle }
+			}
+		}
+		allow = {
+			prestige = 1000
+			wealth = 200
+		}
+		effect = {
+			e_earth_kingdom = { add_claim = ROOT }
+			prestige = 500
+			clr_character_flag = conqueror_heir_earthking
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

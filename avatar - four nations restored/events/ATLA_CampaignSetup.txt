@@ -194,6 +194,14 @@ character_event = { # Event Server
 	}
 
 	option = { # Send out Intro Events
+		if = { # Yangchen
+			limit = {
+				year = 440
+				NOT = { year = 441 }
+			}
+			narrative_event = { id = ATLAE.2027 }
+			break = yes
+		}
 		if = { # Fall of Chin
 			limit = {
 				year = 560
@@ -729,6 +737,67 @@ narrative_event = { # GAME START - HUNDRED YEAR WAR
 	immediate = {
 		set_global_flag = HYW_START
 	}
+
+	option = {
+		name = EVTOPTAi.1
+	}
+
+	option = {
+		name = EVTOPTAiTutorial
+		narrative_event = { id = ATLAE.2017 }
+	}
+}
+
+narrative_event = { # GAME START - Era of Yangchen
+	id = ATLAE.2027
+	title = BM_YANGCHEN_ERA
+	desc = {
+		trigger = {
+			NOT = { is_avatar_trigger = yes }
+			NOT = { culture_group = air_nomad_cultures }
+			NOT = { culture_group = fire_nation_cultures }
+			NOT = { culture_group = earth_kingdom_cultures }
+			NOT = { culture_group = water_tribe_cultures }
+		}
+		text = BM_YANGCHEN_ERA_DESC
+	}
+	desc = {
+		trigger = {
+			NOT = { is_avatar_trigger = yes }
+			culture_group = air_nomad_cultures
+		}
+		text = BM_YANGCHEN_ERA_AIR
+	}
+	desc = {
+		trigger = {
+			NOT = { is_avatar_trigger = yes }
+			culture_group = fire_nation_cultures
+		}
+		text = BM_YANGCHEN_ERA_FIRE
+	}
+	desc = {
+		trigger = {
+			NOT = { is_avatar_trigger = yes }
+			culture_group = earth_kingdom_cultures
+		}
+		text = BM_YANGCHEN_ERA_EARTH
+	}
+	desc = {
+		trigger = {
+			NOT = { is_avatar_trigger = yes }
+			culture_group = water_tribe_cultures
+		}
+		text = BM_YANGCHEN_ERA_WATER
+	}
+	desc = {
+		trigger = { is_avatar_trigger = yes }
+		text = BM_YANGCHEN_ERA_AVATAR
+	}
+	is_triggered_only = yes
+	picture = "GFX_evt_all_four_air_temples"
+	border = GFX_event_narrative_frame_avatar
+	ai = no
+	only_rulers = yes
 
 	option = {
 		name = EVTOPTAi.1

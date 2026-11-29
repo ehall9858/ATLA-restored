@@ -19,6 +19,19 @@
 326.12.14 = {
 	holder = 0
 }
+
+440.1.1 = {
+	holder = 600061
+	government = feudal_government_earth_kingdom
+	law = succ_gavelkind
+	law = cognatic_succession
+	law = law_voting_power_1
+	law = war_voting_power_1
+}
+
+475.1.1 = {
+	holder = 610060
+}
 510.2.14 = {
 	holder = 35682
 	law = succ_gavelkind

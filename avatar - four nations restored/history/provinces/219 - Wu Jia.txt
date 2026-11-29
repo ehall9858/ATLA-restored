@@ -12,9 +12,10 @@ b_kanfa_huo_taidu = tribal
 
 # Misc
 culture = northern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 573.10.6 = { religion = earth_spirituality }
 573.10.6 = { b_heping = temple }
 653.8.14 = { b_kanfa_huo_taidu = castle }

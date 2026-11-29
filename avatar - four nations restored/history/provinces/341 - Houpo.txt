@@ -14,9 +14,10 @@ b_xiaohuocun = temple
 
 # Misc
 culture = southern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 593.2.1 = { b_renlicun = city }
 593.2.1 = { religion = earth_spirituality }
 619.1.5 = { b_nanzhoujia = temple }

@@ -12,10 +12,11 @@ b_xiaoyu = city
 
 # Misc
 culture = northern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 terrain = farmlands
 
 #History
+556.1.1 = { religion = way_of_chin }
 561.3.2 = { b_xiaoshi = temple }
 836.1.4 = { culture = colonial }
 836.1.4 = { religion = fire_nation_imperialism }

@@ -1,3 +1,16 @@
+440.1.1 = {
+	holder = 600244
+	government = feudal_government_earth_kingdom
+	liege = "k_earth_kingdom"
+	law = succ_gavelkind
+	law = cognatic_succession
+	law = law_voting_power_1
+	law = war_voting_power_1
+}
+
+475.1.1 = {
+	holder = 610247
+}
 509.11.9 = {
 	holder = 18434
 	law = succ_primogeniture

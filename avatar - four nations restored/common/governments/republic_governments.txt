@@ -22,6 +22,11 @@ republic_governments = {
 		frame_suffix = "_merchantrepublic"
 		title_prefix = "city_"
 		potential = {
+			NOR = {
+				has_landed_title = e_united_republic
+				has_landed_title = e_united_republic_of_nations
+				has_landed_title = c_republic_city
+			}
 			OR = {
 				has_game_started = yes
 				NOT = { is_government_potential = water_tribe_government }
@@ -108,6 +113,11 @@ republic_governments = {
 		frame_suffix = "_republic"
 		title_prefix = "city_"
 		potential = {
+			NOR = {
+				has_landed_title = e_united_republic
+				has_landed_title = e_united_republic_of_nations
+				has_landed_title = c_republic_city
+			}
 			OR = {
 				capital_holding = {
 					holding_type = city

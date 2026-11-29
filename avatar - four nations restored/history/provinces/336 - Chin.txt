@@ -14,11 +14,12 @@ b_zhiha = temple
 
 # Misc
 culture = southern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
-498.12.21 = { build_wonder = statue_chin }
-500.12.22 = { set_wonder_stage = 1 }
+560.12.12 = { build_wonder = statue_chin }
+561.1.1 = { set_wonder_stage = 1 }
+556.1.1 = { religion = way_of_chin }
 675.2.4 = {
 	b_puguicun = city
 	set_wonder_stage = 2

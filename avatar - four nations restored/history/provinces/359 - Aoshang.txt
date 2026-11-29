@@ -13,9 +13,10 @@ b_mogok = castle
 
 # Misc
 culture = southern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 583.6.14 = { b_wabyu = temple }
 583.6.14 = { religion = earth_spirituality }
 656.11.14 = { b_mebein = city }

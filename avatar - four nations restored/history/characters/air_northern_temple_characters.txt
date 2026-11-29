@@ -3,6 +3,7 @@
 # ruler #
 11502 = {
 	name = "Nobu"
+	father = 610271
 	religion = "air_spirituality"
 	culture = "northern_air_nomad"
 	trait = airbender
@@ -763,6 +764,7 @@
 
 11556 = {
 	name = "Shung"
+	father = 610308
 	religion = "air_spirituality"
 	culture = "northern_air_nomad"
 	trait = airbender
@@ -1554,6 +1556,7 @@
 
 11606 = {
 	name = "Jinpa"
+	father = 610106
 	religion = "nomadic_nihilism"
 	culture = "northern_air_nomad"
 	trait = airbender
@@ -2395,6 +2398,7 @@
 }
 11658 = {
 	name = "Sonam"
+	father = 610024
 	religion = "air_spirituality"
 	culture = "northern_air_nomad"
 	trait = airbender
@@ -3046,6 +3050,7 @@
 }
 11699 = {
 	name = "Anil"
+	father = 610196
 	religion = "air_spirituality"
 	culture = "northern_air_nomad"
 	trait = airbender
@@ -3849,6 +3854,7 @@
 }
 11748 = {
 	name = "Xu"
+	father = 610435
 	religion = "air_spirituality"
 	culture = "northern_air_nomad"
 	trait = airbender
@@ -4449,6 +4455,7 @@
 11792 = {
 	name = "Rinzin"
 	dynasty = 753
+	father = 610498
 	religion = "air_spirituality"
 	culture = "northern_air_nomad"
 	trait = airbender
@@ -5078,6 +5085,7 @@
 }
 11835 = {
 	name = "Garkan"
+	father = 610055
 	religion = "air_spirituality"
 	culture = "northern_air_nomad"
 	trait = airbender
@@ -5969,6 +5977,8 @@
 }
 11891 = {
 	name = "Nobu"
+	father = 610390
+	mother = 610403
 	religion = "air_spirituality"
 	culture = "northern_air_nomad"
 	trait = airbender

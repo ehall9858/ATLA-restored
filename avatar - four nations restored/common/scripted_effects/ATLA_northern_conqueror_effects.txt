@@ -1,0 +1,295 @@
+
+select_northern_conqueror_effect = {
+	clr_global_flag = northern_conqueror_selected
+
+	if = {
+		limit = {
+			has_game_rule = { name = northern_conqueror value = historical }
+			any_character = {
+				character = 40
+				is_alive = yes
+				is_adult = yes
+				is_ruler = yes
+				culture = northern_earth_culture
+				trait = earthbender
+			}
+		}
+		any_character = {
+			limit = {
+				character = 40
+				is_alive = yes
+				is_adult = yes
+				is_ruler = yes
+				culture = northern_earth_culture
+				trait = earthbender
+			}
+			save_global_event_target_as = northern_conqueror
+		}
+		set_global_flag = northern_conqueror_selected
+	}
+	else_if = {
+		limit = {
+			has_game_rule = { name = northern_conqueror value = historical }
+			c_dagong = {
+				holder_scope = {
+					dynasty = 336
+					is_alive = yes
+					is_adult = yes
+					culture = northern_earth_culture
+					trait = earthbender
+				}
+			}
+		}
+		c_dagong = {
+			holder_scope = {
+				save_global_event_target_as = northern_conqueror
+			}
+		}
+		set_global_flag = northern_conqueror_selected
+	}
+	else_if = {
+		limit = {
+			any_character = {
+				dynasty = 336
+				is_alive = yes
+				is_adult = yes
+				is_ruler = yes
+				culture = northern_earth_culture
+				trait = earthbender
+			}
+		}
+		random_character = {
+			limit = {
+				dynasty = 336
+				is_alive = yes
+				is_adult = yes
+				is_ruler = yes
+				culture = northern_earth_culture
+				trait = earthbender
+			}
+			preferred_limit = { higher_tier_than = COUNT }
+			preferred_limit = { is_female = no }
+			save_global_event_target_as = northern_conqueror
+		}
+		set_global_flag = northern_conqueror_selected
+	}
+	else_if = {
+		limit = {
+			any_character = {
+				culture = northern_earth_culture
+				trait = earthbender
+				is_alive = yes
+				is_adult = yes
+				is_ruler = yes
+			}
+		}
+		random_character = {
+			limit = {
+				culture = northern_earth_culture
+				trait = earthbender
+				is_alive = yes
+				is_adult = yes
+				is_ruler = yes
+			}
+			preferred_limit = { higher_tier_than = DUKE }
+			save_global_event_target_as = northern_conqueror
+		}
+		set_global_flag = northern_conqueror_selected
+	}
+}
+
+northern_conqueror_setup_effect = {
+	add_trait = warlord_of_chin
+	religion = way_of_chin
+	set_character_flag = northern_conqueror
+	set_variable = { which = chin_conquests value = 0 }
+	prestige = 1000
+	piety = 500
+
+	add_trait = ambitious
+	add_trait = brave
+	add_trait = diligent
+	remove_trait = content
+	remove_trait = slothful
+	remove_trait = craven
+	remove_trait = trusting
+
+	if = {
+		limit = { NOT = { independent = yes } }
+		set_defacto_liege = THIS
+	}
+
+	capital_scope = {
+		religion = way_of_chin
+	}
+
+	if = {
+		limit = { character = 40 }
+		if = {
+			limit = { NOT = { has_artifact = crownChin } }
+			add_artifact = crownChin
+		}
+		if = {
+			limit = {
+				NOT = {
+					any_owned_bloodline = {
+						has_bloodline_flag = is_chin_bloodline
+					}
+				}
+			}
+			create_bloodline = { type = blood_of_chin }
+		}
+	}
+	else = {
+		if = {
+			limit = { NOT = { has_artifact = sword_great_conqueror } }
+			add_artifact = sword_great_conqueror
+		}
+		if = {
+			limit = {
+				NOT = {
+					any_owned_bloodline = {
+						has_bloodline_flag = bloodline_heroes
+					}
+				}
+			}
+			if = {
+				limit = { is_female = yes }
+				create_bloodline = { type = great_conqueror_female }
+			}
+			else = {
+				create_bloodline = { type = great_conqueror_male }
+			}
+		}
+	}
+
+	if = {
+		limit = { NOT = { has_nickname = yes } }
+		give_nickname = nick_the_conqueror
+	}
+
+	capital_scope = {
+		event_target:northern_conqueror = {
+			spawn_unit = {
+				province = PREV
+				home = PREV
+				owner = event_target:northern_conqueror
+				attrition = 0.25
+				scaled_by_biggest_garrison = 0.8
+				reinforces = yes
+				reinforce_rate_multiplier = 0.25
+				maintenance_multiplier = 0
+				troops = {
+					earth_benders = { 2500 2500 }
+					heavy_infantry = { 1500 1500 }
+					light_infantry = { 2000 2000 }
+					archers = { 1200 1200 }
+					light_cavalry = { 600 600 }
+					knights = { 200 200 }
+				}
+			}
+			spawn_unit = {
+				province = PREV
+				home = PREV
+				owner = event_target:northern_conqueror
+				attrition = 0.25
+				scaled_by_biggest_garrison = 0.8
+				reinforces = yes
+				reinforce_rate_multiplier = 0.25
+				maintenance_multiplier = 0
+				troops = {
+					earth_benders = { 2000 2000 }
+					heavy_infantry = { 1200 1200 }
+					light_infantry = { 1800 1800 }
+					archers = { 1000 1000 }
+					light_cavalry = { 500 500 }
+					knights = { 150 150 }
+				}
+			}
+			spawn_unit = {
+				province = PREV
+				home = PREV
+				owner = event_target:northern_conqueror
+				attrition = 0.25
+				scaled_by_biggest_garrison = 0.8
+				reinforces = yes
+				reinforce_rate_multiplier = 0.25
+				maintenance_multiplier = 0
+				troops = {
+					light_cavalry = { 1200 1200 }
+					knights = { 300 300 }
+					archers = { 800 800 }
+					light_infantry = { 1200 1200 }
+				}
+			}
+		}
+	}
+	set_character_flag = northern_host_reinforced
+
+	northern_conqueror_spawn_fleet_effect = yes
+}
+
+northern_conqueror_spawn_fleet_effect = {
+	if = {
+		limit = { NOT = { has_character_flag = northern_fleet_spawned } }
+		if = {
+			limit = { capital_scope = { port = yes } }
+			capital_scope = {
+				event_target:northern_conqueror = {
+					spawn_fleet = {
+						province = closest
+						owner = event_target:northern_conqueror
+						disband_on_peace = no
+						troops = {
+							galleys = { 120 120 }
+						}
+					}
+				}
+			}
+			set_character_flag = northern_fleet_spawned
+		}
+		else = {
+			capital_scope = {
+				event_target:northern_conqueror = {
+					spawn_fleet = {
+						province = closest
+						owner = event_target:northern_conqueror
+						disband_on_peace = no
+						troops = {
+							galleys = { 120 120 }
+						}
+					}
+				}
+			}
+			set_character_flag = northern_fleet_spawned
+		}
+	}
+}
+northern_conqueror_reinforce_host_effect = {
+	if = {
+		limit = { NOT = { has_character_flag = northern_host_reinforced } }
+		capital_scope = {
+			event_target:northern_conqueror = {
+				spawn_unit = {
+					province = PREV
+					home = PREV
+					owner = event_target:northern_conqueror
+					attrition = 0.25
+					scaled_by_biggest_garrison = 0.8
+					reinforces = yes
+					reinforce_rate_multiplier = 0.25
+					maintenance_multiplier = 0
+					troops = {
+						earth_benders = { 2500 2500 }
+						heavy_infantry = { 1500 1500 }
+						light_infantry = { 2000 2000 }
+						archers = { 1200 1200 }
+						light_cavalry = { 600 600 }
+						knights = { 200 200 }
+					}
+				}
+			}
+		}
+		set_character_flag = northern_host_reinforced
+	}
+}

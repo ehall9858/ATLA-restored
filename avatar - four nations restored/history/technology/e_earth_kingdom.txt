@@ -92,6 +92,11 @@ technology = {
 		d_feihe
 		d_jinhui
 	}
+	440 = {
+		military = 1.0
+		economy = 0.5
+		culture = 0.5
+	}
 	560 = {
 		military = 1.5
 		economy = 1.0

@@ -20,7 +20,7 @@ nick_the_first_flame = {
 		trait = firebender
 		age = 40
 		OR = { trait = master_bender trait = legendary_bender }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -37,7 +37,7 @@ nick_the_pyre = {
 		culture_group = fire_nation_cultures
 		trait = firebender
 		trait = wroth
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -50,7 +50,7 @@ nick_the_ember = {
 		culture_group = fire_nation_cultures
 		trait = firebender
 		OR = { trait = patient trait = kind }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -63,7 +63,7 @@ nick_the_ashbringer = {
 		culture_group = fire_nation_cultures
 		trait = firebender
 		OR = { trait = cruel trait = wroth }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -80,7 +80,7 @@ nick_the_blazing_blade = {
 		culture_group = fire_nation_cultures
 		trait = firebender
 		OR = { trait = weapons_expert trait = weapon_master }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 2
@@ -97,7 +97,7 @@ nick_the_dancing_dragon = {
 		culture_group = fire_nation_cultures
 		trait = firebender
 		OR = { trait = master_bender trait = legendary_bender }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -110,7 +110,7 @@ nick_the_breath_of_agni = {
 		culture_group = fire_nation_cultures
 		trait = firebender
 		OR = { trait = fire_sage learning = 12 }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -123,7 +123,7 @@ nick_the_agni_kai_champion = {
 		culture_group = fire_nation_cultures
 		trait = firebender
 		OR = { trait = agnikaihonor trait = duelist }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 2
@@ -140,7 +140,7 @@ nick_the_kindled = {
 		culture_group = fire_nation_cultures
 		trait = firebender
 		trait = ambitious
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -153,7 +153,7 @@ nick_the_undying_flame = {
 		trait = firebender
 		age = 60
 		OR = { trait = master_bender trait = legendary_bender }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -167,7 +167,7 @@ nick_the_scarlet_flame = {
 		trait = firebender
 		is_female = yes
 		OR = { trait = fair trait = quick }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -181,7 +181,7 @@ nick_the_royal_dragon = {
 		trait = firebender
 		is_ruler = yes
 		OR = { trait = firelord trait = ambitious }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -195,7 +195,7 @@ nick_the_dragon_of_the_isles = {
 		culture = fire_islander
 		trait = firebender
 		OR = { trait = master_bender trait = legendary_bender }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -208,7 +208,7 @@ nick_the_island_champion = {
 		culture_group = fire_nation_cultures
 		culture = fire_islander
 		OR = { trait = duelist trait = brave }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 2
@@ -220,7 +220,7 @@ nick_the_sun_warrior = {
 		age = 16
 		culture_group = fire_nation_cultures
 		culture = sun_warrior
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -232,7 +232,7 @@ nick_the_fire_sage = {
 		age = 16
 		culture_group = fire_nation_cultures
 		trait = fire_sage
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -244,7 +244,7 @@ nick_the_yuyan_archer = {
 		age = 16
 		culture_group = fire_nation_cultures
 		trait = yuyan
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 4
@@ -256,7 +256,7 @@ nick_the_coin_counter = {
 		age = 16
 		culture_group = fire_nation_cultures
 		OR = { trait = greedy trait = midas_touched }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -268,7 +268,7 @@ nick_the_hot_tempered = {
 		age = 16
 		culture_group = fire_nation_cultures
 		OR = { trait = wroth trait = arbitrary }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -284,7 +284,7 @@ nick_the_lightning_caller = {
 		age = 16
 		culture_group = fire_nation_cultures
 		trait = lightningbender
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -297,7 +297,7 @@ nick_the_sky_splitter = {
 		culture_group = fire_nation_cultures
 		trait = lightningbender
 		OR = { trait = brave trait = duelist }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 2
@@ -309,7 +309,7 @@ nick_the_third_eye = {
 		age = 16
 		culture_group = fire_nation_cultures
 		trait = combustionbender
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 4
@@ -321,7 +321,7 @@ nick_the_blue_flame = {
 		age = 16
 		culture_group = fire_nation_cultures
 		trait = blueflames
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 4
@@ -333,7 +333,7 @@ nick_the_inner_flame = {
 		age = 16
 		culture_group = fire_nation_cultures
 		trait = innerflame
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -345,7 +345,7 @@ nick_the_smoke_dancer = {
 		age = 16
 		culture_group = fire_nation_cultures
 		trait = smokebender
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -362,7 +362,7 @@ nick_the_tide = {
 		age = 16
 		culture_group = water_tribe_cultures
 		trait = waterbender
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -375,7 +375,7 @@ nick_the_wave_dancer = {
 		culture_group = water_tribe_cultures
 		trait = waterbender
 		OR = { trait = master_bender trait = legendary_bender }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -388,7 +388,7 @@ nick_the_ice_hand = {
 		culture_group = water_tribe_cultures
 		OR = { trait = waterbender trait = healer }
 		OR = { trait = brave trait = strong }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -401,7 +401,7 @@ nick_the_frozen_heart = {
 		culture_group = water_tribe_cultures
 		NOT = { trait = kind }
 		OR = { trait = cruel trait = wroth }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -414,7 +414,7 @@ nick_the_snow_bear = {
 		culture_group = water_tribe_cultures
 		culture = northern_water_culture
 		OR = { trait = strong trait = brave }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 2
@@ -426,7 +426,7 @@ nick_the_penguin_sledder = {
 		culture_group = water_tribe_cultures
 		NOT = { age = 30 }
 		OR = { trait = athlete trait = brave trait = quick }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 2
@@ -438,7 +438,7 @@ nick_the_healing_hand = {
 		age = 16
 		culture_group = water_tribe_cultures
 		OR = { trait = healer trait = master_healer }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -454,7 +454,7 @@ nick_the_spirit_water = {
 		age = 16
 		culture_group = water_tribe_cultures
 		trait = master_healer
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -467,7 +467,7 @@ nick_the_spirit_healer = {
 		culture_group = water_tribe_cultures
 		OR = { trait = healer trait = master_healer }
 		OR = { trait = mystic trait = scholar learning = 12 }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 2
@@ -479,7 +479,7 @@ nick_the_blood_moon = {
 		age = 16
 		culture_group = water_tribe_cultures
 		trait = bloodbender
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 4
@@ -491,7 +491,7 @@ nick_the_crimson_tide = {
 		age = 16
 		culture_group = water_tribe_cultures
 		trait = bloodbender
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 4
@@ -504,7 +504,7 @@ nick_the_moon_touched = {
 		culture_group = water_tribe_cultures
 		OR = { trait = waterbender trait = healer }
 		OR = { trait = mystic trait = spirit learning = 12 }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 2
@@ -517,7 +517,7 @@ nick_the_swamp_witch = {
 		culture_group = water_tribe_cultures
 		culture = swampfolk
 		is_female = yes
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -529,7 +529,7 @@ nick_the_swamp_shaman = {
 		age = 16
 		culture_group = water_tribe_cultures
 		culture = swampfolk
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -541,7 +541,7 @@ nick_the_ice_fisher = {
 		age = 16
 		culture_group = water_tribe_cultures
 		trait = fisher
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -559,7 +559,7 @@ nick_the_stone_wall = {
 		culture_group = earth_kingdom_cultures
 		trait = earthbender
 		OR = { trait = brave trait = strong }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -572,7 +572,7 @@ nick_the_immovable = {
 		culture_group = earth_kingdom_cultures
 		trait = earthbender
 		OR = { trait = patient trait = diligent }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -585,7 +585,7 @@ nick_the_mud_slinger = {
 		culture_group = earth_kingdom_cultures
 		trait = earthbender
 		trait = wroth
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -598,7 +598,7 @@ nick_the_granite_shoulders = {
 		culture_group = earth_kingdom_cultures
 		trait = earthbender
 		trait = strong
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 2
@@ -610,7 +610,7 @@ nick_the_deep_earth = {
 		age = 16
 		culture_group = earth_kingdom_cultures
 		trait = seismicsense
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -622,7 +622,7 @@ nick_the_tremor = {
 		age = 16
 		culture_group = earth_kingdom_cultures
 		trait = seismicsense
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -634,7 +634,7 @@ nick_the_earth_listener = {
 		age = 16
 		culture_group = earth_kingdom_cultures
 		trait = seismicsense_nonblind
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -646,7 +646,7 @@ nick_the_steel_fist = {
 		age = 16
 		culture_group = earth_kingdom_cultures
 		trait = metalbender
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 4
@@ -659,7 +659,7 @@ nick_the_iron_warden = {
 		culture_group = earth_kingdom_cultures
 		trait = metalbender
 		is_ruler = yes
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 2
@@ -671,7 +671,7 @@ nick_the_red_mountain = {
 		age = 16
 		culture_group = earth_kingdom_cultures
 		trait = lavabender
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 4
@@ -683,7 +683,7 @@ nick_the_molten_heart = {
 		age = 16
 		culture_group = earth_kingdom_cultures
 		trait = lavabender
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -695,7 +695,7 @@ nick_the_desert_wind = {
 		age = 16
 		culture_group = earth_kingdom_cultures
 		trait = sandbender
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -708,7 +708,7 @@ nick_the_sand_serpent = {
 		culture_group = earth_kingdom_cultures
 		trait = sandbender
 		OR = { trait = deceitful trait = envious }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -720,7 +720,7 @@ nick_the_sand_rider = {
 		age = 16
 		culture_group = earth_kingdom_cultures
 		OR = { trait = sand_racer trait = sand_sailer trait = sandbender }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -732,7 +732,7 @@ nick_the_kyoshi_warrior = {
 		age = 16
 		culture_group = earth_kingdom_cultures
 		trait = kyoshiwarrior
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -744,7 +744,7 @@ nick_the_cactus_juicer = {
 		age = 16
 		culture_group = earth_kingdom_cultures
 		trait = cactusaddict
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 4
@@ -756,7 +756,7 @@ nick_the_paisho_master = {
 		age = 16
 		culture_group = earth_kingdom_cultures
 		trait = paisho
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 2
@@ -768,7 +768,7 @@ nick_the_stargazer = {
 		age = 16
 		culture_group = earth_kingdom_cultures
 		trait = astrologer
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -780,7 +780,7 @@ nick_the_fortuneteller = {
 		age = 16
 		culture_group = earth_kingdom_cultures
 		trait = fortuneteller
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -792,7 +792,7 @@ nick_the_serpent_scholar = {
 		age = 16
 		culture_group = earth_kingdom_cultures
 		trait = serpent_scholar
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -810,7 +810,7 @@ nick_the_whirlwind = {
 		culture_group = air_nomad_cultures
 		trait = airbender
 		OR = { trait = brave trait = wroth }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -823,7 +823,7 @@ nick_the_gentle_wind = {
 		culture_group = air_nomad_cultures
 		trait = airbender
 		OR = { trait = kind trait = patient }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -836,7 +836,7 @@ nick_the_sky_dancer = {
 		culture_group = air_nomad_cultures
 		trait = airbender
 		OR = { trait = master_bender trait = legendary_bender }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -850,7 +850,7 @@ nick_the_four_winds = {
 		trait = airbender
 		learning = 12
 		OR = { trait = master_bender trait = legendary_bender }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -863,7 +863,7 @@ nick_the_leaf_in_the_wind = {
 		culture_group = air_nomad_cultures
 		trait = airbender
 		OR = { trait = diligent trait = content }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -875,7 +875,7 @@ nick_the_void_walker = {
 		age = 16
 		culture_group = air_nomad_cultures
 		trait = voidbender
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 4
@@ -888,7 +888,7 @@ nick_the_sky_bison = {
 		culture_group = air_nomad_cultures
 		trait = airbender
 		OR = { trait = strong trait = brave }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -900,7 +900,7 @@ nick_the_airball_champion = {
 		age = 16
 		culture_group = air_nomad_cultures
 		trait = airball_player
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 4
@@ -912,7 +912,7 @@ nick_the_tattooed_monk = {
 		age = 16
 		culture_group = air_nomad_cultures
 		trait = airnomad_tattoos
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 2
@@ -924,7 +924,7 @@ nick_the_elder_of_the_temple = {
 		age = 16
 		culture_group = air_nomad_cultures
 		trait = airelder
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -936,7 +936,7 @@ nick_the_acolyte = {
 		age = 16
 		culture_group = air_nomad_cultures
 		culture = air_acolytes
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 2
@@ -948,7 +948,7 @@ nick_the_dream_walker = {
 		age = 16
 		culture_group = air_nomad_cultures
 		trait = spiritual_projection
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 4
@@ -964,7 +964,7 @@ nick_the_chi_blocker = {
 	allow = {
 		age = 16
 		trait = chi_blocker
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -975,7 +975,7 @@ nick_the_dancing_blade = {
 	allow = {
 		age = 16
 		OR = { trait = weapon_master trait = weapons_expert }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 2
@@ -990,7 +990,7 @@ nick_the_powder_keg = {
 	allow = {
 		age = 16
 		trait = explosives_expert
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -1002,7 +1002,7 @@ nick_the_song_bird = {
 		age = 16
 		is_female = yes
 		trait = musician
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 2
@@ -1013,7 +1013,7 @@ nick_the_playwright = {
 	allow = {
 		age = 16
 		trait = playwright
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -1024,7 +1024,7 @@ nick_the_gambler = {
 	allow = {
 		age = 16
 		trait = gambler
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 2
@@ -1035,7 +1035,7 @@ nick_the_cook = {
 	allow = {
 		age = 16
 		trait = chef
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 2
@@ -1046,7 +1046,7 @@ nick_the_fisherman = {
 	allow = {
 		age = 16
 		trait = fisher
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 2
@@ -1057,7 +1057,7 @@ nick_the_wanderer = {
 	allow = {
 		age = 16
 		trait = on_journey
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 2
@@ -1069,7 +1069,7 @@ nick_the_hero_of_the_war = {
 		age = 16
 		trait = hyw_veteran
 		OR = { trait = brave trait = diligent }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 1
@@ -1081,7 +1081,7 @@ nick_the_pirate = {
 		age = 16
 		culture_group = outlaw_cultures
 		trait = pirate_trait
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -1093,7 +1093,7 @@ nick_the_plunderer = {
 		age = 16
 		culture_group = outlaw_cultures
 		OR = { trait = brave trait = greedy }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 2
@@ -1104,7 +1104,7 @@ nick_the_viper = {
 	allow = {
 		age = 16
 		trait = poison_expert
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 3
@@ -1116,7 +1116,7 @@ nick_the_warrior_lady = {
 		age = 16
 		is_female = yes
 		OR = { trait = brave trait = duelist }
-		NOT = { is_avatar_trigger = yes }
+		NOT = { AND = { is_avatar_trigger = yes NOT = { has_game_rule = { name = avatar_nicknames value = allowed } } } }
 	}
 	chance = {
 		factor = 2

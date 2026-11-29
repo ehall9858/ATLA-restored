@@ -38,6 +38,10 @@ region_kyoshi_island = {
 	provinces = { 389 }
 }
 
+region_jasmine_island = {
+	provinces = { 685 }
+}
+
 region_boiling_rock = {
 	provinces = { 97 }
 }

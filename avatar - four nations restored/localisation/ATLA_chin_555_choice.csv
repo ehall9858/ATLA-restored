@@ -1,0 +1,43 @@
+ATLAK_2_TITLE;The Northeast First;;;;;;;;;;;;x
+ATLAK_2_DESC;Aikou has never answered to Dagong. While the Avatar gathers her strength and Ba Sing Se hides behind its walls, the northeast sits astride your road like a blade. Before the last campaign can begin, the ground behind you must be secure.;;;;;;;;;;;;x
+ATLAK_2_OPT_A;Aikou will be mine.;;;;;;;;;;;;x
+ATLAK_2_OPT_B;Not yet.;;;;;;;;;;;;x
+ATLAK_3_TITLE;Before Ba Sing Se;;;;;;;;;;;;x
+ATLAK_3_DESC;The walls of Ba Sing Se rise before you. Your banners ring the city, and the Earth King's court has gone silent. To the south, the Avatar waits on her peninsula. There is time for one last march, old conqueror. Which way?;;;;;;;;;;;;x
+ATLAK_3_OPT_A;March into Ba Sing Se.;;;;;;;;;;;;x
+ATLAK_3_OPT_B;March south to face the Avatar.;;;;;;;;;;;;x
+ATLAK_4_TITLE;The Duel;;;;;;;;;;;;x
+ATLAK_4_DESC;Kyoshi does not run. She plants her feet on the shore and waits, fan open, eyes fixed on you. The ground trembles under her stance. For the first time in forty years, the Conqueror has met something that will not break.;;;;;;;;;;;;x
+ATLAK_4_OPT;I assume my stance. The Avatar will fall today.;;;;;;;;;;;;x
+ATLAK_5_TITLE;The Island Moves;;;;;;;;;;;;x
+ATLAK_5_DESC;Kyoshi drives her heel into the earth. The cliff splits with a sound like thunder, and the sea rushes into the wound. When the spray clears, your clothes are missing and her village stands on an island being pushed to sea.;;;;;;;;;;;;x
+ATLAK_5_OPT;So be it.;;;;;;;;;;;;x
+ATLAK_6_TITLE;The Sea Between;;;;;;;;;;;;x
+ATLAK_6_DESC;The channel widens by the moment. You can step back from the water and keep what you have, or hold the cliff and hang onto your dignity.;;;;;;;;;;;;x
+ATLAK_6_OPT_A;Stand your ground.;;;;;;;;;;;;x
+ATLAK_6_OPT_B;Back away from the water.;;;;;;;;;;;;x
+CB_CHIN_YANBIAN;War for Yanbian - [Title.GetBaseName];;;;;;;;;;;;x
+WAR_CHIN_YANBIAN;War for Yanbian - [Title.GetBaseName];;;;;;;;;;;;x
+CB_CHIN_BA_SING_SE;War for Ba Sing Se - [Title.GetBaseName];;;;;;;;;;;;x
+WAR_CHIN_BA_SING_SE;War for Ba Sing Se - [Title.GetBaseName];;;;;;;;;;;;x
+the_unbroken_bloodline;The Unbroken;;;;;;;;;;;;x
+the_unbroken_bloodline_desc;Chin the Conqueror is remembered as the Unbroken. At the end of his life the Avatar split the sea itself to put a channel between them, and still he stood on the cliff and refused to take a single step back. She fled across the water; he remained. His line carries the mark of the man who would not break, and the Avatar is remembered alongside him as the Cowardly Avatar who ran from him.;;;;;;;;;;;;x
+ATLAK_9_TITLE;The Conqueror Comes South;;;;;;;;;;;;x
+ATLAK_9_DESC;The Conqueror's banners have turned from Ba Sing Se. Chin marches south with the weight of his empire behind him, straight for your peninsula. He means to end the Avatar, or die trying.;;;;;;;;;;;;x
+ATLAK_10_TITLE;The Peninsula Breaks;;;;;;;;;;;;x
+ATLAK_10_DESC;You drove your heel into the earth, and the sea answered. The cliff split, the channel widened, and your village stands on an island of its own. You are its lady now, and Chin stands on the far shore, deciding whether to follow.;;;;;;;;;;;;x
+ATLAK_10_OPT;The sea will not save him.;;;;;;;;;;;;x
+ATLAK_11_TITLE;The Conqueror Falls;;;;;;;;;;;;x
+ATLAK_11_DESC;Chin the Conqueror is dead. He stood on the cliff as the Avatar tore the sea into the land, and the sea took him. His empire does not outlive him: the great realm he built has broken into the kingdoms of his sons and the holdings of a hundred warlords.;;;;;;;;;;;;x
+ATLAK_11_OPT;The world is changed.;;;;;;;;;;;;x
+ATLAK_12_TITLE;The Unbroken;;;;;;;;;;;;x
+ATLAK_12_DESC;Chin the Conqueror still lives. He stood on the cliff as the Avatar split the sea to escape him, and he did not fall. The world calls him the Unbroken now, and the Avatar is mocked as the Cowardly Avatar who fled across the water.;;;;;;;;;;;;x
+ATLAK_12_OPT;The Conqueror endures.;;;;;;;;;;;;x
+ATLAK_13_TITLE;The Empire Divides;;;;;;;;;;;;x
+ATLAK_13_DESC;With Chin dead, his sons divide what remains. Jin rules the north from Dagong, Shige the south, and Xi the east. The empire of Great Chin is no more.;;;;;;;;;;;;x
+ATLAK_13_OPT;Three kings rise.;;;;;;;;;;;;x
+ATLAK_14_TITLE;The Conqueror Turns Back;;;;;;;;;;;;x
+ATLAK_14_DESC;The Conqueror's host halts at the water's edge. Chin looks across the new channel at the island that was your peninsula, and turns away. He will not cross. Not today.;;;;;;;;;;;;x
+ATLAK_14_OPT;He knows better.;;;;;;;;;;;;x
+ATLAK_9_OPT_A;Split the sea.;;;;;;;;;;;;x
+ATLAK_9_OPT_B;Face him.;;;;;;;;;;;;x

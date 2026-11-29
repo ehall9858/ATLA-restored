@@ -14,10 +14,11 @@ b_baidapo = castle
 
 # Misc
 culture = southern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 terrain = plains
 
 #History
+556.1.1 = { religion = way_of_chin }
 591.2.3 = { b_nanganjia = temple }
 591.2.3 = { religion = earth_spirituality }
 612.4.7 = { b_tu_zin = city }

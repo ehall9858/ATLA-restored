@@ -1,6 +1,7 @@
 21500 = {
 	name = "Masaharu"
 	dynasty = 2590
+	father = 610413
 	religion = "the_divided"
 	culture = western_earth_culture
 	511.11.3 = {
@@ -1447,6 +1448,7 @@
 21596 = {
 	name = "How"
 	dynasty = 2595
+	father = 610397
 	religion = "the_divided"
 	culture = western_earth_culture
 	511.9.19 = {
@@ -3089,6 +3091,7 @@
 21701 = {
 	name = "Yi-Ming"
 	dynasty = 2601
+	father = 610304
 	religion = "the_divided"
 	culture = western_earth_culture
 	508.8.13 = {
@@ -4453,6 +4456,8 @@
 21789 = {
 	name = "Gou'er"
 	dynasty = 2605
+	father = 610438
+	mother = 610332
 	religion = "earth_spirituality"
 	culture = western_earth_culture
 	511.4.27 = {
@@ -5920,6 +5925,7 @@
 21886 = {
 	name = "Ho"
 	dynasty = 2609
+	father = 610057
 	religion = "earth_spirituality"
 	culture = western_earth_culture
 	trait = earthbender
@@ -7121,6 +7127,8 @@
 21962 = {
 	name = "Tao-Long"
 	dynasty = 2614
+	father = 610380
+	mother = 610132
 	religion = "earth_spirituality"
 	culture = western_earth_culture
 	507.2.7 = {
@@ -8494,6 +8502,8 @@
 22052 = {
 	name = "Stei-Fen"
 	dynasty = 2617
+	father = 610156
+	mother = 610023
 	religion = "earth_spirituality"
 	culture = western_earth_culture
 	trait = earthbender
@@ -9832,6 +9842,7 @@
 22139 = {
 	name = "Ping-Bai"
 	dynasty = 2621
+	father = 610389
 	religion = "earth_spirituality"
 	culture = western_earth_culture
 	trait = earthbender
@@ -11130,6 +11141,7 @@
 22219 = {
 	name = "Gai-Ree"
 	dynasty = 2626
+	father = 610069
 	religion = "the_divided"
 	culture = western_earth_culture
 	trait = earthbender
@@ -12579,6 +12591,7 @@
 22308 = {
 	name = "Cao"
 	dynasty = 2632
+	father = 610211
 	religion = "earth_spirituality"
 	culture = western_earth_culture
 	trait = earthbender
@@ -13856,6 +13869,7 @@
 22387 = {
 	name = "Wei"
 	dynasty = 2639
+	father = 610504
 	religion = "the_divided"
 	culture = western_earth_culture
 	trait = earthbender
@@ -15454,6 +15468,7 @@
 22486 = {
 	name = "Gopala"
 	dynasty = 2646
+	father = 610097
 	religion = "the_divided"
 	culture = western_earth_culture
 	trait = earthbender
@@ -17104,6 +17119,7 @@
 22587 = {
 	name = "Ru"
 	dynasty = 2651
+	father = 610443
 	religion = "the_divided"
 	culture = western_earth_culture
 	trait = earthbender
@@ -18634,6 +18650,7 @@
 22682 = {
 	name = "Gansu"
 	dynasty = 2657
+	father = 610456
 	religion = "the_divided"
 	culture = western_earth_culture
 	trait = earthbender
@@ -20008,6 +20025,8 @@
 22768 = {
 	name = "Baatar"
 	dynasty = 2662
+	father = 610237
+	mother = 610127
 	religion = "the_great_serpent"
 	culture = western_earth_culture
 	510.3.16 = {
@@ -21440,6 +21459,8 @@
 22863 = {
 	name = "Gow"
 	dynasty = 2667
+	father = 610359
+	mother = 610164
 	religion = "the_great_serpent"
 	culture = western_earth_culture
 	trait = earthbender
@@ -24702,6 +24723,7 @@
 23063 = {
 	name = "Bo"
 	dynasty = 2675
+	father = 610056
 	religion = "the_great_serpent"
 	culture = western_earth_culture
 	511.1.9 = {
@@ -25967,6 +25989,7 @@
 23142 = {
 	name = "Ping"
 	dynasty = 2683
+	father = 610502
 	religion = "the_great_serpent"
 	culture = western_earth_culture
 	trait = earthbender
@@ -27362,6 +27385,7 @@
 23228 = {
 	name = "Wuge"
 	dynasty = 2689
+	father = 610407
 	religion = "the_divided"
 	culture = western_earth_culture
 	trait = earthbender
@@ -28841,6 +28865,7 @@
 23319 = {
 	name = "Bo"
 	dynasty = 2693
+	father = 610107
 	religion = "earth_spirituality"
 	culture = western_earth_culture
 	trait = earthbender
@@ -30545,6 +30570,7 @@
 23422 = {
 	name = "Aiwei"
 	dynasty = 2699
+	father = 610466
 	religion = "earth_spirituality"
 	culture = western_earth_culture
 	508.7.17 = {
@@ -31882,6 +31908,7 @@
 23509 = {
 	name = "Dong-Min"
 	dynasty = 2703
+	father = 610454
 	religion = "earth_spirituality"
 	culture = western_earth_culture
 	trait = earthbender
@@ -33233,6 +33260,7 @@
 23591 = {
 	name = "Ping-Bai"
 	dynasty = 2709
+	father = 610059
 	religion = "earth_spirituality"
 	culture = western_earth_culture
 	508.4.27 = {
@@ -34658,6 +34686,7 @@
 23681 = {
 	name = "Zaheer"
 	dynasty = 2715
+	father = 610428
 	religion = "the_divided"
 	culture = western_earth_culture
 	trait = earthbender
@@ -36160,6 +36189,7 @@
 23775 = {
 	name = "Hong"
 	dynasty = 2719
+	father = 610229
 	religion = "the_great_serpent"
 	culture = western_earth_culture
 	trait = earthbender
@@ -37682,6 +37712,7 @@
 23869 = {
 	name = "Tolui"
 	dynasty = 2726
+	father = 610189
 	religion = "omashuan_ethics"
 	culture = "omashuan"
 	512.1.7 = {
@@ -38902,6 +38933,7 @@
 23950 = {
 	name = "Wenshunu"
 	dynasty = 2733
+	father = 610386
 	religion = "earth_spirituality"
 	culture = "omashuan"
 	512.12.25 = {
@@ -40164,6 +40196,7 @@
 24036 = {
 	name = "Kuon"
 	dynasty = 2735
+	father = 610110
 	religion = "earth_spirituality"
 	culture = western_earth_culture
 	trait = earthbender
@@ -41260,6 +41293,7 @@
 24209 = {
 	name = "Shen-Long"
 	dynasty = 2745
+	father = 610445
 	religion = "omashuan_ethics"
 	culture = "omashuan"
 	512.2.7 = {
@@ -42552,6 +42586,7 @@
 24289 = {
 	name = "Yuan"
 	dynasty = 2753
+	father = 610113
 	religion = "omashuan_ethics"
 	culture = "omashuan"
 	trait = earthbender
@@ -43939,6 +43974,7 @@
 24375 = {
 	name = "Xian"
 	dynasty = 2759
+	father = 610364
 	religion = "omashuan_ethics"
 	culture = "omashuan"
 	trait = earthbender
@@ -45478,6 +45514,7 @@
 24470 = {
 	name = "Yuu"
 	dynasty = 2765
+	father = 610467
 	religion = "omashuan_ethics"
 	culture = "omashuan"
 	trait = earthbender
@@ -47752,6 +47789,7 @@
 24659 = {
 	name = "Gang"
 	dynasty = 2777
+	father = 610496
 	religion = "earth_spirituality"
 	culture = western_earth_culture
 	509.1.10 = {
@@ -49096,6 +49134,7 @@
 24753 = {
 	name = "Saikhan"
 	dynasty = 2783
+	father = 610155
 	religion = "omashuan_ethics"
 	culture = "omashuan"
 	trait = earthbender
@@ -50550,6 +50589,7 @@
 24843 = {
 	name = "He-Long"
 	dynasty = 2789
+	father = 610026
 	religion = "omashuan_ethics"
 	culture = "omashuan"
 	510.1.6 = {
@@ -51875,6 +51915,7 @@
 24931 = {
 	name = "Xiuge"
 	dynasty = 2799
+	father = 610005
 	religion = "omashuan_ethics"
 	culture = "omashuan"
 	507.7.22 = {
@@ -53420,6 +53461,7 @@
 25033 = {
 	name = "Todogen"
 	dynasty = 2804
+	father = 610419
 	religion = "earth_spirituality"
 	culture = western_earth_culture
 	508.7.6 = {
@@ -54553,6 +54595,7 @@
 25109 = {
 	name = "Gan"
 	dynasty = 3977
+	father = 610357
 	religion = "the_divided"
 	culture = western_earth_culture
 	add_trait = "uncouth"
@@ -54565,6 +54608,7 @@
 }
 25110 = {
 	name = "Zhang"
+	father = 610266
 	female = yes
 	religion = "the_divided"
 	culture = western_earth_culture

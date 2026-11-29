@@ -12,11 +12,12 @@ b_douyuzhen = castle
 #b_xinzhuangboa = castle
 
 # Misc
-culture = southern_earth_culture
-religion = way_of_chin
+culture = huizhou_culture
+religion = earth_spirituality
 terrain = forest
 
 #History
+556.1.1 = { religion = way_of_chin }
 601.5.3 = { b_neibuxi = temple }
 601.5.3 = { religion = earth_spirituality }
 698.11.3 = { b_guchengdianzhen = city }

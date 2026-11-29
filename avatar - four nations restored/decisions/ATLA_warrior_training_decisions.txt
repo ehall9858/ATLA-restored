@@ -26,6 +26,7 @@ targetted_decisions = {
 			NOT = { trait = incapable }
 			prisoner = no
 			NOT = { is_any_bender_trigger = yes }
+			NOT = { is_air_nomad_bender_culture_trigger = yes }
 			OR = {
 				has_warrior_tier_trigger = yes
 				martial = 12
@@ -36,6 +37,7 @@ targetted_decisions = {
 			age = 6
 			NOT = { trait = incapable }
 			NOT = { is_any_bender_trigger = yes }
+			NOT = { is_air_nomad_bender_culture_trigger = yes }
 			OR = {
 				mother = { character = FROM }
 				father = { character = FROM }

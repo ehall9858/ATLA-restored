@@ -13,9 +13,9 @@ b_bei = castle
 
 # Misc
 culture = earth_islander
-religion = pirate_faith
-
+religion = pirates_code
 #History
+560.1.1 = { religion = pirate_faith }
 598.4.3 = { religion = earth_spirituality }
 601.2.5 = { b_wah = temple }
 621.5.13 = { b_hou = castle }

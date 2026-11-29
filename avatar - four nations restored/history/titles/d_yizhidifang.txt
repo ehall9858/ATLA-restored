@@ -1,9 +1,27 @@
+440.1.1 = {
+	holder = 600296
+	government = desert_tribal_government
+	law = succ_gavelkind
+	law = cognatic_succession
+	law = law_voting_power_1
+	law = war_voting_power_1
+}
+
+475.1.1 = {
+	holder = 610300
+}
 509.7.15 = {
 	holder = 13600
 	law = succ_gavelkind
 	law = cognatic_succession
 	law = law_voting_power_1
 	law = war_voting_power_1
+}
+550.6.1 = {
+	liege = e_chin_empire
+}
+560.12.12 = {
+	liege = 0
 }
 569.1.7 = {
 	holder = 13607

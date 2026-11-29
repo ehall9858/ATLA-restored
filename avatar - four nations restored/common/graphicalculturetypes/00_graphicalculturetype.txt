@@ -63,6 +63,9 @@ airacogfx = {
 sandbendergfx = {
 	skin_tone = 1
 }
+huizhougfx = {
+	skin_tone = 1
+}
 republicgfx = {
 	skin_tone = 0
 }

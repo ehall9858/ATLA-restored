@@ -6,7 +6,7 @@ avatar_focus.1.b;Shape the world's politics;;;;;;;;;;;x
 avatar_focus.1.c;Walk among the people;;;;;;;;;;;x
 avatar_focus.1.d;Master the martial path;;;;;;;;;;;x
 pursue_avatar_focus;Pursue Your Avatar Focus;;;;;;;;;;;x
-pursue_avatar_focus_desc;Spend the year developing the path you have chosen as the Avatar.;;;;;;;;;;;x
+pursue_avatar_focus_desc;Spend the coming months developing the path you have chosen as the Avatar. Taking up the work yourself ends automatic pursuit.;;;;;;;;;;;x
 choose_avatar_focus;Choose Your Avatar Focus;;;;;;;;;;;x
 choose_avatar_focus_desc;Decide what kind of Avatar you will be: spiritual guide, political leader, wandering sage, or warrior.;;;;;;;;;;;x
 avatar_focus.10.t;A Moment to Follow My Path;;;;;;;;;;;x
@@ -197,6 +197,11 @@ focus_master_spiritual;Master of the Spirit;;;;;;;;;;;x
 focus_master_political;Master of Statecraft;;;;;;;;;;;x
 focus_master_wandering;Master of the Road;;;;;;;;;;;x
 focus_master_martial;Master of War;;;;;;;;;;;x
+focus_master_spiritual_desc;The spirits answer when this Avatar calls. Years of meditation have opened the world beyond, and it no longer feels distant.;;;;;;;;;;;x
+focus_master_political_desc;This Avatar has spent a lifetime reading zongdu, envoys and rival lords, and few can outmanoeuvre them at court.;;;;;;;;;;;x
+focus_master_wandering_desc;This Avatar has walked every road of the four nations, and the road has taught them more than any temple could.;;;;;;;;;;;x
+focus_master_martial_desc;This Avatar has tested themselves against soldiers, benders and killers, and has never yet been found wanting.;;;;;;;;;;;x
+avatar_focus_point_gain;Avatar Focus Point +1;;;;;;;;;;;x
 avatar_focus_change_cooldown;A New Path;;;;;;;;;;;x
 avatar_focus.2.t;Walk a Different Path;;;;;;;;;;;x
 avatar_focus.2.desc;I have been one kind of Avatar long enough to know its limits, and my own. The other roads are still open to me, though whatever I have learned on this one will not walk them with me.;;;;;;;;;;;x
@@ -252,3 +257,30 @@ avatar_focus.233.t;The Grand Tournament;;;;;;;;;;;x
 avatar_focus.233.desc;The Avatar has called a tournament, and every soldier with a name worth having has come. They will remember who presided over it. They will remember far longer who won it.;;;;;;;;;;;x
 avatar_focus.233.a;Preside, and reward the worthy;;;;;;;;;;;x
 avatar_focus.233.b;Enter the lists myself;;;;;;;;;;;x
+avatar_focus.250.t;The Avatar's Path;;;;;;;;;;;x
+avatar_focus_status_0;Rank 1 of the path. 0 of 18 undertakings completed, 3 more until Rank 2.;;;;;;;;;;;x
+avatar_focus_status_1;Rank 1 of the path. 1 of 18 undertakings completed, 2 more until Rank 2.;;;;;;;;;;;x
+avatar_focus_status_2;Rank 1 of the path. 2 of 18 undertakings completed, 1 more until Rank 2.;;;;;;;;;;;x
+avatar_focus_status_3;Rank 2 of the path. 3 of 18 undertakings completed, 4 more until Rank 3.;;;;;;;;;;;x
+avatar_focus_status_4;Rank 2 of the path. 4 of 18 undertakings completed, 3 more until Rank 3.;;;;;;;;;;;x
+avatar_focus_status_5;Rank 2 of the path. 5 of 18 undertakings completed, 2 more until Rank 3.;;;;;;;;;;;x
+avatar_focus_status_6;Rank 2 of the path. 6 of 18 undertakings completed, 1 more until Rank 3.;;;;;;;;;;;x
+avatar_focus_status_7;Rank 3 of the path. 7 of 18 undertakings completed, 5 more until Rank 4.;;;;;;;;;;;x
+avatar_focus_status_8;Rank 3 of the path. 8 of 18 undertakings completed, 4 more until Rank 4.;;;;;;;;;;;x
+avatar_focus_status_9;Rank 3 of the path. 9 of 18 undertakings completed, 3 more until Rank 4.;;;;;;;;;;;x
+avatar_focus_status_10;Rank 3 of the path. 10 of 18 undertakings completed, 2 more until Rank 4.;;;;;;;;;;;x
+avatar_focus_status_11;Rank 3 of the path. 11 of 18 undertakings completed, 1 more until Rank 4.;;;;;;;;;;;x
+avatar_focus_status_12;Rank 4 of the path. 12 of 18 undertakings completed, 6 more until Rank 5.;;;;;;;;;;;x
+avatar_focus_status_13;Rank 4 of the path. 13 of 18 undertakings completed, 5 more until Rank 5.;;;;;;;;;;;x
+avatar_focus_status_14;Rank 4 of the path. 14 of 18 undertakings completed, 4 more until Rank 5.;;;;;;;;;;;x
+avatar_focus_status_15;Rank 4 of the path. 15 of 18 undertakings completed, 3 more until Rank 5.;;;;;;;;;;;x
+avatar_focus_status_16;Rank 4 of the path. 16 of 18 undertakings completed, 2 more until Rank 5.;;;;;;;;;;;x
+avatar_focus_status_17;Rank 4 of the path. 17 of 18 undertakings completed, 1 more until Rank 5.;;;;;;;;;;;x
+avatar_focus_status_18;Rank 5, the summit of the path. All 18 undertakings are complete.;;;;;;;;;;;x
+avatar_focus.250.a;Carry on;;;;;;;;;;;x
+view_avatar_focus;The Avatar's Path;;;;;;;;;;;x
+view_avatar_focus_desc;Take stock of the path walked so far, and see what remains before the next rank.;;;;;;;;;;;x
+auto_pursue_avatar_focus;Pursue Your Avatar Focus Automatically;;;;;;;;;;;x
+auto_pursue_avatar_focus_desc;Let the Avatar keep to the chosen path alone, taking the safe route through an undertaking every six months until you take charge again.;;;;;;;;;;;x
+stop_auto_avatar_focus;Return to Manual Pursuit;;;;;;;;;;;x
+stop_auto_avatar_focus_desc;End automatic pursuit and choose each undertaking yourself again.;;;;;;;;;;;x

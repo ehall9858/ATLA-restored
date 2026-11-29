@@ -1,0 +1,34 @@
+# Bender Density alternate-start helpers.
+#
+# Give the character the bending element of their nation. Characters outside
+# the four nations (pirates, republics, colonials) get a random element.
+# A bending tier is added afterwards so the character is a functioning bender
+# rather than just carrying an element trait.
+
+atla_make_bender_effect = {
+	trigger_switch = {
+		on_trigger = culture_group
+		water_tribe_cultures = { add_trait = waterbender }
+		earth_kingdom_cultures = { add_trait = earthbender }
+		fire_nation_cultures = { add_trait = firebender }
+		air_nomad_cultures = { add_trait = airbender }
+	}
+	if = {
+		limit = { NOT = { is_any_bender_trigger = yes } }
+		random_list = {
+			25 = { add_trait = waterbender }
+			25 = { add_trait = earthbender }
+			25 = { add_trait = firebender }
+			25 = { add_trait = airbender }
+		}
+	}
+	if = {
+		limit = { NOT = { is_bender_trigger = yes } }
+		random_list = {
+			900 = { add_trait = competent_bender }
+			80 = { add_trait = powerful_bender }
+			15 = { add_trait = master_bender }
+			5 = { add_trait = legendary_bender }
+		}
+	}
+}

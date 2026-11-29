@@ -12,7 +12,7 @@ b_xinzang = tribal
 #b_sahala = castle
 
 # Misc
-culture = fire_islander
+culture = hono_islander
 religion = fire_spirituality
 
 #History

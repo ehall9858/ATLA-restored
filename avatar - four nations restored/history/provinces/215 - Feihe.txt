@@ -12,10 +12,11 @@ b_feihe = castle
 
 # Misc
 culture = pirate_culture
-religion = pirate_faith
+religion = pirates_code
 terrain = forest
 
 #History
+560.1.1 = { religion = pirate_faith }
 609.9.11 = { b_gaipan = castle }
 #841.6.3 = { religion = fire_nation_imperialism }
 #841.6.3 = { culture = colonial }

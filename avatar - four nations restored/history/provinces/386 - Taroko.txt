@@ -13,9 +13,9 @@ b_manila = city
 
 # Misc
 culture = earth_islander
-religion = pirate_faith
-
+religion = pirates_code
 #History
+560.1.1 = { religion = pirate_faith }
 642.2.5 = { religion = earth_spirituality }
 701.3.13 = { b_banton = temple }
 956.2.14 = { b_marinduque = castle }

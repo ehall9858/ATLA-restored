@@ -86,4 +86,37 @@ decisions = {
 			}
 		}
 	}
+
+	seek_legendary_bending = {
+		is_high_prio = yes
+		ai = no
+
+		potential = {
+			trait = master_bender
+			NOT = { trait = legendary_bender }
+			is_adult = yes
+			NOT = { trait = incapable }
+			prisoner = no
+			NOT = { has_character_modifier = legendary_seeking_cooldown }
+			OR = {
+				is_legendary_material_bender_trigger = yes
+				is_avatar_trigger = yes
+			}
+		}
+
+		allow = {
+			prestige = 500
+			piety = 100
+		}
+
+		effect = {
+			prestige = -500
+			piety = -100
+			add_character_modifier = {
+				modifier = legendary_seeking_cooldown
+				years = 5
+			}
+			character_event = { id = atla_bending_rarity.20 }
+		}
+	}
 }

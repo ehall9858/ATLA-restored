@@ -1,0 +1,41 @@
+namespace = atla_lowborn
+
+# Keep lowborn Avatars lowborn.
+character_event = {
+	id = atla_lowborn.1
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		is_avatar_trigger = yes
+		is_lowborn = no
+		NOT = { has_character_flag = is_aang }
+		OR = {
+			has_character_flag = avatar_born_lowborn
+			AND = {
+				father = { is_lowborn = yes }
+				mother = { is_lowborn = yes }
+			}
+		}
+	}
+
+	immediate = {
+		dynasty = none
+	}
+}
+
+# Align lowborn Avatar parents' portraits with their culture.
+character_event = {
+	id = atla_lowborn.2
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		is_lowborn = yes
+		any_child = { is_avatar_trigger = yes }
+	}
+
+	immediate = {
+		set_graphical_culture = THIS
+	}
+}

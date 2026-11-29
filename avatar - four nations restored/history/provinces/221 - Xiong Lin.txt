@@ -12,10 +12,11 @@ b_myeonghwaghage = tribal
 
 # Misc
 culture = northern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 terrain = forest
 
 #History
+556.1.1 = { religion = way_of_chin }
 619.8.4 = { religion = earth_spirituality }
 619.8.4 = { b_pyeonghwa = temple }
 652.3.14 = { b_myeonghwaghage = castle }

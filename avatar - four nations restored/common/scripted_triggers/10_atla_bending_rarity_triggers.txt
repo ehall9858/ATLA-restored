@@ -43,7 +43,9 @@ is_legendary_material_bender_trigger = {
 	NOT = { trait = incapable }
 	is_adult = yes
 	OR = {
-		combat_rating = 115
+		combat_rating = 100
+		martial = 15
+		learning = 18
 		trait = genius
 		AND = {
 			OR = {

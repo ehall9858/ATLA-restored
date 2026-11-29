@@ -27,5 +27,6 @@ religion = fortune_telling
 936.11.8 = { culture = republic_city }
 936.11.8 = { b_shaanxi_1 = city }
 936.11.8 = { b_haikou_1 = city }
+936.11.8 = { b_giam_1 = city }
 951.3.14 = { b_wuxi_1 = city }
 968.4.7 = { b_zhuhai_1 = castle }

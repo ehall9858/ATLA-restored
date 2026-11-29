@@ -693,7 +693,7 @@ religion_doctrine = {
 					OR = { 
 						religion_group = fire_religions
 						religion = ba_sing_se_cultural_heritage
-						religion = way_of_chin
+						is_conqueror_faith_trigger = yes
 						religion = omashuan_ethics
 					}
 				}
@@ -1474,14 +1474,14 @@ religion_doctrine = {
 			has_game_started = yes
 			OR = {
 				religion = ba_sing_se_cultural_heritage
-				religion = way_of_chin
+				is_conqueror_faith_trigger = yes
 			}
 
 		}
 		trigger = {
 			OR = {
 				religion = ba_sing_se_cultural_heritage
-				religion = way_of_chin
+				is_conqueror_faith_trigger = yes
 			}
 			NOR = { 
 				has_selected_religion_feature = religion_monastic
@@ -1840,7 +1840,7 @@ religion_leadership = {
 						character = yes 
 						OR = { 
 							religion = ba_sing_se_cultural_heritage
-							religion = way_of_chin
+							is_conqueror_faith_trigger = yes
 							religion_group = fire_religions
 							religion = the_great_swamp
 						}
@@ -1859,7 +1859,7 @@ religion_leadership = {
 						character = yes 
 						OR = { 
 							religion = ba_sing_se_cultural_heritage
-							religion = way_of_chin
+							is_conqueror_faith_trigger = yes
 							religion_group = fire_religions
 							religion = the_great_swamp
 						}

@@ -913,6 +913,7 @@ e_ji = {
 				color2 = { 255 255 255 }
 
 				holy_site = pirate_faith
+				holy_site = pirates_code
 				
 
 				b_puan = { }
@@ -1363,6 +1364,7 @@ e_ji = {
 				color2 = { 255 255 255 }
 
 				holy_site = pirate_faith
+				holy_site = pirates_code
 				
 
 				b_haijing = { }
@@ -2646,6 +2648,7 @@ e_xin = {
 				color2 = { 255 255 255 }
 
 				holy_site = pirate_faith
+				holy_site = pirates_code
 
 				b_feihe = { }
 				b_gaipan = { }
@@ -2726,14 +2729,20 @@ e_nanzhou = {
 		culture = earth_islander
 
 		allow = {
-			religion = followers_of_kyoshi
+			OR = {
+				religion = followers_of_kyoshi
+				has_character_flag = is_kyoshi
+			}
 		}
 
 		d_kyoshi_island = {
 			color = { 31 178 109 }
 			color2 = { 255 255 255 }
 			allow = {
-				religion = followers_of_kyoshi
+				OR = {
+					religion = followers_of_kyoshi
+					has_character_flag = is_kyoshi
+				}
 			}
 			capital = 389 # c_kyoshi_island
 
@@ -2746,6 +2755,7 @@ e_nanzhou = {
 				holy_site = unificationism
 				holy_site = the_great_serpent
 				holy_site = earth_monarchism
+				holy_site = jasmine_spirituality
 
 				b_kyoshi_island = { }
 				b_kyoshi_warrior_lodge = { }
@@ -3110,6 +3120,7 @@ e_nanzhou = {
 			c_jichung = {
 				color = { 40 110  90 }
 				
+				b_port_tuugaq = { }
 				b_longtai = { }
 				b_baosung = { }
 			}
@@ -3125,6 +3136,7 @@ e_nanzhou = {
 				color2 = { 255 255 255 }
 
 				holy_site = pirate_faith
+				holy_site = pirates_code
 				
 
 				b_bei = { }

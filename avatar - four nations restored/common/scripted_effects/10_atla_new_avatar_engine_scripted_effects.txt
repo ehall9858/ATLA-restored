@@ -12,6 +12,23 @@ create_new_avatar_effect = {
 		limit = {
 			has_global_flag = avatar_dead
 		}
+		# If the previous Avatar was genuinely lowborn, keep the line lowborn.
+		# Aang is flagged lowborn for the UI but has his canon dynasty, so he
+		# is excluded from the lineage lock.
+		if = {
+			limit = {
+				OR = {
+					has_character_flag = avatar_born_lowborn
+					is_lowborn = yes
+					AND = {
+						father = { is_lowborn = yes }
+						mother = { is_lowborn = yes }
+					}
+				}
+				NOT = { has_character_flag = is_aang }
+			}
+			set_global_flag = avatar_lowborn_lineage
+		}
 		# switch cycle
 		new_avatar_cycle_effect = yes
 		# activate title before generation of new avatar
@@ -35,6 +52,7 @@ create_new_avatar_effect = {
 				create_new_air_avatar_effect = yes
 			}
 		}
+		clr_global_flag = avatar_lowborn_lineage
 		set_global_flag = avatar_unrevealed
 		clear_global_event_target = global_avatar
 		clr_global_flag = avatar_available
@@ -53,6 +71,21 @@ create_new_avatar_effect = {
 			set_player_character = event_target:new_avatar
 		}
 		event_target:new_avatar = {
+			# A lowborn Avatar can pick up a generated dynasty when the title
+			# or player switch happens. Clear it so the house stays Lowborn.
+			if = {
+				limit = {
+					NOT = { has_character_flag = is_aang }
+					OR = {
+						has_character_flag = avatar_born_lowborn
+						AND = {
+							father = { is_lowborn = yes }
+							mother = { is_lowborn = yes }
+						}
+					}
+				}
+				dynasty = none
+			}
 			save_global_event_target_as = global_avatar
 			save_persistent_event_target = { name = the_avatar scope = THIS }
 			location = {
@@ -73,6 +106,34 @@ create_new_avatar_effect = {
 		}
 		clear_global_avatar_event_targets_effect = yes
 	}
+}
+
+roll_avatar_lifespan_effect = {
+    if = {
+        limit = { NOT = { has_character_flag = avatar_lifespan_set } }
+        if = {
+            limit = { is_canon_avatar_protected_trigger = yes }
+        }
+        else = {
+            set_character_flag = avatar_lifespan_set
+            if = {
+                limit = { has_character_flag = avatar_generated_canon }
+                set_character_flag = avatar_lifespan_normal
+            }
+            else = {
+                random_list = {
+                    7 = {
+                        set_character_flag = avatar_lifespan_short
+                        remove_trait = strong
+                        add_trait = weak
+                    }
+                    43 = { set_character_flag = avatar_lifespan_normal }
+                    35 = { set_character_flag = avatar_lifespan_long }
+                    15 = { set_character_flag = avatar_lifespan_legendary }
+                }
+            }
+        }
+    }
 }
 
 # change the element in the cycle to next: water, earth, fire, air, water ...
@@ -164,6 +225,7 @@ generate_new_avatar_effect = {
 			new_character = {
 				# avatar effects
 				save_event_target_as = new_avatar
+				roll_avatar_lifespan_effect = yes
 				# family effects
 				set_mother = event_target:mother_of_avatar
 				set_father = event_target:father_of_avatar
@@ -173,9 +235,16 @@ generate_new_avatar_effect = {
 					grant_title = event_target:new_avatar
 				}
 				set_defacto_liege = THIS
+				# Landing can auto-create a dynasty. A lowborn Avatar must
+				# remain lowborn.
+				dynasty = none
 			}
 		}
 		30 = {
+			modifier = {
+				factor = 0
+				has_global_flag = avatar_lowborn_lineage
+			}
 			modifier = {
 				factor = 0
 				NOT = {
@@ -201,6 +270,7 @@ generate_new_avatar_effect = {
 			new_character = {
 				# avatar effects
 				save_event_target_as = new_avatar
+				roll_avatar_lifespan_effect = yes
 				# family effects
 				set_mother = event_target:mother_of_avatar
 				set_father = event_target:father_of_avatar
@@ -229,6 +299,7 @@ generate_new_air_avatar_effect = {
 	new_character = {
 		# avatar effects
 		save_event_target_as = new_avatar
+		roll_avatar_lifespan_effect = yes
 		find_suitable_liege_for_air_avatar_effect = yes
 		culture = event_target:liege_of_air_avatar		# set the actual culture
 		set_guardian = event_target:liege_of_air_avatar
@@ -237,6 +308,7 @@ generate_new_air_avatar_effect = {
 			grant_title = event_target:new_avatar
 		}
 		set_defacto_liege = event_target:liege_of_air_avatar
+		dynasty = none
 	}
 }
 
@@ -275,7 +347,11 @@ find_suitable_family_for_avatar_effect = {
 # Tribe). The template character is read for culture/religion ONLY - it is
 # never used as an actual parent.
 find_suitable_lowborn_family_for_avatar_effect = {
-	# 1. Pick a random bender of the coming element as a culture/religion template.
+	# 1. Pick a random bender of the coming element as a culture/religion
+	# template. Clear the old target first: if the world has no suitable
+	# bender, a stale target from the previous Avatar would otherwise give
+	# the new mother the wrong culture and portrait.
+	clear_event_target = avatar_culture_template
 	random_character = {
 		limit = {
 			is_adult = yes
@@ -300,7 +376,7 @@ find_suitable_lowborn_family_for_avatar_effect = {
 		save_event_target_as = avatar_culture_template
 	}
 
-	# 2. Generate a lowborn bender mother from scratch.
+	# 2. Generate a lowborn mother from scratch.
 	create_character = {
 		dynasty = none
 		female = yes
@@ -330,19 +406,37 @@ find_suitable_lowborn_family_for_avatar_effect = {
 			culture = fire_imperial_culture
 			religion = fire_spirituality
 		}
-		# make sure the mother is a bender of the coming element
+		# The template can be stale or a mixed culture. The mother must
+		# belong to the coming element's culture group.
 		if = {
-			limit = { has_global_flag = avatar_water }
-			add_trait = waterbender
+			limit = {
+				has_global_flag = avatar_water
+				NOT = { culture_group = water_tribe_cultures }
+			}
+			culture = southern_water_culture
+			religion = southern_spirituality
 		}
-		else_if = {
-			limit = { has_global_flag = avatar_earth }
-			add_trait = earthbender
+		if = {
+			limit = {
+				has_global_flag = avatar_earth
+				NOT = { culture_group = earth_kingdom_cultures }
+			}
+			culture = eastern_earth_culture
+			religion = earth_spirituality
 		}
-		else_if = {
-			limit = { has_global_flag = avatar_fire }
-			add_trait = firebender
+		if = {
+			limit = {
+				has_global_flag = avatar_fire
+				NOT = { culture_group = fire_nation_cultures }
+			}
+			culture = fire_imperial_culture
+			religion = fire_spirituality
 		}
+		# Keep the portrait set in step with the final culture. The effect
+		# takes a culture or character, not a graphical-culture token; using
+		# an invalid token leaves the mother with the random culture's old
+		# portrait (e.g. a Water Tribe or Air Nomad face on an Earth mother).
+		set_graphical_culture = THIS
 	}
 
 	# 3. Generate a lowborn father from scratch in the mother's court.
@@ -360,9 +454,51 @@ find_suitable_lowborn_family_for_avatar_effect = {
 			add_spouse = event_target:mother_of_avatar
 		}
 	}
+
+	# 4. One parent is the bender of the coming element. Randomise which
+	# parent so lowborn Avatars do not always get a bender mother.
+	random_list = {
+		50 = {
+			event_target:mother_of_avatar = {
+				add_avatar_parent_bending_effect = yes
+			}
+		}
+		50 = {
+			event_target:father_of_avatar = {
+				add_avatar_parent_bending_effect = yes
+			}
+		}
+	}
+
 	find_suitable_liege_for_avatar_effect = yes
 	find_suitable_teacher_for_avatar_effect = yes
 }
+
+# Give one lowborn Avatar parent the coming element and a bending tier.
+add_avatar_parent_bending_effect = {
+	if = {
+		limit = { has_global_flag = avatar_water }
+		add_trait = waterbender
+	}
+	else_if = {
+		limit = { has_global_flag = avatar_earth }
+		add_trait = earthbender
+	}
+	else_if = {
+		limit = { has_global_flag = avatar_fire }
+		add_trait = firebender
+	}
+	if = {
+		limit = { NOT = { is_bender_trigger = yes } }
+		random_list = {
+			80 = { add_trait = competent_bender }
+			15 = { add_trait = powerful_bender }
+			4 = { add_trait = master_bender }
+			1 = { add_trait = legendary_bender }
+		}
+	}
+}
+
 
 find_suitable_liege_for_avatar_effect = {
 	event_target:mother_of_avatar = {
@@ -465,6 +601,8 @@ generate_avatar_roku_effect = {
 	}
 	new_character = {
 		save_event_target_as = new_avatar
+		set_character_flag = avatar_generated_canon
+		roll_avatar_lifespan_effect = yes
 		set_mother = event_target:mother_of_avatar
 		set_father = event_target:father_of_avatar
 		# add titular duchy to avatar
@@ -560,6 +698,8 @@ generate_avatar_aang_effect = {
 	}
 	new_character = {
 		save_event_target_as = new_avatar
+		set_character_flag = avatar_generated_canon
+		roll_avatar_lifespan_effect = yes
 		culture = southern_air_nomad
 		# add titular duchy to avatar
 		d_avatar_unrevealed = {
@@ -1118,5 +1258,118 @@ waterbending_sparring_with_teacher_effect = {
 				}
 			}
 		}
+	}
+}
+
+# Records the dying Avatar's eulogy data as global flags and global event
+# targets, so the death event can read it without depending on event scope.
+atla_eulogy_setup_effect = {
+	if = {
+		limit = {
+			OR = {
+				trait = avatar
+				trait = fullyrealisedavatar
+				has_character_flag = avatar_revealed
+				has_character_flag = avatar_unrevealed
+			}
+		}
+		clr_global_flag = eulogy_villain
+		clr_global_flag = eulogy_martial
+		clr_global_flag = eulogy_spiritual
+		clr_global_flag = eulogy_political
+		clr_global_flag = eulogy_wandering
+		clr_global_flag = eulogy_realised
+		clr_global_flag = eulogy_no_path
+		clr_global_flag = eulogy_lowborn
+		clr_global_flag = eulogy_nobleborn
+		clr_global_flag = eulogy_airnomad
+		clr_global_flag = eulogy_children_1
+		clr_global_flag = eulogy_children_2
+		clr_global_flag = eulogy_children_3
+		clr_global_flag = eulogy_children_4
+		clr_global_flag = eulogy_children_5
+
+		clear_global_event_target = eulogy_child_1
+		clear_global_event_target = eulogy_child_2
+		clear_global_event_target = eulogy_child_3
+		clear_global_event_target = eulogy_child_4
+		clear_global_event_target = eulogy_child_5
+
+		if = { limit = { trait = villain } set_global_flag = eulogy_villain }
+		else_if = { limit = { OR = { trait = martial_avatar trait = focus_master_martial } } set_global_flag = eulogy_martial }
+		else_if = { limit = { OR = { trait = spiritually_focused_avatar trait = focus_master_spiritual } } set_global_flag = eulogy_spiritual }
+		else_if = { limit = { OR = { trait = politically_focused_avatar trait = focus_master_political } } set_global_flag = eulogy_political }
+		else_if = { limit = { OR = { trait = wandering_avatar trait = focus_master_wandering } } set_global_flag = eulogy_wandering }
+		else_if = { limit = { trait = fullyrealisedavatar } set_global_flag = eulogy_realised }
+		else = { set_global_flag = eulogy_no_path }
+
+		if = {
+			limit = {
+				OR = {
+					culture_group = air_nomad_cultures
+					has_character_flag = is_aang
+				}
+			}
+			set_global_flag = eulogy_airnomad
+		}
+		else_if = { limit = { trait = avatar_lowborn } set_global_flag = eulogy_lowborn }
+		else_if = { limit = { trait = avatar_nobleborn } set_global_flag = eulogy_nobleborn }
+
+		any_child = {
+			limit = { is_alive = yes }
+			save_global_event_target_as = eulogy_child_1
+		}
+		if = {
+			limit = { global_event_target:eulogy_child_1 = { always = yes } }
+			any_child = {
+				limit = {
+					is_alive = yes
+					NOT = { character = global_event_target:eulogy_child_1 }
+				}
+				save_global_event_target_as = eulogy_child_2
+			}
+		}
+		if = {
+			limit = { global_event_target:eulogy_child_2 = { always = yes } }
+			any_child = {
+				limit = {
+					is_alive = yes
+					NOT = { character = global_event_target:eulogy_child_1 }
+					NOT = { character = global_event_target:eulogy_child_2 }
+				}
+				save_global_event_target_as = eulogy_child_3
+			}
+		}
+		if = {
+			limit = { global_event_target:eulogy_child_3 = { always = yes } }
+			any_child = {
+				limit = {
+					is_alive = yes
+					NOT = { character = global_event_target:eulogy_child_1 }
+					NOT = { character = global_event_target:eulogy_child_2 }
+					NOT = { character = global_event_target:eulogy_child_3 }
+				}
+				save_global_event_target_as = eulogy_child_4
+			}
+		}
+		if = {
+			limit = { global_event_target:eulogy_child_4 = { always = yes } }
+			any_child = {
+				limit = {
+					is_alive = yes
+					NOT = { character = global_event_target:eulogy_child_1 }
+					NOT = { character = global_event_target:eulogy_child_2 }
+					NOT = { character = global_event_target:eulogy_child_3 }
+					NOT = { character = global_event_target:eulogy_child_4 }
+				}
+				save_global_event_target_as = eulogy_child_5
+			}
+		}
+
+		if = { limit = { any_child = { count = 5 is_alive = yes } } set_global_flag = eulogy_children_5 }
+		else_if = { limit = { any_child = { count = 4 is_alive = yes } } set_global_flag = eulogy_children_4 }
+		else_if = { limit = { any_child = { count = 3 is_alive = yes } } set_global_flag = eulogy_children_3 }
+		else_if = { limit = { any_child = { count = 2 is_alive = yes } } set_global_flag = eulogy_children_2 }
+		else_if = { limit = { any_child = { count = 1 is_alive = yes } } set_global_flag = eulogy_children_1 }
 	}
 }

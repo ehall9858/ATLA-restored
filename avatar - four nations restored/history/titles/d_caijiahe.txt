@@ -1,3 +1,13 @@
+440.1.1 = {
+	holder = 700100
+	government = desert_tribal_government
+	liege = "k_sha_hai"
+	law = succ_gavelkind
+	law = cognatic_succession
+	law = law_voting_power_1
+	law = war_voting_power_1
+}
+
 508.3.28 = {
 	holder = 14001
 	law = succ_gavelkind
@@ -8,9 +18,20 @@
 535.3.24 = {
 	holder = 14004
 }
+551.12.1 = {
+	liege = e_chin_empire
+}
 553.2.5 = {
 	holder = 14006
 }
+
+560.12.12 = {
+	liege = k_sha_hai
+}
+560.12.13 = {
+	liege = 0
+}
+
 595.10.14 = {
 	holder = 0
 }

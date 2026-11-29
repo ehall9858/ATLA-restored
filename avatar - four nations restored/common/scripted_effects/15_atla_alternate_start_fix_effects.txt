@@ -1,0 +1,78 @@
+# Alternate-start spread repair, adapted from the AGOT fix for the same
+# engine limitation.
+#
+# The generator seeds each culture/religion group in one province and spreads
+# outward. Islands and other disconnected landmasses that never get a seed
+# stay cultureless/religionless, which makes the game name their rulers with
+# the default Adam/Eve fallback and give them the default portrait.
+#
+# These effects run after the culture/religion spread but before characters
+# are generated. Each empty province copies the culture/religion of a nearby
+# province that already has one, so the generated rulers get a real culture,
+# a real religion, and the matching names and portraits.
+
+culture_spread_alt_start_fix_effect = {
+	any_province = {
+		limit = {
+			NOT = { culture_scope = { always = yes } }
+		}
+		random_province = {
+			limit = { culture_scope = { always = yes } }
+			preferred_limit = {
+				any_neighbor_province = { province_id = PREVPREV }
+			}
+			preferred_limit = {
+				NOT = { distance = { where = PREV value = 30 } }
+			}
+			preferred_limit = {
+				NOT = { distance = { where = PREV value = 60 } }
+			}
+			preferred_limit = {
+				NOT = { distance = { where = PREV value = 90 } }
+			}
+			preferred_limit = {
+				NOT = { distance = { where = PREV value = 150 } }
+			}
+			preferred_limit = {
+				NOT = { distance = { where = PREV value = 300 } }
+			}
+			preferred_limit = {
+				NOT = { distance = { where = PREV value = 600 } }
+			}
+			reverse_culture = PREV
+		}
+	}
+}
+
+religion_spread_alt_start_fix_effect = {
+	any_province = {
+		limit = {
+			NOT = { religion_scope = { always = yes } }
+		}
+		random_province = {
+			limit = { religion_scope = { always = yes } }
+			preferred_limit = {
+				any_neighbor_province = { province_id = PREVPREV }
+			}
+			preferred_limit = {
+				NOT = { distance = { where = PREV value = 30 } }
+			}
+			preferred_limit = {
+				NOT = { distance = { where = PREV value = 60 } }
+			}
+			preferred_limit = {
+				NOT = { distance = { where = PREV value = 90 } }
+			}
+			preferred_limit = {
+				NOT = { distance = { where = PREV value = 150 } }
+			}
+			preferred_limit = {
+				NOT = { distance = { where = PREV value = 300 } }
+			}
+			preferred_limit = {
+				NOT = { distance = { where = PREV value = 600 } }
+			}
+			reverse_religion = PREV
+		}
+	}
+}

@@ -1,3 +1,14 @@
+440.1.1 = {
+	holder = 600069
+	law = succ_gavelkind
+	law = cognatic_succession
+	law = law_voting_power_1
+	law = war_voting_power_1
+	liege = "d_xinzhou"
+}
+475.1.1 = {
+	holder = 610068
+}
 514.9.24 = {
 	holder = 35086
 	law = succ_gavelkind

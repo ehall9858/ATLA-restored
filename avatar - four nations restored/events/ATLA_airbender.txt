@@ -14,3 +14,41 @@ character_event = {
 		add_trait = airbender
 	}
 }
+
+# One-time pass so every living Air Nomad has the element trait and a
+# bending skill tier. The 440 history defines air nomads with no traits,
+# and bending.96 only promotes characters who already have a tier.
+character_event = {
+	id = airbender.2
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		NOT = { has_global_flag = atla_air_nomad_bending_seeded }
+	}
+
+	immediate = {
+		set_global_flag = atla_air_nomad_bending_seeded
+		any_character = {
+			limit = {
+				is_alive = yes
+				culture_group = air_nomad_cultures
+				NOT = { culture = air_acolytes }
+			}
+			if = {
+				limit = { NOT = { trait = airbender } }
+				add_trait = airbender
+			}
+			if = {
+				limit = { is_bender_trigger = no }
+				if = {
+					limit = { age = 14 }
+					add_trait = competent_bender
+				}
+				else = {
+					add_trait = incompetent_bender
+				}
+			}
+		}
+	}
+}

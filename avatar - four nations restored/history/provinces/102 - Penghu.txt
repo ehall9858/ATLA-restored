@@ -10,7 +10,7 @@ b_penghu = tribal
 #b_penghu_harbour = city
 
 # Misc
-culture = fire_islander
+culture = far_islander
 religion = fire_spirituality
 
 #History

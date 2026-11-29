@@ -6490,6 +6490,7 @@ character_event = { # Generate 'Fake Family' for characters without any
 			trait = eunuch
 			trait = celibate
 			has_nickname = nick_the_chaste
+			has_character_flag = atla_no_generated_family
 		}
 		OR = {
 			NOT = { num_of_dynasty_members = 2 }

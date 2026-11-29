@@ -1,0 +1,57 @@
+# Dynasties for the Yangchen novel characters
+
+7100 = {
+	name = "Long Stretch"
+	culture = northern_water_culture
+	religion = tui_and_la
+}
+
+7101 = {
+	name = "Jonduri"
+	culture = fire_islander
+	religion = fire_spirituality
+}
+
+7102 = {
+	name = "Agna Qel'a"
+	culture = northern_water_culture
+	religion = tui_and_la
+}
+
+7103 = {
+	name = "Taku"
+	culture = southern_earth_culture
+	religion = earth_spirituality
+}
+7104 = {
+	name = "Bin-Er"
+	culture = ba_sing_se_culture
+	religion = earth_spirituality
+}
+
+# Ansai patrician family
+7105 = {
+	name = "Ansai"
+	culture = ba_sing_se_culture
+	religion = earth_spirituality
+}
+
+# Tariuq - the pirate dynasty of Yonaguni
+7200 = {
+	name = "Tariuq"
+	culture = southern_water_culture
+	religion = pirate_faith
+	used_for_random = no
+}
+
+7201 = {
+	name = "Dating"
+	culture = pirate_culture
+	religion = pirates_code
+}
+
+7202 = {
+	name = "Moonsong"
+	culture = northern_water_culture
+	religion = pirates_code
+}

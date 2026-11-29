@@ -12,7 +12,7 @@ b_keli = tribal
 #b_lao = castle
 
 # Misc
-culture = fire_islander
+culture = tenri_culture
 religion = fire_spirituality
 
 #History

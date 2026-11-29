@@ -1,0 +1,6 @@
+conqueror_defiance = {
+	icon = 1
+	monthly_character_prestige = -0.5
+	general_opinion = -10
+	vassal_opinion = -10
+}

@@ -1,0 +1,68 @@
+namespace = ATLAWC
+
+# The "Water Tribe Concubines" game rule.
+#
+# max_consorts is stored on the religion object itself, and CK2 has no
+# add_religion_feature / remove_religion_feature effect to flip it after the
+# campaign has started. Instead the rule writes the values straight to the two
+# reformed Water Tribe faiths through religion_scope.
+#
+# max_wives is reset to 1 as well: the alternate-start religion features can
+# hand a faith the harem doctrine, and removing concubines while leaving four
+# wives would not actually make the Water Tribes monogamous.
+#
+# The event also runs when a save is loaded. That repairs saves made before
+# the rule existed: a save without the rule has no value stored, so
+# has_game_rule falls through to the Disabled default.
+#
+# Water Tribe rulers use water_tribe_government, which does not grant
+# concubines of its own, so the religion value is the only source.
+
+character_event = {
+	id = ATLAWC.1
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		NOT = { has_global_flag = atla_water_concubines_applied }
+	}
+
+	immediate = {
+		set_global_flag = atla_water_concubines_applied
+
+		if = {
+			limit = {
+				has_game_rule = {
+					name = water_tribe_concubines
+					value = enabled
+				}
+			}
+			any_character = {
+				limit = {
+					OR = {
+						religion = tui_and_la
+						religion = the_great_swamp_reformed
+					}
+				}
+				religion_scope = {
+					set_max_consorts = 3
+					set_max_wives = 1
+				}
+			}
+		}
+		else = {
+			any_character = {
+				limit = {
+					OR = {
+						religion = tui_and_la
+						religion = the_great_swamp_reformed
+					}
+				}
+				religion_scope = {
+					set_max_consorts = 0
+					set_max_wives = 1
+				}
+			}
+		}
+	}
+}

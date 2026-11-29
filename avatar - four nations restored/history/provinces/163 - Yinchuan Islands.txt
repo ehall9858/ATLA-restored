@@ -11,9 +11,11 @@ b_haijing = tribal
 
 # Misc
 culture = eastern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+440.1.1 = { culture = pirate_culture religion = pirates_code }
+556.1.1 = { religion = way_of_chin }
 679.9.4 = { b_haijing = castle }
 679.9.4 = { religion = earth_spirituality }
 700.2.1 = { b_jisatsu = temple }

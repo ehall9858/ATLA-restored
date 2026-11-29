@@ -11,7 +11,7 @@ b_izumo = tribal
 #b_wakamiya = temple
 
 # Misc
-culture = fire_islander
+culture = shimane_culture
 religion = bhanti_spirituality
 
 #History

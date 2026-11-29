@@ -34,6 +34,12 @@ crisis_war = {
 
 	on_success_title = {
 		FROM = {
+			# A shattered realm loses its tributaries too. Otherwise the
+			# defeated ruler keeps them as a duke, as happened when the
+			# Earth Kingdom fell and the Upper Ring inherited its suzerainties.
+			any_tributary = {
+				remove_tributary = PREV
+			}
 			any_demesne_title = {
 				limit = {
 					OR = {

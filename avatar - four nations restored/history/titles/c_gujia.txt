@@ -1,9 +1,26 @@
+440.1.1 = {
+	holder = 600110
+	liege = d_omashu
+	law = succ_primogeniture
+	law = cognatic_succession
+	law = law_voting_power_1
+	law = war_voting_power_1
+}
+475.1.1 = {
+	holder = 610113
+}
 512.9.20 = {
 	holder = 24289
 	law = succ_primogeniture
 	law = cognatic_succession
 	law = law_voting_power_1
 	law = war_voting_power_1
+}
+549.8.1 = {
+	liege = e_chin_empire
+}
+560.12.12 = {
+	liege = d_omashu
 }
 586.1.23 = {
 	holder = 24297

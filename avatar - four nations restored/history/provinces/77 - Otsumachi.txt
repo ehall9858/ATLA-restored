@@ -12,7 +12,7 @@ b_ostsumachi = tribal
 #b_hui = castle
 
 # Misc
-culture = fire_islander
+culture = shimane_culture
 religion = fire_spirituality
 
 #History

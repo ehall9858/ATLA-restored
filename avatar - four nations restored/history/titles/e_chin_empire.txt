@@ -1,4 +1,4 @@
-556.1.1 = {
+546.1.1 = {
 	holder = 40 # Chin
 	law = succ_primogeniture
 	law = cognatic_succession

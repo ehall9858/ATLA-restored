@@ -1,4 +1,16 @@
-514.7.25 = {
+440.1.1 = {
+	holder = 700001
+	law = succ_primogeniture
+	law = cognatic_succession
+	law = law_voting_power_1
+}
+480.1.1 = {
+	holder = 700024
+}
+490.1.1 = {
+	holder = 700026
+}
+535.1.1 = {
 	holder = 5082
 	law = succ_primogeniture
 	law = cognatic_succession

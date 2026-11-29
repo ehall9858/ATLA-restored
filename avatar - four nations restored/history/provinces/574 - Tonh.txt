@@ -12,10 +12,11 @@ b_tonh = tribal
 
 # Misc
 culture = earth_islander
-religion = followers_of_kyoshi
+religion = earth_spirituality
 terrain = farmlands
 
 #History
+518.2.13 = { religion = followers_of_kyoshi }
 614.11.9 = { b_hsieh = temple }
 653.3.14 = { b_tonh = castle }
 689.4.13 = { religion = earth_spirituality }

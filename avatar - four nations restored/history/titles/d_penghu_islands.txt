@@ -1,3 +1,16 @@
+440.1.1 = {
+	holder = 600128
+	liege = "e_fire_nation"
+	government = merchant_republic_government
+	law = succ_gavelkind
+	law = cognatic_succession
+	law = law_voting_power_1
+	law = war_voting_power_1
+}
+
+475.1.1 = {
+	holder = 610131
+}
 514.10.26 = {
 	holder = 6337
 	law = law_voting_power_1

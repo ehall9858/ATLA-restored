@@ -1,0 +1,7 @@
+start_presidential_term_effect = {
+	hidden_tooltip = { set_character_flag = presidential_term_active }
+	add_character_modifier = {
+		modifier = presidential_term
+		years = 4
+	}
+}

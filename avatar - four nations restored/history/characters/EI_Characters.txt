@@ -1,6 +1,8 @@
 15500 = {
 	name = "Yashi"
 	dynasty = 2344
+	father = 610279
+	mother = 610291
 	religion = "earth_spirituality"
 	culture = "earth_islander"
 	trait = earthbender
@@ -2479,6 +2481,7 @@
 15677 = {
 	name = "Du-Ho"
 	dynasty = 2358
+	father = 610231
 	religion = "earth_spirituality"
 	culture = "earth_islander"
 	trait = earthbender
@@ -3850,6 +3853,8 @@
 15762 = {
 	name = "Akisada"
 	dynasty = 2370
+	father = 610340
+	mother = 610012
 	religion = "earth_spirituality"
 	culture = "earth_islander"
 	trait = earthbender
@@ -5349,6 +5354,8 @@
 15855 = {
 	name = "Cheng"
 	dynasty = 2377
+	father = 610379
+	mother = 610253
 	religion = "followers_of_kyoshi"
 	culture = "earth_islander"
 	trait = earthbender
@@ -6692,7 +6699,8 @@
 15942 = {
 	name = "Qin"
 	dynasty = 2385
-	religion = pirate_faith
+	father = 610382
+	religion = "pirates_code"
 	culture = "earth_islander"
 	trait = earthbender
 	trait = incompetent_bender
@@ -6707,10 +6715,17 @@
 			death_reason = death_battle
 		}
 	}
+555.1.1 = {
+	religion = pirate_faith
+}
+	560.1.1 = {
+		religion = pirate_faith
+	}
+
 }
 15943 = {
 	name = "Bunko"
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = "earth_islander"
 	female = yes
 	518.12.17 = {
@@ -6719,11 +6734,15 @@
 	536.6.10 = {
 		death = yes
 	}
+	560.1.1 = {
+		religion = pirate_faith
+	}
+
 }
 15944 = {
 	name = "Godan"
 	dynasty = 2386
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = "earth_islander"
 	515.3.19 = {
 		birth = yes
@@ -6731,17 +6750,29 @@
 	536.8.1 = {
 		add_spouse = 15945
 	}
+555.1.1 = {
+	religion = pirate_faith
+}
+	560.1.1 = {
+		religion = pirate_faith
+	}
 	581.7.13 = {
 		death = yes
 	}
 }
 15945 = {
 	name = "Rui"
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = "earth_islander"
 	female = yes
 	514.3.12 = {
 		birth = yes
+	}
+555.1.1 = {
+	religion = pirate_faith
+}
+	560.1.1 = {
+		religion = pirate_faith
 	}
 	582.5.24 = {
 		death = yes
@@ -6750,7 +6781,7 @@
 15946 = {
 	name = "Aiwei"
 	dynasty = 2386
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = "earth_islander"
 	father = 15944
 	mother = 15945
@@ -6760,6 +6791,12 @@
 	554.9.16 = {
 		add_spouse = 15949
 	}
+555.1.1 = {
+	religion = pirate_faith
+}
+	560.1.1 = {
+		religion = pirate_faith
+	}
 	612.3.18 = {
 		death = yes
 	}
@@ -6767,13 +6804,19 @@
 15947 = {
 	name = "Mah"
 	dynasty = 2386
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = "earth_islander"
 	father = 15944
 	mother = 15945
 	female = yes
 	538.2.24 = {
 		birth = yes
+	}
+555.1.1 = {
+	religion = pirate_faith
+}
+	560.1.1 = {
+		religion = pirate_faith
 	}
 	602.1.23 = {
 		death = yes
@@ -6782,7 +6825,7 @@
 15948 = {
 	name = "Ho-Lee"
 	dynasty = 2386
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = "earth_islander"
 	father = 15944
 	mother = 15945
@@ -6790,17 +6833,29 @@
 	551.5.17 = {
 		birth = yes
 	}
+555.1.1 = {
+	religion = pirate_faith
+}
+	560.1.1 = {
+		religion = pirate_faith
+	}
 	620.1.21 = {
 		death = yes
 	}
 }
 15949 = {
 	name = "Khulan"
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = "earth_islander"
 	female = yes
 	537.10.1 = {
 		birth = yes
+	}
+555.1.1 = {
+	religion = pirate_faith
+}
+	560.1.1 = {
+		religion = pirate_faith
 	}
 	604.6.26 = {
 		death = yes
@@ -6809,12 +6864,18 @@
 15950 = {
 	name = "Cheng"
 	dynasty = 2386
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = "earth_islander"
 	father = 15944
 	mother = 15945
+555.1.1 = {
+	religion = pirate_faith
+}
 	557.2.26 = {
 		birth = yes
+	}
+	560.1.1 = {
+		religion = pirate_faith
 	}
 	620.5.13 = {
 		death = yes
@@ -6823,12 +6884,18 @@
 15951 = {
 	name = "Tugor"
 	dynasty = 2386
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = "earth_islander"
 	father = 15946
 	mother = 15949
+555.1.1 = {
+	religion = pirate_faith
+}
 	557.7.18 = {
 		birth = yes
+	}
+	560.1.1 = {
+		religion = pirate_faith
 	}
 	574.5.13 = {
 		add_spouse = 15955
@@ -6840,12 +6907,18 @@
 15952 = {
 	name = "Du-Ho"
 	dynasty = 2386
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = "earth_islander"
 	father = 15946
 	mother = 15949
+555.1.1 = {
+	religion = pirate_faith
+}
 	558.9.2 = {
 		birth = yes
+	}
+	560.1.1 = {
+		religion = pirate_faith
 	}
 	620.3.16 = {
 		death = {
@@ -6856,13 +6929,19 @@
 15953 = {
 	name = "Meel-Itza"
 	dynasty = 2386
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = "earth_islander"
 	father = 15946
 	mother = 15949
 	female = yes
+555.1.1 = {
+	religion = pirate_faith
+}
 	559.6.7 = {
 		birth = yes
+	}
+	560.1.1 = {
+		religion = pirate_faith
 	}
 	622.5.28 = {
 		death = yes
@@ -6884,11 +6963,17 @@
 }
 15955 = {
 	name = "Changshou"
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = "earth_islander"
 	female = yes
+555.1.1 = {
+	religion = pirate_faith
+}
 	557.9.3 = {
 		birth = yes
+	}
+	560.1.1 = {
+		religion = pirate_faith
 	}
 	635.3.7 = {
 		death = yes
@@ -8126,6 +8211,8 @@
 16037 = {
 	name = "Pao"
 	dynasty = 2394
+	father = 610470
+	mother = 610193
 	religion = "followers_of_kyoshi"
 	culture = "earth_islander"
 	trait = earthbender
@@ -9639,7 +9726,9 @@
 16133 = {
 	name = "Du-Ho"
 	dynasty = 2402
-	religion = pirate_faith
+	father = 610436
+	mother = 610393
+	religion = "pirates_code"
 	culture = "earth_islander"
 	trait = earthbender
 	trait = incompetent_bender
@@ -9649,6 +9738,12 @@
 	531.8.27 = {
 		add_spouse = 16134
 	}
+555.1.1 = {
+	religion = pirate_faith
+}
+	560.1.1 = {
+		religion = pirate_faith
+	}
 	578.9.26 = {
 		death = {
 			death_reason = death_battle
@@ -9657,11 +9752,17 @@
 }
 16134 = {
 	name = "Shulu-Ping"
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = "earth_islander"
 	female = yes
 	514.11.28 = {
 		birth = yes
+	}
+555.1.1 = {
+	religion = pirate_faith
+}
+	560.1.1 = {
+		religion = pirate_faith
 	}
 	578.1.20 = {
 		death = yes
@@ -9670,7 +9771,7 @@
 16135 = {
 	name = "Xing"
 	dynasty = 2402
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = "earth_islander"
 	father = 16133
 	mother = 16134
@@ -9680,6 +9781,12 @@
 	546.2.3 = {
 		birth = yes
 	}
+555.1.1 = {
+	religion = pirate_faith
+}
+	560.1.1 = {
+		religion = pirate_faith
+	}
 	578.8.8 = {
 		death = yes
 	}
@@ -9687,7 +9794,7 @@
 16136 = {
 	name = "Yume"
 	dynasty = 2402
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = "earth_islander"
 	father = 16133
 	mother = 16134
@@ -9697,6 +9804,12 @@
 	550.12.5 = {
 		birth = yes
 	}
+555.1.1 = {
+	religion = pirate_faith
+}
+	560.1.1 = {
+		religion = pirate_faith
+	}
 	578.1.11 = {
 		death = yes
 	}
@@ -9704,7 +9817,7 @@
 16137 = {
 	name = "Xia"
 	dynasty = 2402
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = "earth_islander"
 	father = 16133
 	mother = 16134
@@ -9714,6 +9827,12 @@
 	551.9.14 = {
 		birth = yes
 	}
+555.1.1 = {
+	religion = pirate_faith
+}
+	560.1.1 = {
+		religion = pirate_faith
+	}
 	578.10.17 = {
 		death = yes
 	}
@@ -9721,12 +9840,18 @@
 16138 = {
 	name = "Cao"
 	dynasty = 2403
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = "earth_islander"
 	trait = earthbender
 	trait = competent_bender
+555.1.1 = {
+	religion = pirate_faith
+}
 	558.5.23 = {
 		birth = yes
+	}
+	560.1.1 = {
+		religion = pirate_faith
 	}
 	578.11.28 = {
 		add_spouse = 16139
@@ -12497,6 +12622,8 @@
 16328 = {
 	name = "Jiao-Long"
 	dynasty = 2424
+	father = 610463
+	mother = 610392
 	religion = "followers_of_kyoshi"
 	culture = "earth_islander"
 	trait = earthbender
@@ -14515,6 +14642,8 @@
 16500 = {
 	name = "Masanobu"
 	dynasty = 2439
+	father = 610244
+	mother = 610161
 	religion = "followers_of_kyoshi"
 	culture = "earth_islander"
 	trait = earthbender
@@ -15903,6 +16032,8 @@
 16585 = {
 	name = "Yanchege"
 	dynasty = 2445
+	father = 610333
+	mother = 610294
 	religion = "followers_of_kyoshi"
 	culture = "earth_islander"
 	trait = earthbender
@@ -17459,6 +17590,8 @@
 16680 = {
 	name = "Xai"
 	dynasty = 2450
+	father = 610400
+	mother = 610031
 	religion = "followers_of_kyoshi"
 	culture = "earth_islander"
 	trait = earthbender
@@ -19145,7 +19278,9 @@
 16783 = {
 	name = "Toza"
 	dynasty = 2455
-	religion = pirate_faith
+	father = 610129
+	mother = 610053
+	religion = "pirates_code"
 	culture = "earth_islander"
 	trait = earthbender
 	trait = competent_bender
@@ -19155,19 +19290,32 @@
 	531.9.18 = {
 		add_spouse = 16784
 	}
+555.1.1 = {
+	religion = pirate_faith
+}
 	557.2.19 = {
 		death = {
 			death_reason = death_battle
 		}
 	}
+	560.1.1 = {
+		religion = pirate_faith
+	}
+
 }
 16784 = {
 	name = "Fan-He"
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = "earth_islander"
 	female = yes
 	515.4.13 = {
 		birth = yes
+	}
+555.1.1 = {
+	religion = pirate_faith
+}
+	560.1.1 = {
+		religion = pirate_faith
 	}
 	570.10.7 = {
 		death = yes
@@ -19176,7 +19324,7 @@
 16785 = {
 	name = "Butakha"
 	dynasty = 2455
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = "earth_islander"
 	father = 16783
 	mother = 16784
@@ -19188,6 +19336,12 @@
 	553.12.14 = {
 		add_spouse = 16786
 	}
+555.1.1 = {
+	religion = pirate_faith
+}
+	560.1.1 = {
+		religion = pirate_faith
+	}
 	570.11.7 = {
 		death = {
 			death_reason = death_battle
@@ -19196,11 +19350,17 @@
 }
 16786 = {
 	name = "Keiri"
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = "earth_islander"
 	female = yes
 	532.7.13 = {
 		birth = yes
+	}
+555.1.1 = {
+	religion = pirate_faith
+}
+	560.1.1 = {
+		religion = pirate_faith
 	}
 	570.1.16 = {
 		death = yes
@@ -19226,12 +19386,18 @@
 16788 = {
 	name = "Yong"
 	dynasty = 2456
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = "earth_islander"
 	trait = earthbender
 	trait = incompetent_bender
 	552.3.26 = {
 		birth = yes
+	}
+555.1.1 = {
+	religion = pirate_faith
+}
+	560.1.1 = {
+		religion = pirate_faith
 	}
 	570.10.8 = {
 		add_spouse = 16789
@@ -19242,11 +19408,17 @@
 }
 16789 = {
 	name = "Young-Mi"
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = "earth_islander"
 	female = yes
 	550.11.7 = {
 		birth = yes
+	}
+555.1.1 = {
+	religion = pirate_faith
+}
+	560.1.1 = {
+		religion = pirate_faith
 	}
 	607.8.12 = {
 		death = yes

@@ -4,17 +4,20 @@
 title = c_jichung
 
 # Settlements
-max_settlements = 2
+max_settlements = 3
 
+b_port_tuugaq = city
 b_longtai = tribal
 #b_baosung = city
 
 # Misc
 culture = earth_islander
-religion = followers_of_kyoshi
+religion = earth_spirituality
 terrain = plains
 
 #History
+518.2.13 = { religion = followers_of_kyoshi }
+560.12.13 = { b_port_tuugaq = castle }
 610.2.4 = { b_longtai = castle }
 651.4.15 = { religion = earth_spirituality }
 764.9.3 = { b_baosung = temple}

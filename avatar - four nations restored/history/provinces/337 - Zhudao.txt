@@ -13,9 +13,10 @@ b_dieta = city
 
 # Misc
 culture = southern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 679.4.15 = { religion = earth_spirituality }
 679.4.15 = { b_tongfu = temple }
 761.2.3 = { b_nanzha = castle }

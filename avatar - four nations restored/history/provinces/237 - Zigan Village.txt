@@ -14,9 +14,10 @@ b_danhe = city
 
 # Misc
 culture = northern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 571.9.26 = { religion = earth_spirituality }
 571.9.26 = { b_xiping = temple }
 836.8.3 = { religion = fire_nation_imperialism }

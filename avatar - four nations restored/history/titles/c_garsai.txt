@@ -1,9 +1,28 @@
-514.3.27 = {
-	holder = 29966
+440.1.1 = {
+	holder = 600510
 	law = succ_gavelkind
 	law = cognatic_succession
 	law = law_voting_power_1
 	law = war_voting_power_1
+}
+475.1.1 = {
+	holder = 610101
+}
+495.1.1 = {
+	holder = 610102
+}
+515.1.1 = {
+	holder = 610103
+}
+535.1.1 = {
+	holder = 610104
+}
+547.3.1 = {
+	liege = e_chin_empire
+}
+560.12.12 = {
+	holder = 29966
+	liege = k_northern_chin
 }
 577.2.14 = {
 	holder = 29970

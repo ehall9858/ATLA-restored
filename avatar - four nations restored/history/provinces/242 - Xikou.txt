@@ -13,9 +13,10 @@ b_xilin_gol = castle
 
 # Misc
 culture = northern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 671.8.3 = { religion = earth_spirituality }
 671.8.3 = { b_ximeng_gongan = city }
 832.4.13 = { culture = colonial }

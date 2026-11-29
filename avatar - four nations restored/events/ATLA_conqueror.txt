@@ -1,0 +1,198 @@
+namespace = atla_conqueror
+
+character_event = {
+	id = atla_conqueror.0
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		NOT = { year = 440 }
+	}
+
+	immediate = {
+		any_province = {
+			limit = { religion = way_of_chin }
+			religion = way_of_the_conqueror
+		}
+		any_character = {
+			limit = { religion = way_of_chin }
+			religion = way_of_the_conqueror
+		}
+	}
+}
+
+character_event = {
+	id = atla_conqueror.1
+	desc = atla_conqueror.1.desc
+	picture = GFX_evt_throne_room
+	is_triggered_only = yes
+
+	trigger = {
+		year < 540
+	}
+
+	option = {
+		name = atla_conqueror_accept
+		character_event = { id = atla_conqueror.2 }
+	}
+
+	option = {
+		name = atla_conqueror_refuse
+	}
+}
+
+character_event = {
+	id = atla_conqueror.2
+	desc = atla_conqueror.2.desc
+	picture = GFX_evt_avatar_conflict
+	is_triggered_only = yes
+
+	trigger = {
+		year < 540
+		culture = northern_earth_culture
+		trait = earthbender
+		NOT = { has_global_flag = conqueror_mantle_risen }
+		NOT = { has_global_flag = northern_conqueror_started }
+	}
+
+	immediate = {
+		add_trait = conqueror_mantle
+		set_global_flag = conqueror_mantle_risen
+		religion = way_of_the_conqueror
+		set_character_flag = conqueror_mantle
+		set_variable = { which = conqueror_conquests value = 0 }
+		prestige = 1000
+		piety = 300
+
+		add_trait = ambitious
+		add_trait = brave
+		remove_trait = content
+
+		any_demesne_title = {
+			limit = { tier = KING }
+			add_law = {
+				law = succ_gavelkind
+				cooldown = no
+				opinion_effect = no
+			}
+		}
+
+		capital_scope = {
+			PREV = {
+				spawn_unit = {
+					province = PREV
+					owner = THIS
+					disband_on_peace = no
+					troops = {
+						light_infantry = { 4500 4500 }
+						heavy_infantry = { 2000 2000 }
+						archers = { 1500 1500 }
+						earth_benders = { 300 300 }
+					}
+				}
+			}
+		}
+		spawn_fleet = {
+			province = closest
+			owner = THIS
+			disband_on_peace = no
+			troops = {
+				galleys = { 30 30 }
+			}
+		}
+	}
+
+	option = {
+		name = atla_conqueror_acknowledge
+	}
+}
+
+character_event = {
+	id = atla_conqueror.10
+	desc = atla_conqueror.10.desc
+	picture = GFX_evt_spirit_portal
+	is_triggered_only = yes
+
+	immediate = {
+		prestige = -300
+		piety = -100
+	}
+
+	option = {
+		name = atla_conqueror_acknowledge
+	}
+}
+
+character_event = {
+	id = atla_conqueror.20
+	desc = atla_conqueror.20.desc
+	picture = GFX_evt_avatar_conflict
+	is_triggered_only = yes
+
+	immediate = {
+		prestige = -600
+		piety = -300
+		add_character_modifier = {
+			name = conqueror_defiance
+			duration = 1825
+		}
+	}
+
+	option = {
+		name = atla_conqueror_acknowledge
+	}
+}
+
+character_event = {
+	id = atla_conqueror.30
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		trait = conqueror_mantle
+	}
+
+	immediate = {
+		any_child = {
+			limit = {
+				is_alive = yes
+				is_ruler = yes
+			}
+			set_character_flag = conqueror_heir_earthking
+		}
+	}
+}
+
+character_event = {
+	id = atla_conqueror.40
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		trait = conqueror_mantle
+	}
+
+	immediate = {
+		if = {
+			limit = { has_landed_title = k_ba_sing_se }
+			any_demesne_title = {
+				limit = { tier = KING }
+				add_law = {
+					law = succ_primogeniture
+					cooldown = no
+					opinion_effect = no
+				}
+			}
+		}
+		else = {
+			any_demesne_title = {
+				limit = { tier = KING }
+				add_law = {
+					law = succ_gavelkind
+					cooldown = no
+					opinion_effect = no
+				}
+			}
+		}
+	}
+}

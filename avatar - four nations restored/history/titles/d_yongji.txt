@@ -5,6 +5,12 @@
 	law = law_voting_power_1
 	law = war_voting_power_1
 }
+552.8.1 = {
+	liege = e_chin_empire
+}
+560.12.12 = {
+	liege = 0
+}
 574.6.5 = {
 	holder = 43014
 }

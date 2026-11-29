@@ -37,6 +37,10 @@
 438.5.3 = { #Jang
 	holder = 54023
 }
+440.1.1 = {
+	liege = "e_fire_nation"
+}
+
 513.9.20 = {
 	holder = 54024
 	law = law_voting_power_1

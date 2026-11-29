@@ -715,6 +715,18 @@ e_air_nomads = {
 				b_qonggyai3 = {}
 				b_qonggyai4 = {}
 			}
+			c_laghima's_peak = { # 50
+				color = { 229 137 62 }
+				color2 = { 255 255 255 }
+
+				b_laghima = {}
+				b_senol_po = {}
+				b_laghima1 = {}
+				b_laghima2 = {}
+				b_laghima3 = {}
+				b_laghima4 = {}
+				b_laghima5 = {}
+			}
 		}
 		d_kangmar = {
 			color = { 182 114 90 }
@@ -744,18 +756,6 @@ e_air_nomads = {
 				b_dagze2 = {}
 				b_dagze3 = {}
 				b_dagze4 = {}
-			}
-			c_laghima's_peak = { # 50
-				color = { 229 137 62 }
-				color2 = { 255 255 255 }
-
-				b_laghima = {}
-				b_senol_po = {}
-				b_laghima1 = {}
-				b_laghima2 = {}
-				b_laghima3 = {}
-				b_laghima4 = {}
-				b_laghima5 = {}
 			}
 		}
 		d_tianzhu = {
@@ -1170,7 +1170,7 @@ e_fifth_nation = {
 	title_female = e_fifth_nation_ruler_female
 	culture = pirate_culture
 
-	controls_religion = pirate_faith ##TODO: Perhaps change this? - Liz
+	controls_religion = pirates_code # The Pirate's Code is the faith of the Fifth Nation at its height.
 
 	allow = { always = no } #Made through special decision
 }
@@ -1927,6 +1927,8 @@ e_fire_nation = {
 				color2 = { 255 255 255 }
 				sun_warrior = "Tula"
 
+				b_jonduri = {
+				}
 				b_ichiba = {
 				}
 				b_kokee = {
@@ -1945,6 +1947,7 @@ e_fire_nation = {
 				sun_warrior = "Malinalco"
 
 				holy_site = pirate_faith
+				holy_site = pirates_code
 
 				b_ma'inka = {
 				}
@@ -1983,6 +1986,7 @@ e_fire_nation = {
 				color = { 117 20 20 }
 				color2 = { 255 255 255 }
 				sun_warrior = "Atzcapotzalco"
+				holy_site = jasmine_spirituality
 
 				b_penghu = {
 				}

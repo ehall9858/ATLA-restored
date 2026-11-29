@@ -13,9 +13,10 @@ b_changan = castle
 
 # Misc
 culture = southern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 645.3.6 = { religion = earth_spirituality }
 645.3.6 = { b_xianyang = temple }
 767.2.6 = { b_baqiao = castle }

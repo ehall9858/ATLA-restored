@@ -1,9 +1,23 @@
+440.1.1 = {
+	holder = 700027
+	government = pirate_cartel
+	law = succ_gavelkind
+	law = cognatic_succession
+	law = law_voting_power_1
+	law = war_voting_power_1
+}
 512.1.25 = {
 	holder = 34215
 	law = succ_gavelkind
 	law = cognatic_succession
 	law = law_voting_power_1
 	law = war_voting_power_1
+}
+553.8.1 = {
+	liege = e_chin_empire
+}
+560.12.12 = {
+	liege = 0
 }
 576.12.21 = {
 	holder = 34224

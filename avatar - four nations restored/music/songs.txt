@@ -166,3 +166,66 @@ song = {
 	}
 	volume = 0.48
 }
+
+song = {
+	name = "We Can Be More.ogg"
+	song_name = "We Can Be More"
+	
+	chance = {
+		factor = 1
+	}
+}
+
+song = {
+	name = "Stampede.ogg"
+	song_name = "Stampede"
+	
+	chance = {
+		factor = 1
+	}
+}
+
+song = {
+	name = "This Is The Path.ogg"
+	song_name = "This Is The Path"
+	
+	chance = {
+		factor = 1
+	}
+}
+
+song = {
+	name = "Squad Leader Jae.ogg"
+	song_name = "Squad Leader Jae"
+	
+	chance = {
+		factor = 1
+	}
+}
+
+song = {
+	name = "Pavi's Hideaway.ogg"
+	song_name = "Pavi's Hideaway"
+	
+	chance = {
+		factor = 1
+	}
+}
+
+song = {
+	name = "The Second Chakra.ogg"
+	song_name = "The Second Chakra"
+	
+	chance = {
+		factor = 1
+	}
+}
+
+song = {
+	name = "Return To Me.ogg"
+	song_name = "Return To Me"
+	
+	chance = {
+		factor = 1
+	}
+}

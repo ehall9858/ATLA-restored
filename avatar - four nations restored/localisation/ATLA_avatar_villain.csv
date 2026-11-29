@@ -1,15 +1,15 @@
 CODE;ENGLISH;;;;;;;;;;;x
 villain;Villain;;;;;;;;;;;x
-villain_desc;This character has caused great strife in the world through invasion, tyranny, or notorious cruelty, and has been declared a Villain. They are powerful enough to rival even the Avatar.;;;;;;;;;;;x
+villain_desc;This character has been declared a Villain of the world. They are powerful enough to rival even the Avatar.;;;;;;;;;;;x
 denounce_villain;Declare a Villain;;;;;;;;;;;x
-denounce_villain_desc;Declare this ruler a Villain of the world for their crimes.;;;;;;;;;;;x
+denounce_villain_desc;Declare this ruler a Villain of the world.;;;;;;;;;;;x
 avatar_villain.1.t;A Villain Rises;;;;;;;;;;;x
 avatar_villain.1.desc;Word reaches me of [villain_candidate.GetTitledFirstName], whose deeds have brought suffering to many: conquest, cruelty, and contempt for balance. The world cannot ignore this. I could denounce them as a Villain, and if words fail, settle it in single combat.;;;;;;;;;;;x
 avatar_villain.1.a;Denounce them as a Villain;;;;;;;;;;;x
 avatar_villain.1.b;Denounce them, and challenge them to combat;;;;;;;;;;;x
 avatar_villain.1.c;Not yet;;;;;;;;;;;x
 avatar_villain.2.t;Denounce as Villain;;;;;;;;;;;x
-avatar_villain.2.desc;[villain_candidate.GetTitledFirstName] has earned the condemnation of the world through conquest and cruelty. I can denounce them as a Villain, and if they will not yield, face them in single combat.;;;;;;;;;;;x
+avatar_villain.2.desc;The world is out of balance, and [villain_candidate.GetTitledFirstName] stands at the heart of it. I can denounce them as a Villain before all the world, and if they will not yield, face them in single combat.;;;;;;;;;;;x
 avatar_villain.2.a;Denounce them as a Villain;;;;;;;;;;;x
 avatar_villain.2.b;Denounce them, and challenge them to combat;;;;;;;;;;;x
 avatar_villain.2.c;Stay my hand;;;;;;;;;;;x

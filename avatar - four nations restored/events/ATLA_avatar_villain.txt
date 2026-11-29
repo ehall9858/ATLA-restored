@@ -3,8 +3,9 @@ namespace = avatar_villain
 # A villain candidate: an independent landed adult ruler causing great
 # strife - colonizer, foreign occupier, high tyrant, Chin warlord, great
 # hostile power, or notorious murderer - who has not yet been declared.
-# The test itself lives in is_villain_candidate_trigger (scripted triggers),
-# shared with the denounce_villain decision so the two cannot drift apart.
+# The test itself lives in is_villain_candidate_trigger (scripted triggers).
+# The yearly warning uses it. The player decision does not, so the Avatar
+# may name any landed adult ruler.
 
 # The Avatar is warned every few years when such a ruler exists. Fires on
 # the Avatar; the candidate is saved as event_target:villain_candidate.
@@ -118,7 +119,14 @@ character_event = {
             modifier = { factor = 2 trait = just }
             modifier = { factor = 2 trait = ambitious }
             modifier = { factor = 1.5 trait = wroth }
-        }
+        
+        	modifier = {
+        		factor = 0.01
+        		has_game_rule = {
+        			name = ai_avatar_villain_judgment
+        			value = always_shatter
+        		}
+        	}}
         event_target:villain_candidate = {
             add_trait = villain
             prestige = -25
@@ -140,7 +148,14 @@ character_event = {
             factor = 20
             modifier = { factor = 2 trait = brave }
             modifier = { factor = 1.5 trait = wroth }
-        }
+        
+        	modifier = {
+        		factor = 100
+        		has_game_rule = {
+        			name = ai_avatar_villain_judgment
+        			value = always_shatter
+        		}
+        	}}
         event_target:villain_candidate = { add_trait = villain }
         save_event_target_as = villain_declarer
         declared_villain_reaction_effect = yes
@@ -170,7 +185,14 @@ character_event = {
     }
     option = {
         name = avatar_villain.1.c
-        ai_chance = { factor = 20 }
+        ai_chance = { factor = 20 
+        	modifier = {
+        		factor = 0.01
+        		has_game_rule = {
+        			name = ai_avatar_villain_judgment
+        			value = always_shatter
+        		}
+        	}}
         set_character_flag = avatar_villain_cooldown
         character_event = { id = avatar_villain.4 days = 2190 }
         clear_event_target = villain_candidate
@@ -190,10 +212,17 @@ character_event = {
         ai_chance = {
             factor = 15
             modifier = { factor = 2 trait = kind }
-            modifier = { factor = 2 trait = spiritually_focused_avatar }
+            modifier = { factor = 2 OR = { trait = spiritually_focused_avatar trait = focus_master_spiritual } }
             modifier = { factor = 0.5 trait = wroth }
             modifier = { factor = 0.5 trait = cruel }
-        }
+        
+        	modifier = {
+        		factor = 0.01
+        		has_game_rule = {
+        			name = ai_avatar_villain_judgment
+        			value = always_shatter
+        		}
+        	}}
         save_event_target_as = villain_declarer
         event_target:villain_candidate = { character_event = { id = avatar_villain.9 days = 3 } }
         set_character_flag = avatar_villain_cooldown
@@ -286,8 +315,10 @@ character_event = {
     picture = GFX_evt_council
     is_triggered_only = yes
     trigger = {
-        is_avatar_trigger = yes
-        trait = fullyrealisedavatar
+        OR = {
+            trait = avatar
+            trait = fullyrealisedavatar
+        }
         event_target:villain_candidate = {
             is_alive = yes
             is_landed = yes
@@ -377,10 +408,24 @@ character_event = {
         name = avatar_villain.3.a
         ai_chance = {
             factor = 20
-            modifier = { factor = 3 trait = martial_avatar }
+            modifier = { factor = 3 OR = { trait = martial_avatar trait = focus_master_martial } }
             modifier = { factor = 2 trait = wroth }
-            modifier = { factor = 0.5 trait = spiritually_focused_avatar }
-        }
+            modifier = { factor = 0.5 OR = { trait = spiritually_focused_avatar trait = focus_master_spiritual } }
+        
+        	modifier = {
+        		factor = 0.01
+        		has_game_rule = {
+        			name = ai_avatar_villain_judgment
+        			value = always_shatter
+        		}
+        	}
+        	modifier = {
+        		factor = 100
+        		has_game_rule = {
+        			name = ai_avatar_villain_judgment
+        			value = never_shatter
+        		}
+        	}}
         # No mercy, and no further work: the villain dies by the Avatar's hand
         # and their realm passes to whoever can hold it.
         event_target:villain_vanquished = { villain_stake_kill_effect = yes }
@@ -398,11 +443,25 @@ character_event = {
         name = avatar_villain.3.b
         ai_chance = {
             factor = 25
-            modifier = { factor = 2 trait = martial_avatar }
-            modifier = { factor = 1.5 trait = politically_focused_avatar }
+            modifier = { factor = 2 OR = { trait = martial_avatar trait = focus_master_martial } }
+            modifier = { factor = 1.5 OR = { trait = politically_focused_avatar trait = focus_master_political } }
             modifier = { factor = 1.5 trait = wroth }
-            modifier = { factor = 0.5 trait = spiritually_focused_avatar }
-        }
+            modifier = { factor = 0.5 OR = { trait = spiritually_focused_avatar trait = focus_master_spiritual } }
+        
+        	modifier = {
+        		factor = 100
+        		has_game_rule = {
+        			name = ai_avatar_villain_judgment
+        			value = always_shatter
+        		}
+        	}
+        	modifier = {
+        		factor = 0.01
+        		has_game_rule = {
+        			name = ai_avatar_villain_judgment
+        			value = never_shatter
+        		}
+        	}}
         # End them and the thing they built. The titles come down while they
         # still hold them, so there is nothing left for an heir to inherit.
         event_target:villain_vanquished = { villain_stake_kill_and_dismantle_effect = yes }
@@ -420,10 +479,24 @@ character_event = {
         name = avatar_villain.3.c
         ai_chance = {
             factor = 30
-            modifier = { factor = 2 trait = politically_focused_avatar }
+            modifier = { factor = 2 OR = { trait = politically_focused_avatar trait = focus_master_political } }
             modifier = { factor = 1.5 trait = just }
             modifier = { factor = 0.5 trait = wroth }
-        }
+        
+        	modifier = {
+        		factor = 100
+        		has_game_rule = {
+        			name = ai_avatar_villain_judgment
+        			value = always_shatter
+        		}
+        	}
+        	modifier = {
+        		factor = 0.01
+        		has_game_rule = {
+        			name = ai_avatar_villain_judgment
+        			value = never_shatter
+        		}
+        	}}
         # Chains and a broken realm, but no blood on the Avatar's hands.
         event_target:villain_vanquished = { villain_stake_imprison_and_dismantle_effect = yes }
         prestige = 100
@@ -440,10 +513,24 @@ character_event = {
         name = avatar_villain.3.d
         ai_chance = {
             factor = 40
-            modifier = { factor = 2 trait = spiritually_focused_avatar }
-            modifier = { factor = 1.5 trait = wandering_avatar }
-            modifier = { factor = 0.5 trait = martial_avatar }
-        }
+            modifier = { factor = 2 OR = { trait = spiritually_focused_avatar trait = focus_master_spiritual } }
+            modifier = { factor = 1.5 OR = { trait = wandering_avatar trait = focus_master_wandering } }
+            modifier = { factor = 0.5 OR = { trait = martial_avatar trait = focus_master_martial } }
+        
+        	modifier = {
+        		factor = 0.01
+        		has_game_rule = {
+        			name = ai_avatar_villain_judgment
+        			value = always_shatter
+        		}
+        	}
+        	modifier = {
+        		factor = 100
+        		has_game_rule = {
+        			name = ai_avatar_villain_judgment
+        			value = never_shatter
+        		}
+        	}}
         # Depose, do not dismantle: the villain abdicates in favour of their
         # heir, so the realm passes on intact under new leadership, and then
         # they are taken in chains. Their vassals and titles stay where they

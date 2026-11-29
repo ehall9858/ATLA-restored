@@ -12,10 +12,11 @@ b_wangkur = castle
 #b_lebo_lan_sheto = castle
 
 # Misc
-culture = southern_earth_culture
-religion = way_of_chin
+culture = huizhou_culture
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 601.5.3 = { b_yehuguai = temple }
 601.5.3 = { religion = earth_spirituality }
 654.7.3 = { b_qiandamoxia = city }

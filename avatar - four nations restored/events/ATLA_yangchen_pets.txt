@@ -1,0 +1,55 @@
+namespace = atla_yangchen
+
+character_event = {
+	id = atla_yangchen.1
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		character = 39
+		is_alive = yes
+		NOT = { has_character_flag = yangchen_pets_fixed }
+	}
+
+	immediate = {
+		set_character_flag = yangchen_no_skybison
+		set_character_flag = yangchen_pets_fixed
+		clr_character_flag = avatar_guide
+
+		if = {
+			limit = { any_artifact = { has_artifact_flag = pet } }
+			any_artifact = {
+				limit = { has_artifact_flag = pet }
+				save_event_target_as = yangchen_old_pet
+			}
+			event_target:yangchen_old_pet = { destroy_artifact = yes }
+			clear_event_target = yangchen_old_pet
+		}
+
+		if = {
+			limit = { NOT = { has_artifact = petWingedLemurs } }
+			add_artifact = petWingedLemurs
+		}
+	}
+}
+
+character_event = {
+	id = atla_yangchen.2
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		character = 39
+		is_alive = yes
+		has_artifact = petSkybison
+	}
+
+	immediate = {
+		any_artifact = {
+			limit = { artifact_type = petSkybison }
+			save_event_target_as = yangchen_skybison
+		}
+		event_target:yangchen_skybison = { destroy_artifact = yes }
+		clear_event_target = yangchen_skybison
+	}
+}

@@ -44,7 +44,7 @@ character_event = { #Generate benders
 					trait = competent_bender
 				}
 			}
-			fire_nation_cultures = { ##Not sure why this is here? This should be set in title history, or done to everyone and then un-done for the few people to whom it doesn't apply. - Liz
+			fire_nation_cultures = {
 				if = {
 					limit = {
 						is_ruler = yes
@@ -74,7 +74,44 @@ character_event = { #Generate benders
 					trait = competent_bender
 				}
 			}
-			air_nomad_cultures = { } #Due to gender segregated courts and universal bendership (or lack thereof), these are excluded.
+			republic_city_culture = {
+				random_list = {
+					34 = {
+						create_character = {
+							random_traits = yes
+							dynasty = random
+							religion = ROOT
+							culture = ROOT
+							female = 50
+							trait = waterbender
+							trait = competent_bender
+						}
+					}
+					33 = {
+						create_character = {
+							random_traits = yes
+							dynasty = random
+							religion = ROOT
+							culture = ROOT
+							female = 50
+							trait = earthbender
+							trait = competent_bender
+						}
+					}
+					33 = {
+						create_character = {
+							random_traits = yes
+							dynasty = random
+							religion = ROOT
+							culture = ROOT
+							female = 50
+							trait = firebender
+							trait = competent_bender
+						}
+					}
+				}
+			}
+			air_nomad_cultures = { }
 		}
 	}
 }
@@ -480,6 +517,13 @@ character_event = {
 		}
 	}
 	immediate = {
+		if = {
+			limit = { d_avatar = { holder_scope = { always = yes } } }
+			d_avatar = { holder_scope = { atla_eulogy_setup_effect = yes } }
+		}
+		else = {
+			atla_eulogy_setup_effect = yes
+		}
 		death = {
 			death_reason = death_natural
 		}
@@ -540,6 +584,7 @@ character_event = {
 		# }
 	}
 	immediate = {
+		roll_avatar_lifespan_effect = yes
 		clr_global_flag = avatar_dead
 		clr_global_flag = avatar_fire
 		set_character_flag = avatar_unrevealed
@@ -582,12 +627,1029 @@ character_event = {
 narrative_event = {
 	#The avatar is dead and the search begins
 	id = ATLA.3
-	desc = "EVTDESCATLA.3"
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_villain
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_1
+		}
+		text = EVTDESCATLA.3_VILLAIN_LOWBORN_CHILDREN_1
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_villain
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_2
+		}
+		text = EVTDESCATLA.3_VILLAIN_LOWBORN_CHILDREN_2
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_villain
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_3
+		}
+		text = EVTDESCATLA.3_VILLAIN_LOWBORN_CHILDREN_3
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_villain
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_4
+		}
+		text = EVTDESCATLA.3_VILLAIN_LOWBORN_CHILDREN_4
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_villain
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_5
+		}
+		text = EVTDESCATLA.3_VILLAIN_LOWBORN_CHILDREN_5
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_villain
+			has_global_flag = eulogy_lowborn
+		}
+		text = EVTDESCATLA.3_VILLAIN_LOWBORN_NOCHILD
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_villain
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_1
+		}
+		text = EVTDESCATLA.3_VILLAIN_NOBLEBORN_CHILDREN_1
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_villain
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_2
+		}
+		text = EVTDESCATLA.3_VILLAIN_NOBLEBORN_CHILDREN_2
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_villain
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_3
+		}
+		text = EVTDESCATLA.3_VILLAIN_NOBLEBORN_CHILDREN_3
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_villain
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_4
+		}
+		text = EVTDESCATLA.3_VILLAIN_NOBLEBORN_CHILDREN_4
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_villain
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_5
+		}
+		text = EVTDESCATLA.3_VILLAIN_NOBLEBORN_CHILDREN_5
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_villain
+			has_global_flag = eulogy_nobleborn
+		}
+		text = EVTDESCATLA.3_VILLAIN_NOBLEBORN_NOCHILD
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_villain
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_1
+		}
+		text = EVTDESCATLA.3_VILLAIN_AIRNOMAD_CHILDREN_1
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_villain
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_2
+		}
+		text = EVTDESCATLA.3_VILLAIN_AIRNOMAD_CHILDREN_2
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_villain
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_3
+		}
+		text = EVTDESCATLA.3_VILLAIN_AIRNOMAD_CHILDREN_3
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_villain
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_4
+		}
+		text = EVTDESCATLA.3_VILLAIN_AIRNOMAD_CHILDREN_4
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_villain
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_5
+		}
+		text = EVTDESCATLA.3_VILLAIN_AIRNOMAD_CHILDREN_5
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_villain
+			has_global_flag = eulogy_airnomad
+		}
+		text = EVTDESCATLA.3_VILLAIN_AIRNOMAD_NOCHILD
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_martial
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_1
+		}
+		text = EVTDESCATLA.3_MARTIAL_LOWBORN_CHILDREN_1
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_martial
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_2
+		}
+		text = EVTDESCATLA.3_MARTIAL_LOWBORN_CHILDREN_2
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_martial
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_3
+		}
+		text = EVTDESCATLA.3_MARTIAL_LOWBORN_CHILDREN_3
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_martial
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_4
+		}
+		text = EVTDESCATLA.3_MARTIAL_LOWBORN_CHILDREN_4
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_martial
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_5
+		}
+		text = EVTDESCATLA.3_MARTIAL_LOWBORN_CHILDREN_5
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_martial
+			has_global_flag = eulogy_lowborn
+		}
+		text = EVTDESCATLA.3_MARTIAL_LOWBORN_NOCHILD
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_martial
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_1
+		}
+		text = EVTDESCATLA.3_MARTIAL_NOBLEBORN_CHILDREN_1
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_martial
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_2
+		}
+		text = EVTDESCATLA.3_MARTIAL_NOBLEBORN_CHILDREN_2
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_martial
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_3
+		}
+		text = EVTDESCATLA.3_MARTIAL_NOBLEBORN_CHILDREN_3
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_martial
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_4
+		}
+		text = EVTDESCATLA.3_MARTIAL_NOBLEBORN_CHILDREN_4
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_martial
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_5
+		}
+		text = EVTDESCATLA.3_MARTIAL_NOBLEBORN_CHILDREN_5
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_martial
+			has_global_flag = eulogy_nobleborn
+		}
+		text = EVTDESCATLA.3_MARTIAL_NOBLEBORN_NOCHILD
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_martial
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_1
+		}
+		text = EVTDESCATLA.3_MARTIAL_AIRNOMAD_CHILDREN_1
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_martial
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_2
+		}
+		text = EVTDESCATLA.3_MARTIAL_AIRNOMAD_CHILDREN_2
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_martial
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_3
+		}
+		text = EVTDESCATLA.3_MARTIAL_AIRNOMAD_CHILDREN_3
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_martial
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_4
+		}
+		text = EVTDESCATLA.3_MARTIAL_AIRNOMAD_CHILDREN_4
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_martial
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_5
+		}
+		text = EVTDESCATLA.3_MARTIAL_AIRNOMAD_CHILDREN_5
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_martial
+			has_global_flag = eulogy_airnomad
+		}
+		text = EVTDESCATLA.3_MARTIAL_AIRNOMAD_NOCHILD
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_spiritual
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_1
+		}
+		text = EVTDESCATLA.3_SPIRITUAL_LOWBORN_CHILDREN_1
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_spiritual
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_2
+		}
+		text = EVTDESCATLA.3_SPIRITUAL_LOWBORN_CHILDREN_2
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_spiritual
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_3
+		}
+		text = EVTDESCATLA.3_SPIRITUAL_LOWBORN_CHILDREN_3
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_spiritual
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_4
+		}
+		text = EVTDESCATLA.3_SPIRITUAL_LOWBORN_CHILDREN_4
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_spiritual
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_5
+		}
+		text = EVTDESCATLA.3_SPIRITUAL_LOWBORN_CHILDREN_5
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_spiritual
+			has_global_flag = eulogy_lowborn
+		}
+		text = EVTDESCATLA.3_SPIRITUAL_LOWBORN_NOCHILD
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_spiritual
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_1
+		}
+		text = EVTDESCATLA.3_SPIRITUAL_NOBLEBORN_CHILDREN_1
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_spiritual
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_2
+		}
+		text = EVTDESCATLA.3_SPIRITUAL_NOBLEBORN_CHILDREN_2
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_spiritual
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_3
+		}
+		text = EVTDESCATLA.3_SPIRITUAL_NOBLEBORN_CHILDREN_3
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_spiritual
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_4
+		}
+		text = EVTDESCATLA.3_SPIRITUAL_NOBLEBORN_CHILDREN_4
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_spiritual
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_5
+		}
+		text = EVTDESCATLA.3_SPIRITUAL_NOBLEBORN_CHILDREN_5
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_spiritual
+			has_global_flag = eulogy_nobleborn
+		}
+		text = EVTDESCATLA.3_SPIRITUAL_NOBLEBORN_NOCHILD
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_spiritual
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_1
+		}
+		text = EVTDESCATLA.3_SPIRITUAL_AIRNOMAD_CHILDREN_1
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_spiritual
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_2
+		}
+		text = EVTDESCATLA.3_SPIRITUAL_AIRNOMAD_CHILDREN_2
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_spiritual
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_3
+		}
+		text = EVTDESCATLA.3_SPIRITUAL_AIRNOMAD_CHILDREN_3
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_spiritual
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_4
+		}
+		text = EVTDESCATLA.3_SPIRITUAL_AIRNOMAD_CHILDREN_4
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_spiritual
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_5
+		}
+		text = EVTDESCATLA.3_SPIRITUAL_AIRNOMAD_CHILDREN_5
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_spiritual
+			has_global_flag = eulogy_airnomad
+		}
+		text = EVTDESCATLA.3_SPIRITUAL_AIRNOMAD_NOCHILD
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_political
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_1
+		}
+		text = EVTDESCATLA.3_POLITICAL_LOWBORN_CHILDREN_1
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_political
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_2
+		}
+		text = EVTDESCATLA.3_POLITICAL_LOWBORN_CHILDREN_2
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_political
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_3
+		}
+		text = EVTDESCATLA.3_POLITICAL_LOWBORN_CHILDREN_3
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_political
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_4
+		}
+		text = EVTDESCATLA.3_POLITICAL_LOWBORN_CHILDREN_4
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_political
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_5
+		}
+		text = EVTDESCATLA.3_POLITICAL_LOWBORN_CHILDREN_5
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_political
+			has_global_flag = eulogy_lowborn
+		}
+		text = EVTDESCATLA.3_POLITICAL_LOWBORN_NOCHILD
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_political
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_1
+		}
+		text = EVTDESCATLA.3_POLITICAL_NOBLEBORN_CHILDREN_1
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_political
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_2
+		}
+		text = EVTDESCATLA.3_POLITICAL_NOBLEBORN_CHILDREN_2
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_political
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_3
+		}
+		text = EVTDESCATLA.3_POLITICAL_NOBLEBORN_CHILDREN_3
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_political
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_4
+		}
+		text = EVTDESCATLA.3_POLITICAL_NOBLEBORN_CHILDREN_4
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_political
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_5
+		}
+		text = EVTDESCATLA.3_POLITICAL_NOBLEBORN_CHILDREN_5
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_political
+			has_global_flag = eulogy_nobleborn
+		}
+		text = EVTDESCATLA.3_POLITICAL_NOBLEBORN_NOCHILD
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_political
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_1
+		}
+		text = EVTDESCATLA.3_POLITICAL_AIRNOMAD_CHILDREN_1
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_political
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_2
+		}
+		text = EVTDESCATLA.3_POLITICAL_AIRNOMAD_CHILDREN_2
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_political
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_3
+		}
+		text = EVTDESCATLA.3_POLITICAL_AIRNOMAD_CHILDREN_3
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_political
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_4
+		}
+		text = EVTDESCATLA.3_POLITICAL_AIRNOMAD_CHILDREN_4
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_political
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_5
+		}
+		text = EVTDESCATLA.3_POLITICAL_AIRNOMAD_CHILDREN_5
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_political
+			has_global_flag = eulogy_airnomad
+		}
+		text = EVTDESCATLA.3_POLITICAL_AIRNOMAD_NOCHILD
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_wandering
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_1
+		}
+		text = EVTDESCATLA.3_WANDERING_LOWBORN_CHILDREN_1
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_wandering
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_2
+		}
+		text = EVTDESCATLA.3_WANDERING_LOWBORN_CHILDREN_2
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_wandering
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_3
+		}
+		text = EVTDESCATLA.3_WANDERING_LOWBORN_CHILDREN_3
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_wandering
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_4
+		}
+		text = EVTDESCATLA.3_WANDERING_LOWBORN_CHILDREN_4
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_wandering
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_5
+		}
+		text = EVTDESCATLA.3_WANDERING_LOWBORN_CHILDREN_5
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_wandering
+			has_global_flag = eulogy_lowborn
+		}
+		text = EVTDESCATLA.3_WANDERING_LOWBORN_NOCHILD
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_wandering
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_1
+		}
+		text = EVTDESCATLA.3_WANDERING_NOBLEBORN_CHILDREN_1
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_wandering
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_2
+		}
+		text = EVTDESCATLA.3_WANDERING_NOBLEBORN_CHILDREN_2
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_wandering
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_3
+		}
+		text = EVTDESCATLA.3_WANDERING_NOBLEBORN_CHILDREN_3
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_wandering
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_4
+		}
+		text = EVTDESCATLA.3_WANDERING_NOBLEBORN_CHILDREN_4
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_wandering
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_5
+		}
+		text = EVTDESCATLA.3_WANDERING_NOBLEBORN_CHILDREN_5
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_wandering
+			has_global_flag = eulogy_nobleborn
+		}
+		text = EVTDESCATLA.3_WANDERING_NOBLEBORN_NOCHILD
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_wandering
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_1
+		}
+		text = EVTDESCATLA.3_WANDERING_AIRNOMAD_CHILDREN_1
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_wandering
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_2
+		}
+		text = EVTDESCATLA.3_WANDERING_AIRNOMAD_CHILDREN_2
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_wandering
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_3
+		}
+		text = EVTDESCATLA.3_WANDERING_AIRNOMAD_CHILDREN_3
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_wandering
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_4
+		}
+		text = EVTDESCATLA.3_WANDERING_AIRNOMAD_CHILDREN_4
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_wandering
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_5
+		}
+		text = EVTDESCATLA.3_WANDERING_AIRNOMAD_CHILDREN_5
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_wandering
+			has_global_flag = eulogy_airnomad
+		}
+		text = EVTDESCATLA.3_WANDERING_AIRNOMAD_NOCHILD
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_realised
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_1
+		}
+		text = EVTDESCATLA.3_REALISED_LOWBORN_CHILDREN_1
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_realised
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_2
+		}
+		text = EVTDESCATLA.3_REALISED_LOWBORN_CHILDREN_2
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_realised
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_3
+		}
+		text = EVTDESCATLA.3_REALISED_LOWBORN_CHILDREN_3
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_realised
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_4
+		}
+		text = EVTDESCATLA.3_REALISED_LOWBORN_CHILDREN_4
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_realised
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_5
+		}
+		text = EVTDESCATLA.3_REALISED_LOWBORN_CHILDREN_5
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_realised
+			has_global_flag = eulogy_lowborn
+		}
+		text = EVTDESCATLA.3_REALISED_LOWBORN_NOCHILD
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_realised
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_1
+		}
+		text = EVTDESCATLA.3_REALISED_NOBLEBORN_CHILDREN_1
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_realised
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_2
+		}
+		text = EVTDESCATLA.3_REALISED_NOBLEBORN_CHILDREN_2
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_realised
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_3
+		}
+		text = EVTDESCATLA.3_REALISED_NOBLEBORN_CHILDREN_3
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_realised
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_4
+		}
+		text = EVTDESCATLA.3_REALISED_NOBLEBORN_CHILDREN_4
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_realised
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_5
+		}
+		text = EVTDESCATLA.3_REALISED_NOBLEBORN_CHILDREN_5
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_realised
+			has_global_flag = eulogy_nobleborn
+		}
+		text = EVTDESCATLA.3_REALISED_NOBLEBORN_NOCHILD
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_realised
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_1
+		}
+		text = EVTDESCATLA.3_REALISED_AIRNOMAD_CHILDREN_1
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_realised
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_2
+		}
+		text = EVTDESCATLA.3_REALISED_AIRNOMAD_CHILDREN_2
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_realised
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_3
+		}
+		text = EVTDESCATLA.3_REALISED_AIRNOMAD_CHILDREN_3
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_realised
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_4
+		}
+		text = EVTDESCATLA.3_REALISED_AIRNOMAD_CHILDREN_4
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_realised
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_5
+		}
+		text = EVTDESCATLA.3_REALISED_AIRNOMAD_CHILDREN_5
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_realised
+			has_global_flag = eulogy_airnomad
+		}
+		text = EVTDESCATLA.3_REALISED_AIRNOMAD_NOCHILD
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_no_path
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_1
+		}
+		text = EVTDESCATLA.3_NOPATH_LOWBORN_CHILDREN_1
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_no_path
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_2
+		}
+		text = EVTDESCATLA.3_NOPATH_LOWBORN_CHILDREN_2
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_no_path
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_3
+		}
+		text = EVTDESCATLA.3_NOPATH_LOWBORN_CHILDREN_3
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_no_path
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_4
+		}
+		text = EVTDESCATLA.3_NOPATH_LOWBORN_CHILDREN_4
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_no_path
+			has_global_flag = eulogy_lowborn
+			has_global_flag = eulogy_children_5
+		}
+		text = EVTDESCATLA.3_NOPATH_LOWBORN_CHILDREN_5
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_no_path
+			has_global_flag = eulogy_lowborn
+		}
+		text = EVTDESCATLA.3_NOPATH_LOWBORN_NOCHILD
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_no_path
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_1
+		}
+		text = EVTDESCATLA.3_NOPATH_NOBLEBORN_CHILDREN_1
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_no_path
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_2
+		}
+		text = EVTDESCATLA.3_NOPATH_NOBLEBORN_CHILDREN_2
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_no_path
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_3
+		}
+		text = EVTDESCATLA.3_NOPATH_NOBLEBORN_CHILDREN_3
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_no_path
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_4
+		}
+		text = EVTDESCATLA.3_NOPATH_NOBLEBORN_CHILDREN_4
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_no_path
+			has_global_flag = eulogy_nobleborn
+			has_global_flag = eulogy_children_5
+		}
+		text = EVTDESCATLA.3_NOPATH_NOBLEBORN_CHILDREN_5
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_no_path
+			has_global_flag = eulogy_nobleborn
+		}
+		text = EVTDESCATLA.3_NOPATH_NOBLEBORN_NOCHILD
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_no_path
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_1
+		}
+		text = EVTDESCATLA.3_NOPATH_AIRNOMAD_CHILDREN_1
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_no_path
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_2
+		}
+		text = EVTDESCATLA.3_NOPATH_AIRNOMAD_CHILDREN_2
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_no_path
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_3
+		}
+		text = EVTDESCATLA.3_NOPATH_AIRNOMAD_CHILDREN_3
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_no_path
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_4
+		}
+		text = EVTDESCATLA.3_NOPATH_AIRNOMAD_CHILDREN_4
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_no_path
+			has_global_flag = eulogy_airnomad
+			has_global_flag = eulogy_children_5
+		}
+		text = EVTDESCATLA.3_NOPATH_AIRNOMAD_CHILDREN_5
+	}
+	desc = {
+		trigger = {
+			has_global_flag = eulogy_no_path
+			has_global_flag = eulogy_airnomad
+		}
+		text = EVTDESCATLA.3_NOPATH_AIRNOMAD_NOCHILD
+	}
+	desc = {
+		trigger = { has_global_flag = eulogy_children_1 }
+		text = EVTDESCATLA.3_CHILDREN_1
+	}
+	desc = {
+		trigger = { has_global_flag = eulogy_children_2 }
+		text = EVTDESCATLA.3_CHILDREN_2
+	}
+	desc = {
+		trigger = { has_global_flag = eulogy_children_3 }
+		text = EVTDESCATLA.3_CHILDREN_3
+	}
+	desc = {
+		trigger = { has_global_flag = eulogy_children_4 }
+		text = EVTDESCATLA.3_CHILDREN_4
+	}
+	desc = {
+		trigger = { has_global_flag = eulogy_children_5 }
+		text = EVTDESCATLA.3_CHILDREN_5
+	}
+	desc = {
+		text = EVTDESCATLA.3
+	}
 	title = "EVTTITLEATLA.3"
 	is_triggered_only = yes
 	picture = GFX_evt_avatar_death
 	major = yes
 	hide_new = yes
+
+	immediate = {
+		if = {
+			limit = { FROM = { always = yes } }
+			FROM = { atla_eulogy_setup_effect = yes }
+		}
+	}
+
 	option = {
 		name = "EVTOPTAATLA.3"
 	}
@@ -710,6 +1772,7 @@ character_event = {
 		# }
 	}
 	immediate = {
+		roll_avatar_lifespan_effect = yes
 		clr_global_flag = avatar_dead
 		clr_global_flag = avatar_air
 		set_character_flag = avatar_unrevealed
@@ -765,6 +1828,7 @@ character_event = {
 		}
 	}
 	immediate = {
+		roll_avatar_lifespan_effect = yes
 		clr_global_flag = avatar_dead
 		clr_global_flag = avatar_water
 		set_character_flag = avatar_unrevealed
@@ -823,6 +1887,7 @@ character_event = {
 	immediate = {
 		log = "ATLA.8: create the new avatar #on_birth is recycled"
 		print_scope_effect = yes
+		roll_avatar_lifespan_effect = yes
 		clr_global_flag = avatar_dead
 		clr_global_flag = avatar_earth
 		set_character_flag = avatar_unrevealed
@@ -944,9 +2009,19 @@ character_event = {
 		}
 	}
 	immediate = {
-		set_global_flag = avatar_dead
+		if = {
+			limit = { d_avatar = { holder_scope = { always = yes } } }
+			d_avatar = { holder_scope = { atla_eulogy_setup_effect = yes } }
+		}
+		else = {
+			atla_eulogy_setup_effect = yes
+		}
+		if = {
+			limit = { NOT = { has_global_flag = atla_avatar_disabled } }
+			set_global_flag = avatar_dead
+		}
 		d_avatar = {
-			unsafe_destroy_landed_title = d_avatar			#yes
+			unsafe_destroy_landed_title = d_avatar
 		}
 		create_character = {
 			dynasty = random
@@ -959,13 +2034,13 @@ character_event = {
 				grant_title = PREV
 			}
 		}
-		# * * NEW AVATAR SYSTEM * *
 		if = {
 			limit = {
 				has_game_rule = {
 					name = avatar_system
 					value = new
 				}
+				NOT = { has_global_flag = atla_avatar_disabled }
 			}
 			create_new_avatar_effect = yes
 		}
@@ -1053,6 +2128,11 @@ character_event = {
 		}
 	}
 	immediate = {
+		if = {
+			limit = { NOT = { has_character_flag = avatar_lifespan_set } }
+			roll_avatar_lifespan_effect = yes
+		}
+
 		if = {
 			# START: Gain First Bending Trait
 			limit = {
@@ -1286,6 +2366,12 @@ character_event = {
 			# START: Death (Old Age)
 			limit = {
 				age = 100
+				NOT = { is_canon_avatar_protected_trigger = yes }
+				OR = {
+					NOT = { has_character_flag = avatar_lifespan_set }
+					has_character_flag = avatar_lifespan_normal
+					has_character_flag = avatar_lifespan_short
+				}
 			}
 			random_list = {
 				1 = {

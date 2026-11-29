@@ -13,9 +13,10 @@ b_qiushuiding = castle
 
 # Misc
 culture = northern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 601.10.18 = { religion = earth_spirituality }
 601.10.18 = { b_tiantian_fuyuan = temple }
 786.11.16 = { culture = colonial }

@@ -1,3 +1,10 @@
+440.1.1 = {
+	holder = 700107
+	government = pirate_cartel
+	law = cognatic_succession
+	law = law_voting_power_1
+	law = war_voting_power_1
+}
 510.3.7 = {
 	holder = 16133
 	law = cognatic_succession
@@ -12,6 +19,7 @@
 }
 598.4.3 = {
 	holder = 16144
+	government = feudal_government_earth_kingdom
 }
 641.6.6 = {
 	holder = 16149
@@ -30,6 +38,7 @@
 }
 849.4.2 = {
 	holder = 16186
+	government = fire_feudal_government
 	liege = "e_fire_nation"
 }
 891.4.2 = {
@@ -46,6 +55,7 @@
 }
 930.8.26 = {
 	holder = 16203
+	government = feudal_government_earth_kingdom
 	liege = 0
 }
 972.7.8 = {

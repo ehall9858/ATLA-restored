@@ -29,12 +29,23 @@ has_warrior_tier_trigger = {
 	}
 }
 
+
+# Air Nomads (except Air Acolytes) are always benders, even before the
+# airbender trait has been applied, so they must never enter the warrior ladder.
+is_air_nomad_bender_culture_trigger = {
+	AND = {
+		culture_group = air_nomad_cultures
+		NOT = { culture = air_acolytes }
+	}
+}
+
 # Someone the ladder can be handed to: a grown, capable, genuinely martial
 # character with no bending and no rank yet. Raise or lower the martial bar here.
 is_warrior_tier_candidate_trigger = {
 	is_adult = yes
 	NOT = { trait = incapable }
 	NOT = { is_any_bender_trigger = yes }
+	NOT = { is_air_nomad_bender_culture_trigger = yes }
 	NOT = { has_warrior_tier_trigger = yes }
 	martial = 10
 }

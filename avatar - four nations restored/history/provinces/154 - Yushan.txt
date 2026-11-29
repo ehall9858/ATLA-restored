@@ -13,9 +13,10 @@ b_tongzhi = tribal
 
 # Misc
 culture = eastern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 656.7.11 = { b_tongzhi = castle }
 656.7.11 = { religion = earth_spirituality }
 709.8.3 = { b_doshi = temple }

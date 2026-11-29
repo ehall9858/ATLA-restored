@@ -109,6 +109,19 @@ petWingedLemur = {
 	}
 }
 
+petWingedLemurs = {
+	learning = 1
+	child_opinion = 5
+	quality = 1
+	flags = { pet lifespan_100 }
+	picture = "GFX_petWingedLemur"
+	stacking = no
+	slot = pet
+	allowed_gift = {
+		always = no
+	}
+}
+
 petDog = {
 	stewardship = 1
 	quality = 1
@@ -324,6 +337,8 @@ petCatDeer = {
 }
 
 
+# Additional Earth Kingdom pets using user-supplied, non-AI Avatar artwork
+
 petPlatypusBear = {
 	stewardship = 2
 	diplomacy = 2
@@ -387,6 +402,8 @@ petBadgermole = {
 	slot = pet
 	allowed_gift = { always = no }
 }
+
+# Additional Fire/Earth Kingdom pets using user-supplied, non-AI Avatar artwork
 
 petMongooseLizard = {
 	martial = 1

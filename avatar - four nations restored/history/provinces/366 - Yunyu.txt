@@ -14,9 +14,9 @@ b_khoton = city
 
 # Misc
 culture = pirate_culture
-religion = pirate_faith
-
+religion = pirates_code
 #History
+560.1.1 = { religion = pirate_faith }
 601.1.4 = { b_altai_tavan_bogd = temple }
 601.1.4 = { religion = earth_spirituality }
 601.1.4 = { culture = southern_earth_culture }

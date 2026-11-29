@@ -12,9 +12,10 @@ b_siwang_zhi_lu = tribal
 
 # Misc
 culture = eastern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 672.10.7 = { b_siwang_zhi_lu = castle }
 672.10.7 = { religion = earth_spirituality }
 705.6.14 = { b_keun = temple }

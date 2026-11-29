@@ -641,9 +641,6 @@ character_event = { #water
 				}
 			}
 		}
-		# Last resort: always create a master outright.
-		# See the fire search (avatar.165) for why the old
-		# random_playable_ruler/random_courtier fallback was replaced.
 		create_character = {
 			age = 30
 			dynasty = none
@@ -776,9 +773,6 @@ character_event = { #earth
 				}
 			}
 		}
-		# Last resort: always create a master outright.
-		# See the fire search (avatar.165) for why the old
-		# random_playable_ruler/random_courtier fallback was replaced.
 		create_character = {
 			age = 30
 			dynasty = none
@@ -817,6 +811,7 @@ character_event = { #avatar gains animal guide
 
 	option = { #Avatar finds Animal Guide (TO BE EXPANDED)
 		name = EVTOPT_avatar.170
+		trigger = { NOT = { has_character_flag = yangchen_no_skybison } }
 		hidden_tooltip = {
 			# A lesser pet must never block the spirit guide: release any
 			# ordinary companion first (same save-and-destroy pattern as
@@ -932,6 +927,15 @@ character_event = { #avatar gains animal guide
 					}
 					3 = { add_artifact = petGoatGorilla }
 					2 = { add_artifact = petBear }
+					2 = { add_artifact = petMongooseLizard }
+					2 = { add_artifact = petDragonMoose }
+					2 = { add_artifact = petCatMonkey }
+					2 = { add_artifact = petElephantRat }
+					1 = { add_artifact = petBadgermole }
+					1 = { add_artifact = petShirshu }
+					1 = { add_artifact = petBoarQPine }
+					1 = { add_artifact = petSaberToothMooseLion }
+					1 = { add_artifact = petPlatypusBear }
 				}
 			}
 			if = {
@@ -960,6 +964,15 @@ character_event = { #avatar gains animal guide
 				}
 				2 = { add_artifact = petDog }
 				1 = { add_artifact = petCat }
+				1 = { add_artifact = petBadgermole }
+				1 = { add_artifact = petShirshu }
+				1 = { add_artifact = petBoarQPine }
+				1 = { add_artifact = petSaberToothMooseLion }
+				1 = { add_artifact = petPlatypusBear }
+				1 = { add_artifact = petCatMonkey }
+				1 = { add_artifact = petElephantRat }
+				1 = { add_artifact = petMongooseLizard }
+				1 = { add_artifact = petDragonMoose }
 				}
 			}
 			if = {
@@ -1009,6 +1022,15 @@ character_event = { #avatar gains animal guide
 				}
 				3 = { add_artifact = petEelHound }
 				2 = { add_artifact = petCatgator }
+				1 = { add_artifact = petBadgermole }
+				1 = { add_artifact = petShirshu }
+				1 = { add_artifact = petBoarQPine }
+				1 = { add_artifact = petSaberToothMooseLion }
+				1 = { add_artifact = petPlatypusBear }
+				1 = { add_artifact = petCatMonkey }
+				1 = { add_artifact = petElephantRat }
+				1 = { add_artifact = petMongooseLizard }
+				1 = { add_artifact = petDragonMoose }
 				}
 			}
 			if = {
@@ -1094,6 +1116,15 @@ character_event = { #avatar gains animal guide
 				}
 				3 = { add_artifact = petSpidercat }
 				2 = { add_artifact = petEelHound }
+				3 = { add_artifact = petPlatypusBear }
+				2 = { add_artifact = petSaberToothMooseLion }
+				2 = { add_artifact = petBoarQPine }
+				2 = { add_artifact = petShirshu }
+				3 = { add_artifact = petBadgermole }
+				2 = { add_artifact = petCatMonkey }
+				2 = { add_artifact = petElephantRat }
+				1 = { add_artifact = petMongooseLizard }
+				1 = { add_artifact = petDragonMoose }
 				}
 			}
 			# The pet awarded by this event is the Avatar's spirit animal.
@@ -1101,6 +1132,15 @@ character_event = { #avatar gains animal guide
 				limit = { has_artifact_flag = pet }
 				set_artifact_flag = avatar_spirit_animal
 			}
+		}
+	}
+
+	option = {
+		name = EVTOPT_avatar.170_yangchen
+		trigger = { has_character_flag = yangchen_no_skybison }
+		if = {
+			limit = { NOT = { has_artifact = petWingedLemurs } }
+			add_artifact = petWingedLemurs
 		}
 	}
 }
@@ -1584,6 +1624,7 @@ character_event = { # Avatar offers solution : Acceptable
 				limit = {
 					NOR = { 
 						religion = way_of_chin
+						religion = way_of_the_conqueror
 						religion = fire_nation_imperialism 
 						religion = pirate_faith 
 					}

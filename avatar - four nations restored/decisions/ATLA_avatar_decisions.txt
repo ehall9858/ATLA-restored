@@ -45,6 +45,32 @@ decisions = {
 			}
 		}
 	}
+
+	view_avatar_focus = {
+		ai = no
+
+		potential = {
+			is_avatar_trigger = yes
+			OR = {
+				trait = spiritually_focused_avatar
+				trait = politically_focused_avatar
+				trait = wandering_avatar
+				trait = martial_avatar
+				trait = focus_master_spiritual
+				trait = focus_master_political
+				trait = focus_master_wandering
+				trait = focus_master_martial
+			}
+		}
+		allow = {
+			always = yes
+		}
+		effect = {
+			character_event = {
+				id = avatar_focus.250
+			}
+		}
+	}
 	
 	pursue_avatar_focus = {
 		is_high_prio = yes
@@ -62,7 +88,57 @@ decisions = {
 			}
 		}
 		allow = { is_incapable = no NOT = { prisoner = yes } }
-		effect = { character_event = { id = avatar_focus.10 } }
+		effect = {
+			clr_character_flag = avatar_focus_auto
+			character_event = { id = avatar_focus.10 }
+		}
+	}
+
+	auto_pursue_avatar_focus = {
+		is_high_prio = yes
+		ai = no
+
+		potential = {
+			is_avatar_trigger = yes
+			trait = fullyrealisedavatar
+			has_character_flag = avatar_focus_chosen
+			NOT = { has_character_flag = avatar_focus_auto }
+			NOT = { has_character_flag = avatar_focus_activity_cooldown }
+			NOT = { check_variable = { which = avatar_focus_rank value = 5 } }
+			OR = {
+				trait = spiritually_focused_avatar
+				trait = politically_focused_avatar
+				trait = wandering_avatar
+				trait = martial_avatar
+			}
+		}
+
+		allow = {
+			is_incapable = no
+			NOT = { prisoner = yes }
+		}
+
+		effect = {
+			set_character_flag = avatar_focus_auto
+			auto_pursue_avatar_focus_effect = yes
+		}
+	}
+
+	stop_auto_avatar_focus = {
+		is_high_prio = yes
+		ai = no
+
+		potential = {
+			has_character_flag = avatar_focus_auto
+		}
+
+		allow = {
+			always = yes
+		}
+
+		effect = {
+			clr_character_flag = avatar_focus_auto
+		}
 	}
 
 	# Recovery/manual entry point: guarantees a fully realised Avatar with no
@@ -134,6 +210,7 @@ decisions = {
 		allow = {
 			NOR = { 
 				religion = way_of_chin
+				religion = way_of_the_conqueror
 				religion = fire_nation_imperialism
 				religion = pirate_faith 
 			}
@@ -437,6 +514,12 @@ targeted_decisions = {
 			is_adult = yes
 			independent = yes
 			NOT = { character = FROM }
+			NOT = {
+				AND = {
+					character = 40
+					NOT = { has_global_flag = chin_marched_south }
+				}
+			}
 			OR = {
 				any_realm_province = {
 					OR = {
@@ -471,19 +554,16 @@ targeted_decisions = {
 		}
 	}
 
-	# Right-click any landed ruler to declare them a Villain of the world.
-	# From_potential = you (the Avatar). potential/allow/effect = the ruler you
-	# right-clicked; FROM = you. Confirmation (and the duel challenge) runs
-	# through avatar_villain.2.
+	# Right-click any landed adult ruler to declare them a Villain of the
+	# world. From_potential = you (the Avatar). potential/allow/effect = the
+	# ruler you right-clicked; FROM = you. Confirmation (and the duel
+	# challenge) runs through avatar_villain.2.
 	#
-	# The ruler must actually be a villain candidate (is_villain_candidate_trigger
-	# - the same test the yearly warning uses), so the declaration is earned
-	# rather than a free source of prestige. There is still no cooldown between
-	# declarations, so a player Avatar can work through a list of them. The AI
-	# never gets this decision (ai = no); it only ever acts through the rare
-	# auto-warning (avatar_villain.1), which keeps its own long cooldown. The
-	# one thing still blocked is a new declaration while an Avatar-villain duel
-	# is unresolved, which would otherwise overwrite the running duel's
+	# The player Avatar may name any landed adult ruler, not only the rulers
+	# the yearly warning would have chosen. The AI never gets this decision
+	# (ai = no); it only acts through the rare auto-warning (avatar_villain.1).
+	# A new declaration is still blocked while an Avatar-villain duel is
+	# unresolved, which would otherwise overwrite the running duel's
 	# combatant_2 / villain_candidate.
 	denounce_villain = {
 		is_high_prio = yes
@@ -491,8 +571,10 @@ targeted_decisions = {
 		ai = no
 
 		from_potential = {
-			is_avatar_trigger = yes
-			trait = fullyrealisedavatar
+			OR = {
+				trait = avatar
+				trait = fullyrealisedavatar
+			}
 		}
 
 		potential = {
@@ -504,13 +586,6 @@ targeted_decisions = {
 		}
 
 		allow = {
-			# The full eligibility test lives in allow, not potential: potential
-			# runs for every ruler in the world each time the menu is opened,
-			# and this one walks their provinces.
-			custom_tooltip = {
-				text = villain_candidate_tt
-				is_villain_candidate_trigger = yes
-			}
 			FROM = {
 				is_adult = yes
 				is_incapable = no
@@ -524,6 +599,48 @@ targeted_decisions = {
 		effect = {
 			save_event_target_as = villain_candidate
 			FROM = { character_event = { id = avatar_villain.2 } }
+		}
+	}
+
+	# Right-click any ruler with tributaries to release them. This is a
+	# player-only cleanup tool for tributary relations that survive the
+	# destruction of their suzerain's realm. It is not gated behind the
+	# Avatar interference toggle, so the player can always reach it.
+	dismiss_tributaries = {
+		is_high_prio = yes
+		only_playable = yes
+		filter = all
+		ai = no
+		ai_target_filter = none
+		diplomacy_icon = GFX_trait_avatar
+
+		from_potential = {
+			ai = no
+			is_avatar_trigger = yes
+			is_inaccessible_or_incapable_trigger = no
+		}
+
+		potential = {
+			is_alive = yes
+			is_landed = yes
+			is_adult = yes
+			NOT = { character = FROM }
+			any_tributary = { count >= 1 }
+		}
+
+		allow = {
+			is_alive = yes
+			is_landed = yes
+			any_tributary = { count >= 1 }
+		}
+
+		effect = {
+			custom_tooltip = {
+				text = dismiss_tributaries_tt
+				any_tributary = {
+					remove_tributary = PREV
+				}
+			}
 		}
 	}
 
@@ -682,6 +799,8 @@ targeted_decisions = {
 		}
 
 		potential = {
+			NOT = { has_character_flag = avatar_unrevealed }
+			NOT = { has_landed_title = d_avatar_unrevealed }
 			is_playable = yes
 			is_hostile_to_avatar_trigger = no
 			is_inaccessible_or_incapable_trigger = no
@@ -724,6 +843,8 @@ targeted_decisions = {
 		}
 
 		potential = {
+			NOT = { has_character_flag = avatar_unrevealed }
+			NOT = { has_landed_title = d_avatar_unrevealed }
 			is_playable = yes
 			is_hostile_to_avatar_trigger = no
 			is_inaccessible_or_incapable_trigger = no
@@ -766,6 +887,8 @@ targeted_decisions = {
 		}
 
 		potential = {
+			NOT = { has_character_flag = avatar_unrevealed }
+			NOT = { has_landed_title = d_avatar_unrevealed }
 			OR = {
 				war = yes
 				any_realm_province = {
@@ -832,6 +955,8 @@ targeted_decisions = {
 		}
 
 		potential = {
+			NOT = { has_character_flag = avatar_unrevealed }
+			NOT = { has_landed_title = d_avatar_unrevealed }
 			war = yes
 			independent = yes
 			is_hostile_to_avatar_trigger = no
@@ -881,6 +1006,8 @@ targeted_decisions = {
 		}
 
 		potential = {
+			NOT = { has_character_flag = avatar_unrevealed }
+			NOT = { has_landed_title = d_avatar_unrevealed }
 			is_playable = yes
 			is_hostile_to_avatar_trigger = no
 			is_inaccessible_or_incapable_trigger = no
@@ -926,8 +1053,11 @@ targeted_decisions = {
 		}
 
 		potential = {
+			NOT = { has_character_flag = avatar_unrevealed }
+			NOT = { has_landed_title = d_avatar_unrevealed }
 			NOR = {
 				religion = way_of_chin
+				religion = way_of_the_conqueror
 				religion = followers_of_kyoshi
 			}
 			OR = {
@@ -991,6 +1121,8 @@ targeted_decisions = {
 		}
 
 		potential = {
+			NOT = { has_character_flag = avatar_unrevealed }
+			NOT = { has_landed_title = d_avatar_unrevealed }
 			is_playable = yes
 			is_inaccessible_or_incapable_trigger = no
 		}
@@ -1023,7 +1155,7 @@ targeted_decisions = {
 				}
 				clr_character_flag = avatar_decisions_open
 			}
-			ROOT = { letter_event = { id = NAE.210 } }
+			ROOT = { character_event = { id = NAE.210 } }
 			FROM = { character_event = { id = NAE.232 } }
 		}
 	}
@@ -1042,6 +1174,8 @@ targeted_decisions = {
 		}
 
 		potential = {
+			NOT = { has_character_flag = avatar_unrevealed }
+			NOT = { has_landed_title = d_avatar_unrevealed }
 			is_playable = yes
 			is_hostile_to_avatar_trigger = no
 			is_inaccessible_or_incapable_trigger = no
@@ -1085,6 +1219,8 @@ targeted_decisions = {
 		}
 
 		potential = {
+			NOT = { has_character_flag = avatar_unrevealed }
+			NOT = { has_landed_title = d_avatar_unrevealed }
 			age < 12
 			war = no
 			is_playable = yes
@@ -1135,6 +1271,8 @@ targeted_decisions = {
 		}
 
 		potential = {
+			NOT = { has_character_flag = avatar_unrevealed }
+			NOT = { has_landed_title = d_avatar_unrevealed }
 			tier = DUKE
 			war = no
 			independent = yes
@@ -1185,6 +1323,8 @@ targeted_decisions = {
 		}
 
 		potential = {
+			NOT = { has_character_flag = avatar_unrevealed }
+			NOT = { has_landed_title = d_avatar_unrevealed }
 			tier = KING
 			war = no
 			independent = yes
@@ -1235,6 +1375,8 @@ targeted_decisions = {
 		}
 
 		potential = {
+			NOT = { has_character_flag = avatar_unrevealed }
+			NOT = { has_landed_title = d_avatar_unrevealed }
 			is_playable = yes
 			ai = yes
 			OR = {
@@ -1271,7 +1413,7 @@ targeted_decisions = {
 				}
 				clr_character_flag = avatar_decisions_open
 			}
-			ROOT = { letter_event = { id = NAE.227 } }
+			ROOT = { character_event = { id = NAE.227 } }
 			FROM = { character_event = { id = NAE.232 } }
 		}
 	}
@@ -1290,6 +1432,8 @@ targeted_decisions = {
 		}
 
 		potential = {
+			NOT = { has_character_flag = avatar_unrevealed }
+			NOT = { has_landed_title = d_avatar_unrevealed }
 			is_playable = yes
 			is_inaccessible_or_incapable_trigger = no
 		}

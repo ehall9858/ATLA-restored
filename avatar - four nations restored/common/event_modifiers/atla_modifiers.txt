@@ -760,3 +760,18 @@ avatar_interfere_cooldown = {
 superhero_cooldown = {
 	icon = 21
 }
+
+legendary_seeking_cooldown = {
+	icon = 21
+}
+
+presidential_term = {
+	icon = 21
+}
+
+disputed_election = {
+	icon = 21
+	vassal_opinion = -25
+	general_opinion = -15
+	monthly_character_prestige = -1
+}

@@ -1,6 +1,7 @@
 
 12468 = {
 	name = "Chen"
+	father = 610284
 	religion = "air_spirituality"
 	culture = "western_air_nomad"
 	female = yes
@@ -836,6 +837,8 @@
 
 12518 = {
 	name = "Cepla"
+	father = 610459
+	mother = 610464
 	religion = "air_spirituality"
 	culture = "western_air_nomad"
 	female = yes
@@ -1721,6 +1724,8 @@
 
 12571 = {
 	name = "Ik"
+	father = 610352
+	mother = 610243
 	religion = "air_spirituality"
 	culture = "western_air_nomad"
 	female = yes
@@ -2444,6 +2449,8 @@
 
 12616 = {
 	name = "Ikpa"
+	father = 610275
+	mother = 610257
 	religion = "air_spirituality"
 	culture = "western_air_nomad"
 	female = yes
@@ -3246,6 +3253,8 @@
 
 12665 = {
 	name = "Ui"
+	father = 610232
+	mother = 610494
 	religion = "air_spirituality"
 	culture = "western_air_nomad"
 	female = yes
@@ -3932,6 +3941,8 @@
 
 12707 = {
 	name = "Pema"
+	father = 610500
+	mother = 610353
 	religion = "air_spirituality"
 	culture = "western_air_nomad"
 	female = yes
@@ -4734,6 +4745,7 @@
 
 12756 = {
 	name = "Nele"
+	father = 610195
 	religion = "nomadic_nihilism"
 	culture = "western_air_nomad"
 	female = yes
@@ -5710,6 +5722,8 @@
 
 12815 = {
 	name = "Yonten"
+	father = 610366
+	mother = 610348
 	religion = "air_spirituality"
 	culture = "western_air_nomad"
 	female = yes
@@ -6535,6 +6549,8 @@
 
 12866 = {
 	name = "Pansy"
+	father = 610409
+	mother = 610050
 	religion = "air_spirituality"
 	culture = "western_air_nomad"
 	female = yes

@@ -51,3 +51,30 @@ character_event = {
 		character_event = { id = avatar.159 }
 	}
 }
+
+character_event = {
+	id = atla_avatar_recovery.2
+	is_triggered_only = yes
+	hide_window = yes
+
+	trigger = {
+		has_character_flag = avatar_journey
+		NOR = {
+			has_character_flag = master_found
+			has_character_flag = master_searching
+		}
+		had_character_flag = { flag = avatar_journey days = 1095 }
+		OR = {
+			NOT = { has_character_flag = atla_avatar_journey_nudge }
+			AND = {
+				has_character_flag = atla_avatar_journey_nudge
+				had_character_flag = { flag = atla_avatar_journey_nudge days = 1095 }
+			}
+		}
+	}
+
+	option = {
+		set_character_flag = atla_avatar_journey_nudge
+		character_event = { id = avatar.159 }
+	}
+}

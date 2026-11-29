@@ -1,0 +1,23 @@
+k_jasmine_island = {
+	color = { 230 100 160 }
+	color2 = { 255 255 255 }
+	capital = 685
+	culture = jasmine_islander
+
+	d_jasmine_island = {
+		color = { 230 100 160 }
+		color2 = { 255 255 255 }
+		capital = 685
+		culture = jasmine_islander
+
+		c_jasmine_island = {
+			color = { 230 100 160 }
+			color2 = { 255 255 255 }
+			holy_site = jasmine_spirituality
+	
+			b_jasmine_island = { }
+			b_jasmine_harbor = { }
+			b_jasmine_temple = { }
+		}
+	}
+}

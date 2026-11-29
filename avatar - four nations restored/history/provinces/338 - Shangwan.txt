@@ -13,9 +13,10 @@ b_abudu = city
 
 # Misc
 culture = southern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 671.2.3 = { religion = earth_spirituality }
 671.2.3 = { b_xinzhai_2 = temple }
 761.5.6 = { b_hainuo = city }

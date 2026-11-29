@@ -58,7 +58,7 @@ targetted_decisions = {
 								religion = fire_nation_imperialism
 								religion = nomadic_nihilism
 								religion = unificationism
-								religion = way_of_chin
+								is_conqueror_faith_trigger = yes
 							}
 						}
 					}
@@ -193,7 +193,7 @@ targetted_decisions = {
 							AND = {
 								OR = {
 									FROM = { religion = fire_nation_imperialism }
-									FROM = { religion = way_of_chin }
+									FROM = { is_conqueror_faith_trigger = yes }
 								}
 								OR = {
 									trait = ambitious

@@ -5,7 +5,7 @@
 53000 = {
 	name = "Chang"
       dynasty = 3994
-      culture = fire_islander
+      culture = far_islander
       religion = bhanti_spirituality
       trait = firebender
       trait = powerful_bender
@@ -16,7 +16,6 @@
       	death = yes
       }
 }
-
 53001 = {
 	name = "Hon"
       dynasty = 3994
@@ -36,7 +35,7 @@
 53002 = {
 	name = "Cheol"
       dynasty = 3994
-      culture = fire_islander
+      culture = far_islander
       religion = bhanti_spirituality
       father = 53000
       trait = firebender
@@ -48,11 +47,10 @@
       	death = yes
       }
 }
-
 53003 = {
 	name = "Sen"
       dynasty = 3994
-      culture = fire_islander
+      culture = far_islander
       religion = bhanti_spirituality
       father = 53002
       trait = firebender
@@ -64,7 +62,6 @@
       	death = yes
       }
 }
-
 53004 = {
 	name = "Han"
       dynasty = 3994
@@ -100,7 +97,7 @@
 53006 = {
 	name = "Hyun"
       dynasty = 3994
-      culture = fire_islander
+      culture = far_islander
       religion = bhanti_spirituality
       father = 53003
       trait = firebender
@@ -112,11 +109,10 @@
       	death = yes
       }
 }
-
 53007 = {
 	name = "Hon"
       dynasty = 3994
-      culture = fire_islander
+      culture = far_islander
       religion = fire_spirituality
       father = 53006
       trait = firebender
@@ -128,7 +124,6 @@
       	death = yes
       }
 }
-
 53008 = {
 	name = "Hon"
       dynasty = 3994
@@ -164,7 +159,7 @@
 53010 = {
 	name = "Kubai"
       dynasty = 3994
-      culture = fire_islander
+      culture = far_islander
       religion = fire_spirituality
       father = 53007
       trait = firebender
@@ -176,11 +171,10 @@
       	death = yes
       }
 }
-
 53011 = {
 	name = "Kubai"
       dynasty = 3994
-      culture = fire_islander
+      culture = far_islander
       religion = fire_spirituality
       father = 53010
       trait = firebender
@@ -192,7 +186,6 @@
       	death = yes
       }
 }
-
 53012 = {
 	name = "Junzu"
       dynasty = 3994
@@ -276,7 +269,7 @@
 53017 = {
 	name = "Sun"
       dynasty = 3994
-      culture = fire_islander
+      culture = far_islander
       religion = fire_spirituality
       father = 53011
       trait = firebender
@@ -288,7 +281,6 @@
       	death = yes
       }
 }
-
 53018 = {
 	name = "Baek"
       dynasty = 3994
@@ -308,7 +300,7 @@
 53019 = {
 	name = "Gon" #Gon and his sons hold Shuhon Island
       dynasty = 3994
-      culture = fire_islander
+      culture = far_islander
       religion = fire_spirituality
       father = 53017
       trait = firebender
@@ -320,11 +312,10 @@
       	death = yes
       }
 }
-
 53020 = {
 	name = "Sang"
       dynasty = 3994
-      culture = fire_islander
+      culture = far_islander
       religion = fire_spirituality
       father = 53019
       trait = firebender
@@ -336,11 +327,10 @@
       	death = yes
       }
 }
-
 53021 = {
 	name = "Sanshur"
       dynasty = 3994
-      culture = fire_islander
+      culture = far_islander
       religion = fire_spirituality
       father = 53020
       trait = firebender
@@ -352,7 +342,6 @@
       	death = yes
       }
 }
-
 53022 = {
 	name = "Jeong"
       dynasty = 3994
@@ -398,7 +387,7 @@
 53024 = {
 	name = "Song"
       dynasty = 3994
-      culture = fire_islander
+      culture = far_islander
       religion = fire_spirituality
       father = 53021
       trait = firebender
@@ -410,11 +399,10 @@
       	death = yes
       }
 }
-
 53025 = {
 	name = "Song-Hwan"
       dynasty = 3994
-      culture = fire_islander
+      culture = far_islander
       religion = fire_spirituality
       father = 53024
       trait = firebender
@@ -426,11 +414,10 @@
       	death = yes
       }
 }
-
 53026 = {
 	name = "Song-Hwan"
       dynasty = 3994
-      culture = fire_islander
+      culture = far_islander
       religion = fire_spirituality
       father = 53025
       trait = firebender
@@ -442,11 +429,10 @@
       	death = yes
       }
 }
-
 53027 = {
 	name = "Jee-Hwoh"
       dynasty = 3994
-      culture = fire_islander
+      culture = far_islander
       religion = fire_spirituality
       father = 53026
       trait = firebender
@@ -461,7 +447,7 @@
 53028 = {
 	name = "Jee-Hai"
       dynasty = 3994
-      culture = fire_islander
+      culture = far_islander
       religion = fire_spirituality
       father = 53027
       trait = firebender
@@ -473,14 +459,13 @@
       	death = yes
       }
 }
-
 # Saowon Dynasty
 # 54000 - 54028
 
 54000 = {
     name = "Ae-Daesung" #is firesage
     dynasty = 3995
-    culture = fire_islander
+    culture = far_islander
     religion = fire_spirituality
     father = 54021
     trait = firebender
@@ -496,7 +481,6 @@
         death = yes
     }
 }
-
 54001 = {
     name = "Taeyang"
     dynasty = 3995
@@ -570,7 +554,6 @@
         death = yes
     }
 }
-
 54004 = {
     name = "Yo-Dae"
     culture = fire_islander
@@ -609,11 +592,10 @@
         death = yes
     }
 }
-
 54006 = {
     name = "Ae-Daesung" #The first
     dynasty = 3995
-    culture = fire_islander
+    culture = far_islander
     religion = bhanti_spirituality
     trait = firebender
     trait = powerful_bender
@@ -624,7 +606,6 @@
         death = yes
     }
 }
-
 54007 = {
     name = "Jeung"
     dynasty = 3995
@@ -644,7 +625,7 @@
 54008 = {
     name = "Jong"
     dynasty = 3995
-    culture = fire_islander
+    culture = far_islander
     religion = bhanti_spirituality
     father = 54006
     trait = firebender
@@ -656,11 +637,10 @@
         death = yes
     }
 }
-
 54009 = {
     name = "Ae-Daesung" #TheSecond, Is firesage title+trait
     dynasty = 3995
-    culture = fire_islander
+    culture = far_islander
     religion = bhanti_spirituality
     father = 54008
     trait = firebender
@@ -673,11 +653,10 @@
         death = yes
     }
 }
-
 54010 = {
     name = "Hu"
     dynasty = 3995
-    culture = fire_islander
+    culture = far_islander
     religion = bhanti_spirituality
     father = 54008
     trait = firebender
@@ -689,11 +668,10 @@
         death = yes
     }
 }
-
 54011 = {
     name = "Ae-Daesung" #Thethird, Is firesage title+trait
     dynasty = 3995
-    culture = fire_islander
+    culture = far_islander
     religion = bhanti_spirituality
     father = 54010
     trait = firebender
@@ -706,11 +684,10 @@
         death = yes
     }
 }
-
 54012 = {
     name = "Zu"
     dynasty = 3995
-    culture = fire_islander
+    culture = far_islander
     religion = fire_spirituality
     father = 54010
     trait = firebender
@@ -722,11 +699,10 @@
         death = yes
     }
 }
-
 54013 = {
     name = "Ae-Daesung" #4th, not a firesage
     dynasty = 3995
-    culture = fire_islander
+    culture = far_islander
     religion = fire_spirituality
     father = 54012
     trait = firebender
@@ -739,11 +715,10 @@
         death = yes
     }
 }
-
 54014 = {
     name = "Ae-Daesung" #5th not a firesage
     dynasty = 3995
-    culture = fire_islander
+    culture = far_islander
     religion = fire_spirituality
     father = 54013
     trait = firebender
@@ -756,11 +731,10 @@
         death = yes
     }
 }
-
 54015 = {
     name = "Ae-Daesung" #6th, not firesage
     dynasty = 3995
-    culture = fire_islander
+    culture = far_islander
     religion = fire_spirituality
     father = 54014
     trait = firebender
@@ -773,11 +747,10 @@
         death = yes
     }
 }
-
 54016 = {
     name = "Ae-Daesung" #7th, not a firesage
     dynasty = 3995
-    culture = fire_islander
+    culture = far_islander
     religion = fire_spirituality
     father = 54015
     trait = firebender
@@ -790,11 +763,10 @@
         death = yes
     }
 }
-
 54017 = {
     name = "Ae-Daesung" #8th, Is firesage title+trait
     dynasty = 3995
-    culture = fire_islander
+    culture = far_islander
     religion = fire_spirituality
     father = 54016
     trait = firebender
@@ -807,7 +779,6 @@
         death = yes
     }
 }
-
 54018 = {
     name = "Yeo"
     dynasty = 3995
@@ -859,7 +830,7 @@
 54021 = {
     name = "Cheon" #FATHER OF AE-DAESUNG IX!!!
     dynasty = 3995
-    culture = fire_islander
+    culture = far_islander
     religion = fire_spirituality
     father = 54019
     trait = firebender
@@ -871,7 +842,6 @@
         death = yes
     }
 }
-
 54022 = {
     name = "Ji" #Father of Sheng-She, rename Ae-Daesung
     dynasty = 3995
@@ -891,7 +861,7 @@
 54023 = {
     name = "Jang"
     dynasty = 3995
-    culture = fire_islander
+    culture = far_islander
     religion = fire_spirituality
     father = 54021
     trait = firebender
@@ -903,11 +873,10 @@
         death = yes
     }
 }
-
 54024 = {
     name = "Ji"
     dynasty = 3995
-    culture = fire_islander
+    culture = far_islander
     religion = fire_spirituality
     father = 54023
     trait = firebender
@@ -919,11 +888,10 @@
         death = yes
     }
 }
-
 54025 = {
     name = "Ae-Daesung"
     dynasty = 3995
-    culture = fire_islander
+    culture = far_islander
     religion = fire_spirituality
     father = 54024
     trait = firebender
@@ -935,11 +903,10 @@
         death = yes
     }
 }
-
 54026 = {
     name = "Ae-Daesung"
     dynasty = 3995
-    culture = fire_islander
+    culture = far_islander
     religion = fire_spirituality
     father = 54025
     trait = firebender
@@ -951,11 +918,10 @@
         death = yes
     }
 }
-
 54027 = {
     name = "Ae-Daesung"
     dynasty = 3995
-    culture = fire_islander
+    culture = far_islander
     religion = fire_spirituality
     father = 54026
     trait = firebender
@@ -967,11 +933,10 @@
         death = yes
     }
 }
-
 54028 = {
     name = "Ae-Daesung"
     dynasty = 3995
-    culture = fire_islander
+    culture = far_islander
     religion = fire_spirituality
     father = 54027
     trait = firebender
@@ -983,11 +948,10 @@
         death = yes
     }
 }
-
 54029 = {
     name = "Ae-Daesung"
     dynasty = 3995
-    culture = fire_islander
+    culture = far_islander
     religion = fire_spirituality
     father = 54028
     trait = firebender

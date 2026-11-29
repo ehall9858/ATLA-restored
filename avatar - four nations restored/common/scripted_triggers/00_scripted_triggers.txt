@@ -3762,7 +3762,7 @@ likes_fire_imperialism = {
 likes_earth_imperialism = {
 	OR = {
 		religion = unificationism
-		religion = way_of_chin
+		is_conqueror_faith_trigger = yes
 		religion = earth_monarchism
 	}
 }

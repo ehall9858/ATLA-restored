@@ -1,0 +1,7 @@
+440.1.1 = {
+	holder = 700107
+	government = pirate_cartel
+}
+495.1.1 = {
+	holder = 0
+}

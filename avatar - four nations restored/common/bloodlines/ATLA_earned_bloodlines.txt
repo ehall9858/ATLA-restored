@@ -328,3 +328,31 @@ kyoshi_killer_bloodline = {
 }
 	}
 }
+
+the_unbroken_bloodline = {
+	martial = 2
+	health = 0.5
+	combat_rating = 10
+	earth_benders_offensive = 0.25
+	earth_benders_defensive = 0.15
+	earth_kingdom_cultures_opinion = 10
+	general_opinion = 5
+	monthly_character_prestige = 0.5
+
+	inheritance = all_descendants
+	allow_bastards = no
+	picture = GFX_bloodlines_symbol_earth_king
+	flags = { is_the_unbroken_bloodline is_earthbender_bloodline created_bloodline }
+
+	active = {
+		custom_tooltip = {
+			text = is_bloodline_founder
+			FROM = {
+				founder = { is_close_relative = ROOT }
+			}
+			FROM = {
+				founder = { dynasty = ROOT }
+			}
+		}
+	}
+}

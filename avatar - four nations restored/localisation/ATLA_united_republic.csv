@@ -1,0 +1,13 @@
+#CODE;ENGLISH;FRENCH;GERMAN;;SPANISH;;;;;;;;;x
+republic_city_government;United Republic;;;;;;;;;;;;x
+republic_city_government_desc;The United Republic is governed from Republic City, where the council of five elects a president to a four-year term.;;;;;;;;;;;;x
+presidential_term;Presidential Term;;;;;;;;;;;;x
+disputed_election;Disputed Election;;;;;;;;;;;;x
+united_republic.10.t;The Election;;;;;;;;;;;;x
+united_republic.10.desc_relected;The four years are up. The council of five has heard the candidates and confirmed [Root.GetTitledFirstName] for another term.;;;;;;;;;;;;x
+united_republic.10.desc_new;The four years are up. The council of five has heard the candidates and chosen [election_winner.GetTitledFirstName] to lead the United Republic. [Root.GetTitledFirstName] must decide whether to accept the result.;;;;;;;;;;;;x
+united_republic.10.a;Accept the council's choice;;;;;;;;;;;;x
+united_republic.10.b;Contest the result;;;;;;;;;;;;x
+united_republic.11.t;The Council Has Chosen You;;;;;;;;;;;;x
+united_republic.11.desc;The council of five has chosen you to lead the United Republic for the next four years.;;;;;;;;;;;;x
+united_republic.11.a;I accept the office;;;;;;;;;;;;x

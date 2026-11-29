@@ -70,6 +70,10 @@
 425.7.7 = { #Ae-Daesung IV
 	holder = 54000
 }
+440.1.1 = {
+	liege = "e_fire_nation"
+}
+
 512.4.8 = {
 	holder = 6698
 	law = succ_ultimogeniture

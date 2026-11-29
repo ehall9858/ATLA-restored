@@ -1,0 +1,6 @@
+is_conqueror_faith_trigger = {
+	OR = {
+		religion = way_of_chin
+		religion = way_of_the_conqueror
+	}
+}

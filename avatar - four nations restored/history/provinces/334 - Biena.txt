@@ -14,10 +14,11 @@ b_wafang = city
 
 # Misc
 culture = southern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 terrain = forest
 
 #History
+556.1.1 = { religion = way_of_chin }
 646.10.13 = { religion = earth_spirituality }
 646.10.13 = { b_qi_mao_temple = temple }
 752.5.14 = { b_mamu = castle }

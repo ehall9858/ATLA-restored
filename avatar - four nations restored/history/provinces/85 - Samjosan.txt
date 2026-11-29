@@ -13,7 +13,7 @@ b_kasai = tribal
 #b_ta = city
 
 # Misc
-culture = fire_islander
+culture = tenri_culture
 religion = fire_spirituality
 
 #History

@@ -1,6 +1,7 @@
 2000 = {
 	name = "Hakoda"
 	dynasty = 2093
+	father = 610361
 	religion = "southern_spirituality"
 	culture = southern_water_culture
 	514.1.24 = {
@@ -1048,6 +1049,7 @@
 2089 = {
 	name = "Tarrlok"
 	dynasty = 2096
+	father = 610362
 	religion = "southern_spirituality"
 	culture = southern_water_culture
 	508.7.14 = {
@@ -2386,6 +2388,7 @@
 2179 = {
 	name = "Pukak"
 	dynasty = 2100
+	father = 610412
 	religion = "southern_spirituality"
 	culture = southern_water_culture
 	trait = waterbender
@@ -3665,6 +3668,7 @@
 2259 = {
 	name = "Mumik"
 	dynasty = 2102
+	father = 610238
 	religion = "witchcraft"
 	culture = southern_water_culture
 	512.8.13 = {
@@ -5213,6 +5217,7 @@
 2363 = {
 	name = "Nannuraluk"
 	dynasty = 2106
+	father = 610233
 	religion = "witchcraft"
 	culture = southern_water_culture
 	507.12.20 = {
@@ -6633,6 +6638,7 @@
 2459 = {
 	name = "Ikiaq"
 	dynasty = 2116
+	father = 610186
 	religion = "witchcraft"
 	culture = southern_water_culture
 	trait = waterbender
@@ -7892,6 +7898,7 @@
 2543 = {
 	name = "Issudlerk"
 	dynasty = 2124
+	father = 610358
 	religion = "witchcraft"
 	culture = southern_water_culture
 	511.3.15 = {
@@ -9092,6 +9099,7 @@
 2623 = {
 	name = "Nuktuk"
 	dynasty = 2128
+	father = 610305
 	religion = "southern_spirituality"
 	culture = southern_water_culture
 	508.1.3 = {
@@ -10097,6 +10105,7 @@
 2691 = {
 	name = "Hotah"
 	dynasty = 2130
+	father = 610146
 	religion = "southern_spirituality"
 	culture = southern_water_culture
 	trait = waterbender
@@ -11238,6 +11247,7 @@
 2767 = {
 	name = "Ek-Chua"
 	dynasty = 2133
+	father = 610298
 	religion = "southern_spirituality"
 	culture = southern_water_culture
 	508.8.1 = {
@@ -12508,6 +12518,7 @@
 2851 = {
 	name = "Arnook"
 	dynasty = 2140
+	father = 610301
 	religion = "southern_spirituality"
 	culture = southern_water_culture
 	trait = waterbender
@@ -13761,6 +13772,7 @@
 2935 = {
 	name = "Tikivik"
 	dynasty = 2146
+	father = 610410
 	religion = "southern_spirituality"
 	culture = southern_water_culture
 	511.10.2 = {
@@ -14978,6 +14990,7 @@
 3017 = {
 	name = "Negiliq"
 	dynasty = 2152
+	father = 610147
 	religion = "southern_spirituality"
 	culture = southern_water_culture
 	trait = waterbender
@@ -16342,6 +16355,7 @@
 3108 = {
 	name = "Umiaktorvik"
 	dynasty = 2160
+	father = 610273
 	religion = "southern_spirituality"
 	culture = southern_water_culture
 	511.7.21 = {
@@ -17450,6 +17464,7 @@
 3183 = {
 	name = "Ek-Chua"
 	dynasty = 2170
+	father = 610010
 	religion = "witchcraft"
 	culture = southern_water_culture
 	507.2.22 = {
@@ -18547,6 +18562,7 @@
 3257 = {
 	name = "Tuktu"
 	dynasty = 2175
+	father = 610309
 	religion = "witchcraft"
 	culture = southern_water_culture
 	trait = waterbender

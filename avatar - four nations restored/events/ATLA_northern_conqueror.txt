@@ -1,0 +1,496 @@
+namespace = ATLAC
+
+
+character_event = {
+	id = ATLAC.1
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		ai = no
+		NOT = { has_global_flag = northern_conqueror_started }
+		NOT = { has_global_flag = conqueror_mantle_risen }
+		year >= 540
+		year < 560
+		OR = {
+			has_game_rule = { name = northern_conqueror value = historical }
+			has_game_rule = { name = northern_conqueror value = dynamic }
+		}
+		OR = {
+			AND = {
+				has_game_rule = { name = northern_conqueror value = historical }
+				any_character = {
+					character = 40
+					is_alive = yes
+					is_adult = yes
+					is_ruler = yes
+					culture = northern_earth_culture
+					trait = earthbender
+				}
+			}
+			any_character = {
+				is_alive = yes
+				is_adult = yes
+				is_ruler = yes
+				culture = northern_earth_culture
+				trait = earthbender
+			}
+		}
+	}
+
+	immediate = {
+		if = {
+			limit = { NOT = { has_global_flag = northern_conqueror_started } }
+			select_northern_conqueror_effect = yes
+			if = {
+				limit = { has_global_flag = northern_conqueror_selected }
+				set_global_flag = northern_conqueror_started
+				event_target:northern_conqueror = {
+					northern_conqueror_setup_effect = yes
+				}
+				event_target:northern_conqueror = {
+					any_playable_ruler = {
+						limit = { NOT = { has_character_flag = northern_conqueror } }
+						character_event = { id = ATLAC.2 }
+					}
+					character_event = { id = ATLAC.2 }
+				}
+			}
+		}
+	}
+}
+
+narrative_event = {
+	id = ATLAC.2
+	title = EVTNAMEATLAC.2
+	desc = {
+		trigger = { has_character_flag = northern_conqueror }
+		text = EVTDESCATLAC.2_A
+	}
+	desc = {
+		trigger = { NOT = { has_character_flag = northern_conqueror } }
+		text = EVTDESCATLAC.2_B
+	}
+	picture = GFX_evt_chin_war
+	border = GFX_event_narrative_frame_war
+	is_triggered_only = yes
+
+	option = {
+		name = EVTOPTAATLAC.2
+		custom_tooltip = { text = ATLAC_CONQUEST_HINT }
+	}
+}
+
+character_event = {
+	id = ATLAC.3
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		has_character_flag = northern_conqueror
+		is_alive = yes
+		NOT = { has_global_flag = northern_conqueror_defeated }
+	}
+
+	immediate = {
+		if = {
+			limit = {
+				NOT = { check_variable = { which = chin_conquests value >= 0 } }
+			}
+			set_variable = { which = chin_conquests value = 0 }
+		}
+
+		if = {
+			limit = {
+				check_variable = { which = chin_conquests value >= 8 }
+				NOT = { has_character_flag = avatar_intervention_1 }
+				OR = {
+					NOT = { character = 40 }
+					has_global_flag = chin_marched_south
+				}
+			}
+			set_character_flag = avatar_intervention_1
+			any_character = {
+				limit = {
+					is_avatar_trigger = yes
+					is_alive = yes
+					is_adult = yes
+					NOT = { has_character_flag = avatar_unrevealed }
+				}
+				character_event = { id = ATLAC.10 }
+			}
+		}
+		if = {
+			limit = {
+				check_variable = { which = chin_conquests value >= 16 }
+				NOT = { has_character_flag = avatar_intervention_2 }
+				OR = {
+					NOT = { character = 40 }
+					has_global_flag = chin_marched_south
+				}
+			}
+			set_character_flag = avatar_intervention_2
+			any_character = {
+				limit = {
+					is_avatar_trigger = yes
+					is_alive = yes
+					is_adult = yes
+					NOT = { has_character_flag = avatar_unrevealed }
+				}
+				character_event = { id = ATLAC.20 }
+			}
+		}
+	}
+}
+
+narrative_event = {
+	id = ATLAC.10
+	title = EVTNAMEATLAC.10
+	desc = EVTDESCATLAC.10
+	picture = GFX_evt_chin_army
+	border = GFX_event_narrative_frame_war
+	is_triggered_only = yes
+
+	trigger = {
+		event_target:northern_conqueror = {
+			has_character_flag = northern_conqueror
+			is_alive = yes
+		}
+		OR = {
+			event_target:northern_conqueror = { NOT = { character = 40 } }
+			has_global_flag = chin_marched_south
+		}
+	}
+
+	option = {
+		name = EVTOPTAATLAC.10
+		character_event = { id = ATLAC.11 }
+		ai_chance = {
+			factor = 60
+			modifier = { factor = 2 trait = brave }
+			modifier = { factor = 1.5 trait = just }
+			modifier = { factor = 1.5 trait = ambitious }
+			modifier = { factor = 0.2 trait = craven }
+			modifier = { factor = 0.2 trait = content }
+		}
+	}
+	option = {
+		name = EVTOPTBATLAC.10
+		prestige = -150
+		piety = -100
+		ai_chance = {
+			factor = 40
+			modifier = { factor = 3 trait = craven }
+			modifier = { factor = 2 trait = content }
+			modifier = { factor = 0.5 trait = brave }
+		}
+	}
+}
+
+character_event = {
+	id = ATLAC.11
+	title = EVTNAMEATLAC.11
+	desc = EVTDESCATLAC.11
+	picture = GFX_evt_chin_army
+	border = GFX_event_normal_frame_war
+	is_triggered_only = yes
+
+	option = {
+		name = EVTOPTAATLAC.11
+		character_event = { id = ATLAC.13 }
+		ai_chance = {
+			factor = 60
+			modifier = { factor = 2 trait = brave }
+			modifier = { factor = 1.5 trait = duelist }
+			modifier = { factor = 0.3 trait = craven }
+		}
+	}
+	option = {
+		name = EVTOPTBATLAC.11
+		prestige = -50
+		ai_chance = {
+			factor = 40
+			modifier = { factor = 2 trait = craven }
+		}
+	}
+}
+
+character_event = {
+	id = ATLAC.13
+	title = EVTNAMEATLAC.13
+	desc = {
+		trigger = { has_character_flag = northern_duel_won }
+		text = EVTDESCATLAC.13_A
+	}
+	desc = {
+		trigger = { has_character_flag = northern_duel_lost }
+		text = EVTDESCATLAC.13_B
+	}
+	picture = GFX_evt_chin_defeat
+	border = GFX_event_normal_frame_war
+	is_triggered_only = yes
+
+	immediate = {
+		clr_character_flag = northern_duel_won
+		clr_character_flag = northern_duel_lost
+
+		random_list = {
+			50 = {
+				modifier = {
+					factor = 2
+					ROOT = { martial = 20 }
+				}
+				modifier = {
+					factor = 1.5
+					ROOT = { trait = master_bender }
+				}
+				modifier = {
+					factor = 1.5
+					ROOT = { trait = brave }
+				}
+				modifier = {
+					factor = 1.5
+					ROOT = { trait = duelist }
+				}
+				modifier = {
+					factor = 0.5
+					event_target:northern_conqueror = { martial = 20 }
+				}
+				modifier = {
+					factor = 0.5
+					event_target:northern_conqueror = { trait = master_bender }
+				}
+				modifier = {
+					factor = 0.5
+					event_target:northern_conqueror = { trait = strong }
+				}
+				set_character_flag = northern_duel_won
+				prestige = 500
+				piety = 250
+				set_global_flag = northern_conqueror_defeated
+				event_target:northern_conqueror = {
+					death = {
+						death_reason = death_duel
+						killer = ROOT
+					}
+				}
+				clear_global_event_target = northern_conqueror
+			}
+			50 = {
+				modifier = {
+					factor = 2
+					event_target:northern_conqueror = { martial = 20 }
+				}
+				modifier = {
+					factor = 1.5
+					event_target:northern_conqueror = { trait = master_bender }
+				}
+				modifier = {
+					factor = 1.5
+					event_target:northern_conqueror = { trait = strong }
+				}
+				modifier = {
+					factor = 0.5
+					ROOT = { martial = 20 }
+				}
+				modifier = {
+					factor = 0.5
+					ROOT = { trait = master_bender }
+				}
+				set_character_flag = northern_duel_lost
+				add_trait = wounded
+				prestige = -200
+				piety = -100
+				event_target:northern_conqueror = {
+					prestige = 250
+				}
+			}
+		}
+	}
+
+	option = {
+		name = EVTOPTAATLAC.13
+	}
+}
+
+narrative_event = {
+	id = ATLAC.20
+	title = EVTNAMEATLAC.20
+	desc = EVTDESCATLAC.20
+	picture = GFX_evt_chin_army
+	border = GFX_event_narrative_frame_war
+	is_triggered_only = yes
+
+	trigger = {
+		event_target:northern_conqueror = {
+			has_character_flag = northern_conqueror
+			is_alive = yes
+		}
+	}
+
+	option = {
+		name = EVTOPTAATLAC.20
+		character_event = { id = ATLAC.11 }
+		ai_chance = {
+			factor = 80
+			modifier = { factor = 2 trait = brave }
+			modifier = { factor = 1.5 trait = just }
+			modifier = { factor = 0.2 trait = craven }
+		}
+	}
+	option = {
+		name = EVTOPTBATLAC.20
+		prestige = -300
+		piety = -200
+		ai_chance = {
+			factor = 20
+			modifier = { factor = 3 trait = craven }
+		}
+	}
+}
+
+character_event = {
+	id = ATLAC.5
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		has_character_flag = northern_conqueror
+		is_alive = yes
+		OR = {
+			NOT = { has_character_flag = northern_fleet_spawned }
+			NOT = { has_character_flag = northern_host_reinforced }
+		}
+	}
+
+	immediate = {
+		if = {
+			limit = {
+				NOT = { check_variable = { which = chin_conquests value >= 0 } }
+			}
+			set_variable = { which = chin_conquests value = 0 }
+		}
+		northern_conqueror_spawn_fleet_effect = yes
+		northern_conqueror_reinforce_host_effect = yes
+		if = {
+			limit = {
+				ai = no
+				OR = {
+					has_character_flag = northern_fleet_spawned
+					has_character_flag = northern_host_reinforced
+				}
+			}
+			character_event = { id = ATLAC.6 }
+		}
+	}
+}
+
+character_event = {
+	id = ATLAC.6
+	title = EVTNAMEATLAC.6
+	desc = EVTDESCATLAC.6
+	picture = GFX_evt_chin_army
+	border = GFX_event_normal_frame_war
+	is_triggered_only = yes
+
+	option = {
+		name = EVTOPTAATLAC.6
+	}
+}
+
+character_event = {
+	id = ATLAC.30
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		character = 40
+		is_alive = yes
+		OR = {
+			year > 560
+			AND = {
+				year = 560
+				month = 12
+			}
+		}
+		OR = {
+			NOT = { has_global_flag = northern_conqueror_started }
+			has_game_rule = { name = northern_conqueror value = historical }
+		}
+	}
+
+	immediate = {
+		if = {
+			limit = {
+				any_character = {
+					character = 34
+					is_alive = yes
+				}
+			}
+			death = {
+				death_reason = death_murder_fall
+				killer = 34
+			}
+		}
+		else_if = {
+			limit = {
+				any_character = {
+					is_avatar_trigger = yes
+					is_alive = yes
+					NOT = { has_character_flag = avatar_unrevealed }
+				}
+			}
+			random_character = {
+				limit = {
+					is_avatar_trigger = yes
+					is_alive = yes
+					NOT = { has_character_flag = avatar_unrevealed }
+				}
+				save_event_target_as = chin_killer
+			}
+			death = {
+				death_reason = death_murder_fall
+				killer = event_target:chin_killer
+			}
+		}
+		else = {
+			death = { death_reason = death_murder_fall }
+		}
+	}
+}
+
+character_event = {
+	id = ATLAC.31
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		character = 40
+		has_character_flag = northern_conqueror
+		is_alive = yes
+		year >= 560
+		NOT = { has_character_flag = chin_titles_restored }
+	}
+
+	immediate = {
+		set_character_flag = chin_titles_restored
+
+		if = {
+			limit = { NOT = { is_title_active = e_chin_empire } }
+			e_chin_empire = {
+				activate_title = { title = THIS status = yes }
+				grant_title = ROOT
+				make_primary_title = yes
+			}
+		}
+
+		if = {
+			limit = {
+				c_dagong = {
+					NOT = { holder_scope = { character = ROOT } }
+				}
+			}
+			c_dagong = { grant_title = ROOT }
+		}
+	}
+}

@@ -50,6 +50,14 @@ secret_religion_visibility_trigger = {
 }
 
 earth_religions = {
+	alternate_start = {
+		OR = {
+			has_alternate_start_setting = { setting = nation_pool option = all_nations }
+			has_alternate_start_setting = { setting = nation_pool option = four_nations }
+			has_alternate_start_setting = { setting = nation_pool option = earth_fire }
+		}
+	}
+
 	has_coa_on_barony_only = yes
 	graphical_culture = indiangfx
 	playable = yes
@@ -386,6 +394,45 @@ earth_religions = {
 		character_modifier = {
 		}
 	}
+	way_of_the_conqueror = { # Imperialist
+		icon = 7
+		heresy_icon = 8
+		color = { 56 101 5 }
+		scripture_name = THE_LORE
+		priest_title = EARTH_SAGE
+		priests_can_marry = yes
+		feminist = no # Nullifies the negative opinion modifier that vassals normally get if ruler is female or has female heir
+		can_retire_to_monastery = yes
+		female_temple_holders = no
+		can_grant_divorce = yes
+		allow_rivermovement = no
+		uses_decadence = yes
+		god_names = {
+			GOD_EARTH GOD_THE_EARTH GOD_THE_EARTH_SPIRIT GOD_THE_SPIRITS
+		}
+		high_god_name = GOD_THE_SPIRITS
+		evil_god_names = {
+			EVILGOD_THE_DARK_SPIRITS EVILGOD_FATHER_GLOWWORM
+		}
+		investiture = yes
+		can_excommunicate = yes
+		can_call_crusade = no
+		short_reign_opinion_year_mult = 1
+		religious_clothing_head = 4
+		religious_clothing_priest = 1
+		cousin_marriage = yes
+		max_consorts = 3
+		landed_kin_prestige_bonus = yes
+		psc_marriage = no
+		piety_name = SPIRITUALITY
+		aggression = 2
+		
+		intermarry = earth_spirituality	
+		
+		character_modifier = {
+		}
+	}
+
 
 ########################### INDEPENDENT EARTH RELIGIONS ########################
 
@@ -671,6 +718,14 @@ earth_religions = {
 }
 
 fire_religions = {
+	alternate_start = {
+		OR = {
+			has_alternate_start_setting = { setting = nation_pool option = all_nations }
+			has_alternate_start_setting = { setting = nation_pool option = four_nations }
+			has_alternate_start_setting = { setting = nation_pool option = earth_fire }
+		}
+	}
+
 	has_coa_on_barony_only = yes
 	playable = yes
 	graphical_culture = indiangfx
@@ -925,6 +980,14 @@ fire_religions = {
 }
 
 air_religions = {
+	alternate_start = {
+		OR = {
+			has_alternate_start_setting = { setting = nation_pool option = all_nations }
+			has_alternate_start_setting = { setting = nation_pool option = four_nations }
+			has_alternate_start_setting = { setting = nation_pool option = water_air }
+		}
+	}
+
 	has_coa_on_barony_only = yes
 	graphical_culture = indiangfx
 	playable = yes
@@ -1222,6 +1285,14 @@ air_religions = {
 }
 
 water_religions = {
+	alternate_start = {
+		OR = {
+			has_alternate_start_setting = { setting = nation_pool option = all_nations }
+			has_alternate_start_setting = { setting = nation_pool option = four_nations }
+			has_alternate_start_setting = { setting = nation_pool option = water_air }
+		}
+	}
+
 	has_coa_on_barony_only = yes
 	graphical_culture = indiangfx
 	playable = yes
@@ -1388,7 +1459,9 @@ water_religions = {
 		religious_clothing_priest = 1
 		cousin_marriage = yes
 		psc_marriage = yes
-		max_consorts = 3
+		# Canon default: no concubines. The "Water Tribe Concubines" game
+		# rule restores 3 for this faith at game start if it is enabled.
+		max_consorts = 0
 		hard_to_convert = yes
 		piety_name = SPIRITUALITY
 		aggression = 1.5
@@ -1471,7 +1544,9 @@ water_religions = {
 		religious_clothing_head = 5
 		religious_clothing_priest = 5
 		cousin_marriage = yes
-		max_consorts = 3
+		# Canon default: no concubines. The "Water Tribe Concubines" game
+		# rule restores 3 for this faith at game start if it is enabled.
+		max_consorts = 0
 		aggression = 3
 		psc_marriage = no
 		piety_name = SPIRITUALITY
@@ -1480,9 +1555,51 @@ water_religions = {
 		intermarry = pirate_faith
 		intermarry = water_religions
 	}
+	jasmine_spirituality = { # Spiritualist
+		icon = 49
+		heresy_icon = 49
+		color = { 230 100 160 }
+		has_heir_designation = yes
+		priest_title = JASMINE_PRIEST
+		priests_can_marry = yes
+		can_retire_to_monastery = yes
+		female_temple_holders = yes
+		can_grant_divorce = yes
+		allow_rivermovement = yes
+		matrilineal_marriages = yes
+		autocephaly = yes
+		short_reign_opinion_year_mult = 0.5
+		god_names = {
+			GOD_JASMINE GOD_THE_SPIRITS GOD_THE_MOON GOD_THE_OCEAN
+		}
+		high_god_name = GOD_JASMINE
+		evil_god_names = {
+			EVILGOD_THE_DARK_SPIRITS
+		}
+		investiture = no
+		seafarer = yes
+		allow_looting = yes
+		can_have_antipopes = no
+		can_excommunicate = no
+		can_call_crusade = no
+		religious_clothing_head = 5
+		religious_clothing_priest = 5
+		cousin_marriage = yes
+		max_consorts = 0
+		aggression = 3
+		psc_marriage = no
+		piety_name = SPIRITUALITY
+
+		intermarry = water_religions
+		intermarry = fire_religions
+	}
 }
 
 modern_religions = {
+	alternate_start = {
+		always = no
+	}
+
 	has_coa_on_barony_only = yes
 	graphical_culture = indiangfx
 	playable = yes
@@ -1569,6 +1686,13 @@ modern_religions = {
 }
 
 outlaw_religions = {
+	alternate_start = {
+		OR = {
+			has_alternate_start_setting = { setting = nation_pool option = all_nations }
+			has_alternate_start_setting = { setting = nation_pool option = pirates_only }
+		}
+	}
+
 	has_coa_on_barony_only = yes
 	graphical_culture = indiangfx
 	playable = yes
@@ -1579,6 +1703,53 @@ outlaw_religions = {
 		icon = 33
 		heresy_icon = 33
 		color = { 60 61 60 }
+		priest_title = WATER_SAGE
+		priests_can_marry = yes
+		can_retire_to_monastery = no
+		female_temple_holders = yes
+		can_grant_divorce = yes
+		allow_rivermovement = yes
+		allow_looting = yes
+		#autocephaly = yes
+		seafarer = yes
+		god_names = {
+			GOD_SPIRITS GOD_THE_SPIRITS GOD_FREEDOM GOD_BOOTY GOD_MERMAIDS
+		}
+		high_god_name = GOD_THE_SPIRITS
+		evil_god_names = {
+			EVILGOD_THE_DARK_SPIRITS EVILGOD_GOVERNMENT EVILGOD_THE_KRAKEN
+		}
+		scripture_name = PIRATE_CODE
+		investiture = no
+		can_have_antipopes = no
+		can_excommunicate = no
+		can_call_crusade = no
+		short_reign_opinion_year_mult = 0.5
+		religious_clothing_head = 4
+		religious_clothing_priest = 3
+		cousin_marriage = yes
+		psc_marriage = yes
+		max_consorts = 3
+		piety_name = FREEDOM
+		aggression = 3
+		
+		intermarry = ba_sing_se_cultural_heritage
+		intermarry = omashuan_ethics
+		intermarry = path_of_wei_jin
+		intermarry = the_great_serpent
+		intermarry = the_divided
+		intermarry = fortune_telling
+		intermarry = fortune_telling_reformed
+		intermarry = earth_spirituality
+		intermarry = children_of_si_wong
+		intermarry = children_of_si_wong_reformed
+		intermarry = water_religions
+		
+	}
+	pirates_code = { #The Pirate's Code
+		icon = 33
+		heresy_icon = 33
+		color = { 26 74 90 }
 		priest_title = WATER_SAGE
 		priests_can_marry = yes
 		can_retire_to_monastery = no

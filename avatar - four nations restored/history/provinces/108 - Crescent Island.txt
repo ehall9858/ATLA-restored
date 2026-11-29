@@ -9,7 +9,7 @@ max_settlements = 1
 b_crescent_temple = temple
 
 # Misc
-culture = fire_islander
+culture = far_islander
 religion = fire_spirituality
 terrain = mountain
 

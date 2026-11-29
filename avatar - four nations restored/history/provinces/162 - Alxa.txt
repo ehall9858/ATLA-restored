@@ -12,9 +12,10 @@ b_jugeum = tribal
 
 # Misc
 culture = eastern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 671.3.2 = { b_jugeum = castle }
 671.3.2 = { religion = earth_spirituality }
 705.6.14 = { b_keun_namu = temple }

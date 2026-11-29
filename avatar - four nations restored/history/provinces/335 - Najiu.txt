@@ -13,9 +13,10 @@ b_xiabaka = city
 
 # Misc
 culture = southern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 674.3.2 = { religion = earth_spirituality }
 674.3.2 = { b_sache = temple }
 820.4.5 = { b_lida_2 = castle }

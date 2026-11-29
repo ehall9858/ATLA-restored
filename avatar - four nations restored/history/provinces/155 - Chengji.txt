@@ -12,9 +12,10 @@ b_lingzhu = tribal
 
 # Misc
 culture = eastern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 655.10.12 = { b_lingzhu = castle }
 655.10.12 = { religion = earth_spirituality }
 701.3.11 = { b_shinu = temple }

@@ -11,8 +11,10 @@ k_beihai_si_wong;Beihai Si Wong;Beihai Si Wong;Beihai Si Wong;;Beihai Si Wong;;;
 k_beihai_si_wong_adj;Beihai Si Wong;;Beihai Si Wonger;;;;;;;;;;;x
 k_beishan;Beishan;Beishan;Beishan;;Beishan;;;;;;;;;x
 k_beishan_adj;Beishan;;beishaner;;;;;;;;;;;x
-k_dahexi;Dahexi;Dahexi;Dahexi;;Dahexi;;;;;;;;;x
-k_dahexi_adj;Dahexian;;dahexer;;;;;;;;;;;x
+k_dahexi;Taku;Taku;Taku;;Taku;;;;;;;;;x
+k_dahexi_adj;Taku;;taku;;;;;;;;;;;x
+KINGDOM_DAHEXI;Dahexi;Dahexi;Dahexi;;Dahexi;;;;;;;;;x
+KINGDOM_DAHEXI_ADJ;Dahexian;;dahexer;;;;;;;;;;;x
 k_dongfang;Dongfang;Dongfang;Dongfang;;Dongfang;;;;;;;;;x
 k_dongfang_adj;Dongfang;;dongfanger;;;;;;;;;;;x
 k_earth_islands;Earth Islands;Earth Islands;Earth Islands;;Earth Islands;;;;;;;;;x
@@ -97,3 +99,7 @@ k_zhao_navy;Western Armada;A;A;;A;;;;;;;;;x
 k_zhao_navy_adj;Armada;A;A;;A;;;;;;;;;x
 k_kyoshi;Kyoshi;;;;;;;;;;;x
 k_kyoshi_adj;Kyoshi;;;;;;;;;;;x
+k_south_sea_pirates;South Sea Pirates;South Sea Pirates;South Sea Pirates;;South Sea Pirates;;;;;;;;;x
+k_south_sea_pirates_adj;South Sea Pirate;South Sea Pirate;South Sea Pirate;;South Sea Pirate;;;;;;;;;x
+k_feicui_sea_pirates;Feicui Sea Pirates;Feicui Sea Pirates;Feicui Sea Pirates;;Feicui Sea Pirates;;;;;;;;;x
+k_feicui_sea_pirates_adj;Feicui Sea Pirate;Feicui Sea Pirate;Feicui Sea Pirate;;Feicui Sea Pirate;;;;;;;;;x

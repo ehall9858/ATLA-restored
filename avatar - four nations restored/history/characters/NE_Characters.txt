@@ -450,6 +450,8 @@
 25591 = {
 	name = "Wen"
 	dynasty = 2811
+	father = 610371
+	mother = 610207
 	religion = "earth_spirituality"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -1666,6 +1668,7 @@
 25667 = {
 	name = "Tugor"
 	dynasty = 2816
+	father = 610482
 	religion = "the_great_serpent"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -3081,6 +3084,7 @@
 25754 = {
 	name = "Bei"
 	dynasty = 2824
+	father = 610480
 	religion = "the_great_serpent"
 	culture = northern_earth_culture
 	507.7.3 = {
@@ -4271,6 +4275,8 @@
 25833 = {
 	name = "Rian"
 	dynasty = 2830
+	father = 610398
+	mother = 610165
 	religion = "earth_spirituality"
 	culture = northern_earth_culture
 	508.6.6 = {
@@ -5362,6 +5368,7 @@
 25906 = {
 	name = "Bishe"
 	dynasty = 2836
+	father = 610051
 	religion = "earth_spirituality"
 	culture = northern_earth_culture
 	510.5.8 = {
@@ -6585,8 +6592,9 @@
 	}
 }
 25986 = {
-	name = "Çilbu"
+	name = "Ã‡ilbu"
 	dynasty = 2844
+	father = 610076
 	religion = "barbarism"
 	culture = "barbarian_culture"
 	511.12.19 = {
@@ -6600,7 +6608,7 @@
 	}
 }
 25987 = {
-	name = "Bönek"
+	name = "BÃ¶nek"
 	religion = "barbarism"
 	culture = "barbarian_culture"
 	female = yes
@@ -6629,7 +6637,7 @@
 	}
 }
 25989 = {
-	name = "Çilen"
+	name = "Ã‡ilen"
 	dynasty = 2844
 	religion = "barbarism"
 	culture = "barbarian_culture"
@@ -6644,7 +6652,7 @@
 	}
 }
 25990 = {
-	name = "Çiltanesi"
+	name = "Ã‡iltanesi"
 	religion = "barbarism"
 	culture = "barbarian_culture"
 	female = yes
@@ -6701,7 +6709,7 @@
 	}
 }
 25994 = {
-	name = "Özgul"
+	name = "Ã–zgul"
 	religion = "barbarism"
 	culture = "barbarian_culture"
 	female = yes
@@ -6713,7 +6721,7 @@
 	}
 }
 25995 = {
-	name = "Bönek"
+	name = "BÃ¶nek"
 	dynasty = 2844
 	religion = "barbarism"
 	culture = "barbarian_culture"
@@ -6762,7 +6770,7 @@
 	}
 }
 25998 = {
-	name = "Özlem"
+	name = "Ã–zlem"
 	religion = "barbarism"
 	culture = "barbarian_culture"
 	female = yes
@@ -8166,6 +8174,7 @@
 26083 = {
 	name = "She"
 	dynasty = 2850
+	father = 610334
 	religion = "the_great_serpent"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -9418,6 +9427,8 @@
 26178 = {
 	name = "Luu-Kass"
 	dynasty = 2857
+	father = 610381
+	mother = 610121
 	religion = "the_great_serpent"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -10569,6 +10580,7 @@
 26254 = {
 	name = "Dong-Min"
 	dynasty = 2862
+	father = 610354
 	religion = "the_great_serpent"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -12169,6 +12181,8 @@
 26352 = {
 	name = "Harumasa"
 	dynasty = 2870
+	father = 610439
+	mother = 610421
 	religion = "the_great_serpent"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -13674,6 +13688,8 @@
 26444 = {
 	name = "Suogu"
 	dynasty = 2876
+	father = 610206
+	mother = 610128
 	religion = "the_great_serpent"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -15169,6 +15185,7 @@
 26533 = {
 	name = "Harghasun"
 	dynasty = 2882
+	father = 610261
 	religion = "the_great_serpent"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -16598,6 +16615,7 @@
 26622 = {
 	name = "Ohev"
 	dynasty = 2887
+	father = 610378
 	religion = "earth_spirituality"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -17878,6 +17896,7 @@
 26705 = {
 	name = "Alp"
 	dynasty = 2893
+	father = 610374
 	religion = "earth_spirituality"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -19369,6 +19388,7 @@
 26798 = {
 	name = "Onku"
 	dynasty = 2901
+	father = 610323
 	religion = "earth_spirituality"
 	culture = northern_earth_culture
 	510.5.18 = {
@@ -20612,6 +20632,7 @@
 26880 = {
 	name = "Ju-si"
 	dynasty = 2906
+	father = 610100
 	religion = "the_great_serpent"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -22181,6 +22202,7 @@
 26975 = {
 	name = "Ryan"
 	dynasty = 2912
+	father = 610230
 	religion = "fortune_telling"
 	culture = northern_earth_culture
 	512.12.28 = {
@@ -23527,6 +23549,7 @@
 27062 = {
 	name = "Tumen"
 	dynasty = 2918
+	father = 610028
 	religion = "fortune_telling"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -24995,6 +25018,7 @@
 27149 = {
 	name = "Yashi"
 	dynasty = 2923
+	father = 610465
 	religion = "fortune_telling"
 	culture = northern_earth_culture
 	512.6.14 = {
@@ -26543,6 +26567,7 @@
 27249 = {
 	name = "Ho-Tun"
 	dynasty = 2929
+	father = 610014
 	religion = "fortune_telling"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -27898,7 +27923,8 @@
 27332 = {
 	name = "Fuling"
 	dynasty = 2933
-	religion = pirate_faith
+	father = 610086
+	religion = "pirates_code"
 	culture = pirate_culture
 	513.8.16 = {
 		birth = yes
@@ -27906,17 +27932,29 @@
 	532.7.26 = {
 		add_spouse = 27333
 	}
+555.1.1 = {
+	religion = pirate_faith
+}
+	560.1.1 = {
+		religion = pirate_faith
+	}
 	580.7.19 = {
 		death = yes
 	}
 }
 27333 = {
 	name = "Ho-Ya"
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = pirate_culture
 	female = yes
 	511.5.27 = {
 		birth = yes
+	}
+555.1.1 = {
+	religion = pirate_faith
+}
+	560.1.1 = {
+		religion = pirate_faith
 	}
 	578.6.3 = {
 		death = yes
@@ -27925,7 +27963,7 @@
 27334 = {
 	name = "Fai"
 	dynasty = 2933
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = pirate_culture
 	father = 27332
 	mother = 27333
@@ -27935,6 +27973,12 @@
 	553.10.12 = {
 		add_spouse = 27336
 	}
+555.1.1 = {
+	religion = pirate_faith
+}
+	560.1.1 = {
+		religion = pirate_faith
+	}
 	602.5.5 = {
 		death = yes
 	}
@@ -27942,7 +27986,7 @@
 27335 = {
 	name = "Mi-Sun"
 	dynasty = 2933
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = pirate_culture
 	father = 27332
 	mother = 27333
@@ -27950,17 +27994,29 @@
 	549.11.8 = {
 		birth = yes
 	}
+555.1.1 = {
+	religion = pirate_faith
+}
+	560.1.1 = {
+		religion = pirate_faith
+	}
 	610.6.28 = {
 		death = yes
 	}
 }
 27336 = {
 	name = "Po-Lee"
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = pirate_culture
 	female = yes
 	537.11.28 = {
 		birth = yes
+	}
+555.1.1 = {
+	religion = pirate_faith
+}
+	560.1.1 = {
+		religion = pirate_faith
 	}
 	598.10.27 = {
 		death = yes
@@ -27969,12 +28025,18 @@
 27337 = {
 	name = "Kang-Cong"
 	dynasty = 2933
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = pirate_culture
 	father = 27334
 	mother = 27336
+555.1.1 = {
+	religion = pirate_faith
+}
 	559.9.13 = {
 		birth = yes
+	}
+	560.1.1 = {
+		religion = pirate_faith
 	}
 	576.6.8 = {
 		add_spouse = 27338
@@ -27985,11 +28047,17 @@
 }
 27338 = {
 	name = "Micha"
-	religion = pirate_faith
+	religion = "pirates_code"
 	culture = pirate_culture
 	female = yes
 	554.6.13 = {
 		birth = yes
+	}
+555.1.1 = {
+	religion = pirate_faith
+}
+	560.1.1 = {
+		religion = pirate_faith
 	}
 	630.11.18 = {
 		death = yes
@@ -29239,6 +29307,7 @@
 27421 = {
 	name = "Cao-Dee"
 	dynasty = 2941
+	father = 610433
 	religion = "fortune_telling"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -30855,6 +30924,7 @@
 27519 = {
 	name = "Songzen"
 	dynasty = 2946
+	father = 610296
 	religion = "fortune_telling"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -32415,6 +32485,7 @@
 27614 = {
 	name = "Nayaga"
 	dynasty = 2951
+	father = 610163
 	religion = "fortune_telling"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -33796,6 +33867,7 @@
 27698 = {
 	name = "Masaharu"
 	dynasty = 2954
+	father = 610426
 	religion = "way_of_chin"
 	culture = northern_earth_culture
 	509.8.23 = {
@@ -35108,6 +35180,7 @@
 27781 = {
 	name = "Odchigin"
 	dynasty = 2962
+	father = 610037
 	religion = "way_of_chin"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -36487,6 +36560,8 @@
 27866 = {
 	name = "Xian"
 	dynasty = 2967
+	father = 610513
+	mother = 610452
 	religion = "way_of_chin"
 	culture = northern_earth_culture
 	514.3.19 = {
@@ -37967,6 +38042,7 @@
 27960 = {
 	name = "Chow"
 	dynasty = 2971
+	father = 610094
 	religion = "fortune_telling"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -39334,6 +39410,7 @@
 28044 = {
 	name = "Wei"
 	dynasty = 2975
+	father = 610292
 	religion = "earth_spirituality"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -40551,6 +40628,7 @@
 28120 = {
 	name = "Masaharu"
 	dynasty = 2980
+	father = 610159
 	religion = "earth_spirituality"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -42060,6 +42138,8 @@
 28212 = {
 	name = "Moku"
 	dynasty = 2985
+	father = 610394
+	mother = 610506
 	religion = "earth_spirituality"
 	culture = northern_earth_culture
 	514.6.3 = {
@@ -43342,6 +43422,7 @@
 28294 = {
 	name = "Yong"
 	dynasty = 2991
+	father = 610172
 	religion = "earth_spirituality"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -44748,6 +44829,7 @@
 28381 = {
 	name = "Kokochu"
 	dynasty = 2996
+	father = 610417
 	religion = "earth_spirituality"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -46031,6 +46113,7 @@
 28461 = {
 	name = "Dashi"
 	dynasty = 3000
+	father = 610486
 	religion = "fortune_telling"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -47386,6 +47469,7 @@
 28545 = {
 	name = "Dashi"
 	dynasty = 3009
+	father = 610033
 	religion = "way_of_chin"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -48786,6 +48870,7 @@
 28628 = {
 	name = "Pong"
 	dynasty = 3014
+	father = 610099
 	religion = "way_of_chin"
 	culture = northern_earth_culture
 	510.1.16 = {
@@ -50192,6 +50277,7 @@
 28717 = {
 	name = "Huan"
 	dynasty = 3020
+	father = 610341
 	religion = "way_of_chin"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -51656,6 +51742,8 @@
 28805 = {
 	name = "Fung"
 	dynasty = 3025
+	father = 610511
+	mother = 610221
 	religion = "fortune_telling"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -53019,6 +53107,7 @@
 28891 = {
 	name = "Kasuki"
 	dynasty = 3032
+	father = 610093
 	religion = "fortune_telling"
 	culture = northern_earth_culture
 	508.5.17 = {
@@ -54089,6 +54178,7 @@
 28958 = {
 	name = "Raiko"
 	dynasty = 3038
+	father = 610471
 	religion = "fortune_telling"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -56846,6 +56936,7 @@
 29123 = {
 	name = "Harjjaravarman"
 	dynasty = 3047
+	father = 610214
 	religion = "way_of_chin"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -58110,6 +58201,7 @@
 29200 = {
 	name = "Okhotur"
 	dynasty = 3051
+	father = 610510
 	religion = "way_of_chin"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -59755,6 +59847,7 @@
 29302 = {
 	name = "Bo"
 	dynasty = 3055
+	father = 610509
 	religion = "way_of_chin"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -61071,6 +61164,7 @@
 29380 = {
 	name = "Jian"
 	dynasty = 3058
+	father = 610119
 	religion = "way_of_chin"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -62365,6 +62459,7 @@
 29458 = {
 	name = "Harjjaravarman"
 	dynasty = 3062
+	father = 610073
 	religion = "fortune_telling"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -63771,6 +63866,7 @@
 29542 = {
 	name = "Da-Lee"
 	dynasty = 3065
+	father = 610307
 	religion = "fortune_telling"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -65035,6 +65131,7 @@
 29618 = {
 	name = "Peng-Bo"
 	dynasty = 3070
+	father = 610446
 	religion = "way_of_chin"
 	culture = northern_earth_culture
 	512.7.10 = {
@@ -66481,6 +66578,7 @@
 29706 = {
 	name = "Tian"
 	dynasty = 3075
+	father = 610346
 	religion = "fortune_telling"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -68035,6 +68133,7 @@
 29796 = {
 	name = "Butakha"
 	dynasty = 3078
+	father = 610441
 	religion = "fortune_telling"
 	culture = northern_earth_culture
 	512.7.2 = {
@@ -69320,6 +69419,7 @@
 29877 = {
 	name = "Yi"
 	dynasty = 3082
+	father = 610431
 	religion = "way_of_chin"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -70816,6 +70916,7 @@
 29966 = {
 	name = "Jin" #First son of Chin
 	dynasty = 336
+	mother = 610103
 	religion = "way_of_chin"
 	culture = northern_earth_culture
 	properties = eb0ace00000000
@@ -72225,6 +72326,8 @@
 30053 = {
 	name = "Raiko"
 	dynasty = 3094
+	father = 610303
+	mother = 610040
 	religion = "way_of_chin"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -73789,6 +73892,7 @@
 30147 = {
 	name = "Guang"
 	dynasty = 3098
+	father = 610170
 	religion = "way_of_chin"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -75238,6 +75342,7 @@
 30231 = {
 	name = "Oh"
 	dynasty = 3101
+	father = 610046
 	religion = "fortune_telling"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -76660,6 +76765,7 @@
 30318 = {
 	name = "Usluk"
 	dynasty = 3105
+	father = 610331
 	religion = "earth_spirituality"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -77950,6 +78056,7 @@
 30397 = {
 	name = "Zei"
 	dynasty = 3110
+	father = 610460
 	religion = "earth_spirituality"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -79304,6 +79411,7 @@
 30480 = {
 	name = "Fuling"
 	dynasty = 3116
+	father = 610461
 	religion = "way_of_chin"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -80535,6 +80643,7 @@
 30555 = {
 	name = "Pao"
 	dynasty = 3123
+	father = 610194
 	religion = "earth_spirituality"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -82145,6 +82254,8 @@
 30655 = {
 	name = "Arik"
 	dynasty = 3129
+	father = 610484
+	mother = 610157
 	religion = "earth_spirituality"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -83492,6 +83603,7 @@
 30738 = {
 	name = "Qin"
 	dynasty = 3135
+	father = 610313
 	religion = "fortune_telling"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -84849,6 +84961,7 @@
 30821 = {
 	name = "Xian-Lee"
 	dynasty = 3141
+	father = 610191
 	religion = "fortune_telling"
 	culture = northern_earth_culture
 	513.1.11 = {
@@ -86362,6 +86475,7 @@
 30915 = {
 	name = "Fu"
 	dynasty = 3144
+	father = 610182
 	religion = "fortune_telling"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -87665,6 +87779,7 @@
 30995 = {
 	name = "Tamenori"
 	dynasty = 3150
+	father = 610150
 	religion = "fortune_telling"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -89276,6 +89391,7 @@
 31092 = {
 	name = "Bo"
 	dynasty = 3156
+	father = 610141
 	religion = "fortune_telling"
 	culture = northern_earth_culture
 	trait = earthbender
@@ -91019,6 +91135,7 @@
 31198 = {
 	name = "Akitaka"
 	dynasty = 3162
+	father = 610081
 	religion = "fortune_telling"
 	culture = northern_earth_culture
 	trait = earthbender

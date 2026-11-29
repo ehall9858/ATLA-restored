@@ -12,10 +12,11 @@ b_namgung = tribal
 
 # Misc
 culture = earth_islander
-religion = followers_of_kyoshi
+religion = earth_spirituality
 terrain = plains
 
 #History
+518.2.13 = { religion = followers_of_kyoshi }
 563.10.10 = { b_lowea = temple }
 610.2.4 = { b_namgung = castle }
 651.4.15 = { religion = earth_spirituality }

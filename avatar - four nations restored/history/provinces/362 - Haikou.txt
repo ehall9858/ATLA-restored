@@ -13,9 +13,9 @@ b_sengli_co = castle
 
 # Misc
 culture = southern_earth_culture
-religion = followers_of_kyoshi
-
+religion = earth_spirituality
 #History
+518.2.13 = { religion = followers_of_kyoshi }
 691.4.9 = { b_qiongguoxiang = temple }
 691.4.9 = { religion = earth_spirituality }
 785.2.1 = { b_longgaer = city }

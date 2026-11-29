@@ -12,10 +12,10 @@ b_chharka = castle
 #b_putalibazar = castle
 
 # Misc
-culture = southern_earth_culture
-religion = followers_of_kyoshi
-
+culture = huizhou_culture
+religion = earth_spirituality
 #History
+518.2.13 = { religion = followers_of_kyoshi }
 701.3.9 = { b_tinje = temple }
 701.3.9 = { religion = earth_spirituality }
 785.6.17 = { b_digam = city }

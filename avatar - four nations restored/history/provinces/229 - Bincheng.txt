@@ -15,10 +15,11 @@ b_luotuoao = city
 
 # Misc
 culture = northern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 terrain = mountain
 
 #History
+556.1.1 = { religion = way_of_chin }
 585.3.14 = { religion = earth_spirituality }
 585.3.14 = { b_yingshan = temple }
 784.5.16 = { culture = colonial }

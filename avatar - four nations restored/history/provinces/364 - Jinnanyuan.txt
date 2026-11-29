@@ -13,9 +13,9 @@ b_tumxuk = city
 
 # Misc
 culture = southern_earth_culture
-religion = followers_of_kyoshi
-
+religion = earth_spirituality
 #History
+518.2.13 = { religion = followers_of_kyoshi }
 689.3.14 = { b_heitan = temple }
 689.3.14 = { religion = earth_spirituality }
 800.1.21 = { b_aksu = castle }

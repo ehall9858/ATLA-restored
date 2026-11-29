@@ -96,7 +96,10 @@ character_event = { #Something regional
 	}
 	option = { #Air Temple Extra Option
 		name = PETS.3.OPTC
-		trigger = { capital_scope = { region = world_air_temples } }
+		trigger = {
+			capital_scope = { region = world_air_temples }
+			NOT = { has_character_flag = yangchen_no_skybison }
+		}
 		wealth = -500
 		add_artifact = petSkybison
 		clr_character_flag = at_petshop

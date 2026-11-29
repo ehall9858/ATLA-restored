@@ -1,0 +1,36 @@
+#CODE;ENGLISH;FRENCH;GERMAN;;SPANISH;;;;;;;;;x
+RULE_NORTHERN_CONQUEROR;§RFour Nations:§! Northern Conqueror;;;;;;;;;;;;;x
+RULE_NORTHERN_CONQUEROR_OPTION_HISTORICAL;Historical;;;;;;;;;;;;;x
+RULE_NORTHERN_CONQUEROR_HISTORICAL_DESC;Chin of the Zho family rises in 540 and begins his conquest of the Earth Kingdom. If he is unavailable, the current Zho ruler of Dagong takes his place.;;;;;;;;;;;;;x
+RULE_NORTHERN_CONQUEROR_OPTION_DYNAMIC;Dynamic;;;;;;;;;;;;;x
+RULE_NORTHERN_CONQUEROR_DYNAMIC_DESC;A random adult Zho rises in 540 instead of Chin. If no Zho is available, a northern Earth ruler takes the mantle.;;;;;;;;;;;;;x
+RULE_NORTHERN_CONQUEROR_OPTION_OFF;Off;;;;;;;;;;;;;x
+RULE_NORTHERN_CONQUEROR_OFF_DESC;No Northern Conqueror crisis.;;;;;;;;;;;;;x
+EVTNAMEATLAC.2;The Northern Conqueror;;;;;;;;;;;;;x
+EVTDESCATLAC.2_A;You are the Northern Conqueror. The northern clans have answered your call, and a warband, a great earthbender host and a fleet await your command. The Earth Kingdom will never be the same.;;;;;;;;;;;;;x
+EVTDESCATLAC.2_B;A warlord has risen in the northern Earth Kingdom. The clans of Dagong have proclaimed him the Northern Conqueror, and his warband, earthbender host and fleet march south.;;;;;;;;;;;;;x
+EVTOPTAATLAC.2;So it begins.;;;;;;;;;;;;;x
+EVTNAMEATLAC.10;The Northern Conqueror;;;;;;;;;;;;;x
+EVTDESCATLAC.10;The Northern Conqueror has swallowed much of the northern Earth Kingdom. The Earth King's envoys beg the Avatar to intervene before the south is next.;;;;;;;;;;;;;x
+EVTOPTAATLAC.10;I will confront him.;;;;;;;;;;;;;x
+EVTOPTBATLAC.10;This is not my fight.;;;;;;;;;;;;;x
+EVTNAMEATLAC.11;The Conqueror's Court;;;;;;;;;;;;;x
+EVTDESCATLAC.11;The Northern Conqueror receives you in his hall, surrounded by his warlords. He does not kneel. "The Earth Kingdom is mine by right of conquest," he says. "What will the Avatar do about it?";;;;;;;;;;;;;x
+EVTOPTAATLAC.11;Then let us settle it in single combat.;;;;;;;;;;;;;x
+EVTOPTBATLAC.11;I will not throw my life away today.;;;;;;;;;;;;;x
+EVTNAMEATLAC.13;The Avatar's Judgment;;;;;;;;;;;;;x
+EVTDESCATLAC.13_A;The duel is short and brutal. The Northern Conqueror falls, and his warband scatters. The Earth Kingdom is saved - for now.;;;;;;;;;;;;;x
+EVTDESCATLAC.13_B;The Northern Conqueror is stronger than you expected. You escape with your life, but the north is his, and the south trembles.;;;;;;;;;;;;;x
+EVTOPTAATLAC.13;The spirits have spoken.;;;;;;;;;;;;;x
+EVTNAMEATLAC.20;The Last Chance;;;;;;;;;;;;;x
+EVTDESCATLAC.20;The Northern Conqueror stands on the edge of founding an empire. If he is not stopped now, the Earth Kingdom will fall under one banner.;;;;;;;;;;;;;x
+EVTOPTAATLAC.20;I will stop him.;;;;;;;;;;;;;x
+EVTOPTBATLAC.20;I cannot save them all.;;;;;;;;;;;;;x
+CB_CHIN_DUCHY_CONQUEST;Chin Duchy Conquest - [Title.GetBaseName];;;;;;;;;;;;;x
+WAR_CHIN_DUCHY_CONQUEST;Chin Conquest - [Title.GetBaseName];;;;;;;;;;;;;x
+CB_CHIN_KINGDOM_CONQUEST;Chin Kingdom Conquest - [Title.GetBaseName];;;;;;;;;;;;;x
+WAR_CHIN_KINGDOM_CONQUEST;Chin Conquest - [Title.GetBaseName];;;;;;;;;;;;;x
+ATLAC_CONQUEST_HINT;Your warband, earthbender host and fleet are ready. Use the Chin Conquest casus belli to subjugate the Earth Kingdom. Duchy targets are available now, and kingdom targets unlock as your conquests grow.;;;;;;;;;;;;;x
+EVTNAMEATLAC.6;The Northern Conqueror;;;;;;;;;;;;;x
+EVTDESCATLAC.6;Your warband and fleet are ready at Dagong, reinforced by a great earthbender host. Use the Chin Conquest casus belli to subjugate the Earth Kingdom. Duchy targets are available now, and kingdom targets unlock as your conquests grow.;;;;;;;;;;;;;x
+EVTOPTAATLAC.6;The conquest begins.;;;;;;;;;;;;;x

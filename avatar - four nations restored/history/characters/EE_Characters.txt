@@ -1,6 +1,8 @@
 32000 = {
 	name = "Eh-Dee"
 	dynasty = 3168
+	father = 610343
+	mother = 610166
 	religion = "earth_spirituality"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -1611,6 +1613,7 @@
 32102 = {
 	name = "Oh"
 	dynasty = 3177
+	father = 610473
 	religion = "earth_spirituality"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -3288,6 +3291,7 @@
 32204 = {
 	name = "Tugor"
 	dynasty = 3184
+	father = 610418
 	religion = "earth_spirituality"
 	culture = eastern_earth_culture
 	508.2.23 = {
@@ -4511,6 +4515,7 @@
 32280 = {
 	name = "Kun"
 	dynasty = 3190
+	father = 610375
 	religion = "earth_spirituality"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -5930,6 +5935,7 @@
 32367 = {
 	name = "Ju-Wei"
 	dynasty = 3199
+	father = 610246
 	religion = "earth_spirituality"
 	culture = eastern_earth_culture
 	513.12.11 = {
@@ -7335,6 +7341,8 @@
 32461 = {
 	name = "Xingke"
 	dynasty = 3202
+	father = 610449
+	mother = 610042
 	religion = "earth_spirituality"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -8693,6 +8701,7 @@
 32547 = {
 	name = "Yong-Min"
 	dynasty = 3211
+	father = 610338
 	religion = "earth_spirituality"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -10234,6 +10243,7 @@
 32646 = {
 	name = "Hai"
 	dynasty = 3220
+	father = 610252
 	religion = "earth_spirituality"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -11511,6 +11521,7 @@
 32724 = {
 	name = "Bai"
 	dynasty = 3228
+	father = 610437
 	religion = "earth_spirituality"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -13046,6 +13057,7 @@
 32817 = {
 	name = "Sheng-She"
 	dynasty = 3233
+	father = 610299
 	religion = "earth_spirituality"
 	culture = eastern_earth_culture
 	508.6.22 = {
@@ -14330,6 +14342,7 @@
 32899 = {
 	name = "Cao-Dee"
 	dynasty = 3238
+	father = 610065
 	religion = "earth_spirituality"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -15308,6 +15321,7 @@
 32963 = {
 	name = "Wan"
 	dynasty = 3243
+	father = 610063
 	religion = "earth_spirituality"
 	culture = eastern_earth_culture
 	513.6.23 = {
@@ -17613,6 +17627,8 @@
 33131 = {
 	name = "Si"
 	dynasty = 3260
+	father = 610363
+	mother = 610248
 	religion = "the_great_serpent"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -19069,6 +19085,7 @@
 33222 = {
 	name = "Sud"
 	dynasty = 3268
+	father = 610122
 	religion = "earth_spirituality"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -20148,6 +20165,7 @@
 33302 = {
 	name = "Ryu"
 	dynasty = 3277
+	father = 610162
 	religion = "earth_spirituality"
 	culture = eastern_earth_culture
 	514.4.6 = {
@@ -21318,6 +21336,7 @@
 33381 = {
 	name = "Otaku"
 	dynasty = 3279
+	father = 610493
 	religion = "way_of_chin"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -22826,6 +22845,7 @@
 33473 = {
 	name = "Xai-Bau"
 	dynasty = 3285
+	father = 610043
 	religion = "way_of_chin"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -24133,6 +24153,7 @@
 33555 = {
 	name = "Yanchege"
 	dynasty = 3290
+	father = 610022
 	religion = "way_of_chin"
 	culture = eastern_earth_culture
 	512.9.14 = {
@@ -25500,6 +25521,7 @@
 33644 = {
 	name = "Hyun"
 	dynasty = 3296
+	father = 610115
 	religion = "way_of_chin"
 	culture = eastern_earth_culture
 	510.6.12 = {
@@ -26934,6 +26956,8 @@
 33732 = {
 	name = "Eh-Dee"
 	dynasty = 3302
+	father = 610344
+	mother = 610270
 	religion = "earth_spirituality"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -28530,6 +28554,7 @@
 33829 = {
 	name = "Fuling-Ji"
 	dynasty = 3308
+	father = 610427
 	religion = "way_of_chin"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -30089,6 +30114,7 @@
 33926 = {
 	name = "Ju-Wei"
 	dynasty = 3318
+	father = 610025
 	religion = "way_of_chin"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -31633,6 +31659,7 @@
 34023 = {
 	name = "Tyro"
 	dynasty = 3324
+	father = 610356
 	religion = "way_of_chin"
 	culture = eastern_earth_culture
 	511.10.19 = {
@@ -33379,6 +33406,7 @@
 34130 = {
 	name = "Aiwei"
 	dynasty = 3330
+	father = 610001
 	religion = "way_of_chin"
 	culture = eastern_earth_culture
 	509.3.6 = {
@@ -36259,6 +36287,7 @@
 34308 = {
 	name = "Fuling"
 	dynasty = 3341
+	father = 610095
 	religion = "way_of_chin"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -37428,6 +37457,7 @@
 34380 = {
 	name = "Fang"
 	dynasty = 3347
+	father = 610017
 	religion = "way_of_chin"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -38782,6 +38812,7 @@
 34464 = {
 	name = "Ujimune"
 	dynasty = 3352
+	father = 610188
 	religion = "way_of_chin"
 	culture = eastern_earth_culture
 	514.3.8 = {
@@ -39998,6 +40029,7 @@
 34540 = {
 	name = "Akitsune"
 	dynasty = 3359
+	father = 610058
 	religion = "way_of_chin"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -40856,6 +40888,7 @@
 34629 = {
 	name = "Abaoji"
 	dynasty = 3366
+	father = 610171
 	religion = "earth_spirituality"
 	culture = eastern_earth_culture
 	508.9.16 = {
@@ -42210,6 +42243,7 @@
 34714 = {
 	name = "Jin"
 	dynasty = 3376
+	father = 610488
 	religion = "earth_spirituality"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -43866,6 +43900,7 @@
 34819 = {
 	name = "Tao"
 	dynasty = 3385
+	father = 610440
 	religion = "earth_spirituality"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -45294,6 +45329,8 @@
 34906 = {
 	name = "Bai"
 	dynasty = 3393
+	father = 610339
+	mother = 610306
 	religion = "earth_spirituality"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -46890,6 +46927,7 @@
 35005 = {
 	name = "Gaye"
 	dynasty = 3398
+	father = 610263
 	religion = "the_great_serpent"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -48203,6 +48241,7 @@
 35086 = {
 	name = "Hai"
 	dynasty = 3405
+	father = 610068
 	religion = "the_great_serpent"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -49734,6 +49773,7 @@
 35179 = {
 	name = "Jung"
 	dynasty = 3413
+	father = 610027
 	religion = "the_great_serpent"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -50837,6 +50877,7 @@
 35250 = {
 	name = "Mako"
 	dynasty = 3421
+	father = 610269
 	religion = "the_great_serpent"
 	culture = eastern_earth_culture
 	507.9.5 = {
@@ -52153,6 +52194,8 @@
 35331 = {
 	name = "Lin-Yee"
 	dynasty = 3429
+	father = 610469
+	mother = 610399
 	religion = "the_great_serpent"
 	culture = eastern_earth_culture
 	512.9.27 = {
@@ -53399,6 +53442,7 @@
 35411 = {
 	name = "Shen-Ping"
 	dynasty = 3435
+	father = 610492
 	religion = "earth_spirituality"
 	culture = eastern_earth_culture
 	509.11.4 = {
@@ -54954,6 +54998,8 @@
 35508 = {
 	name = "Sotan"
 	dynasty = 3448
+	father = 610345
+	mother = 610090
 	religion = "earth_spirituality"
 	culture = eastern_earth_culture
 	510.4.17 = {
@@ -56305,6 +56351,8 @@
 35592 = {
 	name = "Xai"
 	dynasty = 3456
+	father = 610512
+	mother = 610468
 	religion = "the_great_serpent"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -57745,6 +57793,8 @@
 35682 = {
 	name = "Ruan"
 	dynasty = 3465
+	father = 610167
+	mother = 610060
 	religion = "earth_spirituality"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -59205,6 +59255,7 @@
 35771 = {
 	name = "Ro-Bi"
 	dynasty = 3471
+	father = 610126
 	religion = "earth_spirituality"
 	culture = eastern_earth_culture
 	509.1.26 = {
@@ -60509,6 +60560,7 @@
 35854 = {
 	name = "Tugor"
 	dynasty = 3477
+	father = 610160
 	religion = "the_great_serpent"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -61950,6 +62002,7 @@
 35943 = {
 	name = "He"
 	dynasty = 3484
+	father = 610254
 	religion = "the_great_serpent"
 	culture = eastern_earth_culture
 	509.6.5 = {
@@ -62856,6 +62909,7 @@
 36031 = {
 	name = "Yashi"
 	dynasty = 3490
+	father = 610039
 	religion = "the_great_serpent"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -64379,6 +64433,7 @@
 36128 = {
 	name = "Temujin"
 	dynasty = 3495
+	father = 610487
 	religion = "the_great_serpent"
 	culture = eastern_earth_culture
 	trait = earthbender
@@ -65676,6 +65731,7 @@
 36207 = {
 	name = "Kim-Lee"
 	dynasty = 3499
+	father = 610239
 	religion = "the_great_serpent"
 	culture = eastern_earth_culture
 	510.9.12 = {

@@ -11,7 +11,7 @@ b_jooshima = tribal
 #b_ama = temple
 
 # Misc
-culture = fire_islander
+culture = ember_islander
 religion = the_eternal_flame
 
 #History

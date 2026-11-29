@@ -1,3 +1,14 @@
+440.1.1 = {
+	holder = 600417
+	liege = e_fire_nation
+	law = law_voting_power_1
+	law = war_voting_power_1
+	law = revoke_title_voting_power_1
+	law = execution_voting_power_1
+}
+475.1.1 = {
+	holder = 610420
+}
 514.1.23 = {
 	holder = 8413
 	law = law_voting_power_1

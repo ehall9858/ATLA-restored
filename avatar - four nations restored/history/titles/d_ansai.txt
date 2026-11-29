@@ -1,0 +1,20 @@
+# Ansai, the former domain of Henshe, shang of Bin-Er.
+440.1.1 = {
+	holder = 700022
+	government = merchant_republic_government
+	law = succ_gavelkind
+	law = cognatic_succession
+	law = law_voting_power_1
+	law = war_voting_power_1
+}
+548.1.1 = {
+	liege = e_chin_empire
+}
+560.12.12 = {
+	liege = 0
+	name = DUCHY_ANSAI
+	adjective = DUCHY_ANSAI_ADJ
+}
+560.12.13 = {
+	government = feudal_government_earth_kingdom
+}

@@ -42,3 +42,38 @@ character_event = {
 		}
 	}
 }
+
+character_event = {
+	id = atla_bending_rarity.20
+	hide_window = yes
+	is_triggered_only = yes
+	trigger = {
+		trait = master_bender
+		NOT = { trait = legendary_bender }
+	}
+
+	immediate = {
+		random_list = {
+			25 = {
+				add_trait = legendary_bender
+				set_character_flag = atla_earned_legendary
+				character_event = { id = atla_bending_rarity.11 days = 1 }
+			}
+			75 = {
+				character_event = { id = atla_bending_rarity.21 days = 1 }
+			}
+		}
+	}
+}
+
+character_event = {
+	id = atla_bending_rarity.21
+	is_triggered_only = yes
+	title = ATLA_RARITY_TITLE_21
+	desc = ATLA_RARITY_DESC_21
+	picture = GFX_evt_beam_of_light
+
+	option = {
+		name = ATLA_RARITY_OPT_21A
+	}
+}

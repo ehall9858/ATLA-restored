@@ -13,9 +13,10 @@ b_puxi = temple
 
 # Misc
 culture = southern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 599.12.5 = { religion = earth_spirituality }
 599.12.5 = { b_jingping = city }
 733.7.17 = { b_sitoushan = castle }

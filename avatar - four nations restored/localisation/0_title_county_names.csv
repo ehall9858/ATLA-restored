@@ -71,8 +71,8 @@ c_chiayi;Chiayi;Chiayi;Chiayi;;Chiayi;;;;;;;;;x
 c_chiayi_adj;Chiaian;;chiaer;;;;;;;;;;;x
 c_chijia;Chijia;Chijia;Chijia;;Chijia;;;;;;;;;x
 c_chijia_adj;Chijian;;chijer;;;;;;;;;;;x
-c_chin;Chin;Chin;Chin;;Chin;;;;;;;;;x
-c_chin_adj;Chinian;;chiner;;;;;;;;;;;x
+c_chin;Yokoya;Yokoya;Yokoya;;Yokoya;;;;;;;;;x
+c_chin_adj;Yokoyan;;yokoyan;;;;;;;;;;;x
 c_cholsan;Cholsan;Cholsan;Cholsan;;Cholsan;;;;;;;;;x
 c_cholsan_adj;Cholsanian;;cholsaner;;;;;;;;;;;x
 c_crescent_island;Crescent Island;Crescent Island;Crescent Island;;Crescent Island;;;;;;;;;x
@@ -213,8 +213,8 @@ c_huanglvezhen;Huanglvezhen;Huanglvezhen;Huanglvezhen;;Huanglvezhen;;;;;;;;;x
 c_huanglvezhen_adj;Huanglvezhen;;huanglvezhener;;;;;;;;;;;x
 c_huping;Huping;Huping;Huping;;Huping;;;;;;;;;x
 c_huping_adj;Hupingian;;hupinger;;;;;;;;;;;x
-c_ichiba;Ichiba;Ichiba;Ichiba;;Ichiba;;;;;;;;;x
-c_ichiba_adj;Ichiban;;ichiber;;;;;;;;;;;x
+c_ichiba;Jonduri;Jonduri;Jonduri;;Jonduri;;;;;;;;;x
+c_ichiba_adj;Jonduri;;jonduri;;;;;;;;;;;x
 c_imaq;Imaq;Imaq;Imaq;;Imaq;;;;;;;;;x
 c_imaq_adj;Imaq;;imaqer;;;;;;;;;;;x
 c_imavaalua;Imavaalua;Imavaalua;Imavaalua;;Imavaalua;;;;;;;;;x
@@ -443,8 +443,8 @@ c_qingjian;Qingjian;Qingjian;Qingjian;;Qingjian;;;;;;;;;x
 c_qingjian_adj;Qingjianian;;qingjianer;;;;;;;;;;;x
 c_qingxin;Qingxin;Qingxin;Qingxin;;Qingxin;;;;;;;;;x
 c_qingxin_adj;Qingxinian;;qingxiner;;;;;;;;;;;x
-c_qiugou;Qiugou;Qiugou;Qiugou;;Qiugou;;;;;;;;;x
-c_qiugou_adj;Qiugian;;qiuger;;;;;;;;;;;x
+c_qiugou;Bin-Er;Bin-Er;Bin-Er;;Bin-Er;;;;;;;;;x
+c_qiugou_adj;Bin-Er;;bin-er;;;;;;;;;;;x
 c_qixak;Qixak;Qixak;Qixak;;Qixak;;;;;;;;;x
 c_qixak_adj;Qixakian;;qixaker;;;;;;;;;;;x
 c_qixian;Qixian;Qixian;Qixian;;Qixian;;;;;;;;;x
@@ -983,8 +983,8 @@ c_tong_daiyuan;Tong Daiyuan;;;;;;;;;;;;x
 c_tong_daiyuan_adj;Tong Daiyuan;;;;;;;;;;;;x
 c_tong;Tong;;;;;;;;;;;;x
 c_tong_adj;Tong;;;;;;;;;;;;x
-c_jichung;Jichung;;;;;;;;;;;;x
-c_jichung_adj;Jichung;;;;;;;;;;;;x
+c_jichung;Port Tuugaq;;;;;;;;;;;;x
+c_jichung_adj;Port Tuugaq;;;;;;;;;;;;x
 c_kwonsong;Fusa;;;;;;;;;;;;x
 c_kwonsong_adj;Fusan;;;;;;;;;;;;x
 c_yanpo;Yanpo;;;;;;;;;;;;x
@@ -1045,3 +1045,5 @@ c_jamtso;Jamtso;;;;;;;;;;;;x
 c_Jamtso_adj;Jamtso;;;;;;;;;;;;x
 c_kelden;Kelden;;;;;;;;;;;;x
 c_kelden_adj;Kelden;;;;;;;;;;;;x
+COUNTY_CHIN;Chin;Chin;Chin;;Chin;;;;;;;;;x
+COUNTY_CHIN_ADJ;Chinian;Chinian;Chinian;;Chinian;;;;;;;;;x

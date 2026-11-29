@@ -1,0 +1,100 @@
+namespace = avatar_frail
+
+
+
+character_event = {
+	id = avatar_frail.1
+	title = avatar_frail.1.t
+	desc = avatar_frail.1.desc
+	picture = GFX_evt_family
+	is_triggered_only = yes
+
+	option = {
+		name = avatar_frail.1.a
+		piety = 5
+		health = 0.25
+	}
+	option = {
+		name = avatar_frail.1.b
+		prestige = 5
+	}
+}
+
+character_event = {
+	id = avatar_frail.2
+	title = avatar_frail.2.t
+	desc = avatar_frail.2.desc
+	picture = GFX_evt_council
+	is_triggered_only = yes
+
+	option = {
+		name = avatar_frail.2.a
+		piety = 10
+		health = 0.25
+	}
+	option = {
+		name = avatar_frail.2.b
+		prestige = 10
+	}
+}
+
+character_event = {
+	id = avatar_frail.3
+	title = avatar_frail.3.t
+	desc = avatar_frail.3.desc
+	picture = GFX_evt_landscape_2
+	is_triggered_only = yes
+
+	option = {
+		name = avatar_frail.3.a
+		prestige = 15
+	}
+	option = {
+		name = avatar_frail.3.b
+		piety = 15
+	}
+}
+
+
+character_event = {
+	id = avatar_frail.20
+	title = avatar_frail.20.t
+	desc = avatar_frail.20.desc
+	picture = GFX_evt_beam_of_light
+	is_triggered_only = yes
+
+	option = {
+		name = avatar_frail.20.a
+		piety = 100
+		prestige = 50
+		death = { death_reason = death_natural }
+	}
+	option = {
+		name = avatar_frail.20.b
+		random_list = {
+			50 = {
+				death = { death_reason = death_natural }
+			}
+			50 = {
+				add_trait = wounded
+				set_character_flag = avatar_survived_early_call
+				character_event = { id = avatar_frail.21 days = 730 random = 365 }
+			}
+		}
+	}
+}
+
+character_event = {
+	id = avatar_frail.21
+	title = avatar_frail.21.t
+	desc = avatar_frail.21.desc
+	picture = GFX_evt_beam_of_light
+	is_triggered_only = yes
+
+	option = {
+		name = avatar_frail.21.a
+		piety = 50
+		prestige = 50
+		death = { death_reason = death_natural }
+	}
+}

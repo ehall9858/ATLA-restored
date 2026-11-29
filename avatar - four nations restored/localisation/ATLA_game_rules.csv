@@ -50,3 +50,30 @@ RULE_EPIDEMICS_HISTORICAL_DESC;Epidemics will not play an important part in the 
 RULE_EPIDEMICS_DEADLY_DESC;Epidemics are increased in frequency and are far more deadly.;;;;;;;;;;;;;x
 RULE_CANON_DEATHS;§RFour Nations:§! Canon Deaths;;;;;;;;;;;;;x
 RULE_CANON_DEATHS_DESC;Deaths of important characters will occur according to their historical death date, provided they're not killed beforehand.;;;;;;;;;;;;;x
+RULE_AI_AVATAR_VILLAIN_JUDGMENT;§RFour Nations:§! AI Avatar Villain Judgment;;;;;;;;;;;;;x
+RULE_AI_AVATAR_VILLAIN_JUDGMENT_OPTION_NORMAL;Normal;;;;;;;;;;;;;x
+RULE_AI_AVATAR_VILLAIN_JUDGMENT_NORMAL_DESC;The AI Avatar weighs its villain options normally. It may shatter a defeated villain realm, kill them, depose them, or show mercy.;;;;;;;;;;;;;x
+RULE_AI_AVATAR_VILLAIN_JUDGMENT_OPTION_ALWAYS_SHATTER;Always Shatter;;;;;;;;;;;;;x
+RULE_AI_AVATAR_VILLAIN_JUDGMENT_ALWAYS_SHATTER_DESC;When an AI Avatar defeats a villain, it always destroys their empire and kingdom titles. It also prioritizes a duel over a simple declaration.;;;;;;;;;;;;;x
+RULE_AI_AVATAR_VILLAIN_JUDGMENT_OPTION_NEVER_SHATTER;Never Shatter;;;;;;;;;;;;;x
+RULE_AI_AVATAR_VILLAIN_JUDGMENT_NEVER_SHATTER_DESC;AI Avatars may still declare and duel villains, but they never destroy their titles. They only kill or depose them.;;;;;;;;;;;;;x
+RULE_AVATAR_NICKNAMES;§RFour Nations:§! Avatar Nicknames;;;;;;;;;;;;;x
+RULE_AVATAR_NICKNAMES_OPTION_NONE;None;;;;;;;;;;;;;x
+RULE_AVATAR_NICKNAMES_NONE_DESC;The Avatar never keeps a nickname. Any nickname acquired is removed, and the nickname pool excludes the Avatar.;;;;;;;;;;;;;x
+RULE_AVATAR_NICKNAMES_OPTION_ALLOWED;Allowed;;;;;;;;;;;;;x
+RULE_AVATAR_NICKNAMES_ALLOWED_DESC;The Avatar can receive and keep nicknames, including nicknames from the normal nickname pool.;;;;;;;;;;;;;x
+RULE_WATER_TRIBE_CONCUBINES;§RFour Nations:§! Water Tribe Concubines;;;;;;;;;;;;;x
+RULE_WATER_TRIBE_CONCUBINES_OPTION_DISABLED;Disabled;;;;;;;;;;;;;x
+RULE_WATER_TRIBE_CONCUBINES_DISABLED_DESC;Water Tribe rulers cannot take concubines. This is the show-accurate default: Water Tribe marriages are monogamous.;;;;;;;;;;;;;x
+RULE_WATER_TRIBE_CONCUBINES_OPTION_ENABLED;Enabled;;;;;;;;;;;;;x
+RULE_WATER_TRIBE_CONCUBINES_ENABLED_DESC;The reformed Water Tribe faiths may take up to three concubines and keep one wife. The Great Swamp's separate polygamy is not affected.;;;;;;;;;;;;;x
+RULE_ATLA_FIRE_CULTURES;§RFour Nations:§! New Fire Cultures;;;;;;;;;;;;;x
+RULE_ATLA_FIRE_CULTURES_OPTION_NEW;New;;;;;;;;;;;;;x
+RULE_ATLA_FIRE_CULTURES_NEW_DESC;The Fire Nation is divided into regional cultures: Ember Islander, Bando, Izumo, Hono Islander and Far Islander.;;;;;;;;;;;;;x
+RULE_ATLA_FIRE_CULTURES_OPTION_ORIGINAL;Original;;;;;;;;;;;;;x
+RULE_ATLA_FIRE_CULTURES_ORIGINAL_DESC;All Fire Nation provinces and rulers use the original single Fire Islander culture, as before the regional split.;;;;;;;;;;;;;x
+RULE_ATLA_EARTH_CULTURES;§RFour Nations:§! New Earth Cultures;;;;;;;;;;;;;x
+RULE_ATLA_EARTH_CULTURES_OPTION_NEW;New;;;;;;;;;;;;;x
+RULE_ATLA_EARTH_CULTURES_NEW_DESC;The Southeastern Earth Kingdom uses its own culture, Southeastern Earth, instead of Southern Earth.;;;;;;;;;;;;;x
+RULE_ATLA_EARTH_CULTURES_OPTION_ORIGINAL;Original;;;;;;;;;;;;;x
+RULE_ATLA_EARTH_CULTURES_ORIGINAL_DESC;All Southeastern Earth provinces and rulers use the original Southern Earth culture.;;;;;;;;;;;;;x

@@ -7,7 +7,7 @@ give_avatar_endorsement_desc;Making a show of approval for a ruler will ensure t
 give_avatar_condemnation;Condemn Ruler;;;;;;;;;;;;x
 give_avatar_condemnation_desc;Making a show of disapproval for a ruler will damage their reputation and realm, but they need to respect your word to begin with!;;;;;;;;;;;;x
 avatar_military_support;Provide Military Support;;;;;;;;;;;;x
-avatar_military_support_desc;A swell of troops and a §Ycommander§! will arrive for §§Y[Root.GetBestName]§!;;;;;;;;;;;;x
+avatar_military_support_desc;A swell of troops and a §Ycommander§! will arrive for §Y[Root.GetBestName]§!;;;;;;;;;;;;x
 NAE.AVATAR_RAID_DEC.TT;Must be at §Ywar§! OR the victim of a §Yraid§!;;;;;;;;;;;;x
 avatar_enforce_peace;Enforce Peace;;;;;;;;;;;;x
 avatar_enforce_peace_desc;End all §Ywars§!, offensive and defensive, that §Y[Root.GetBestName]§! is fighting.;;;;;;;;;;;;x

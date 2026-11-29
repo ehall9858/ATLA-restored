@@ -1,0 +1,9762 @@
+
+610000 = {
+	name = "Sha"
+	dynasty = 2329
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600000
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.10.21 = {
+		death = yes
+	}
+}
+
+610001 = {
+	name = "Baekgo"
+	dynasty = 3330
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600001
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.3.5 = {
+		death = yes
+	}
+}
+
+610002 = {
+	name = "Kana"
+	dynasty = 2040
+	religion = "fire_spirituality"
+	culture = "hono_islander"
+	father = 600002
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.4.22 = {
+		death = yes
+	}
+}
+
+610003 = {
+	name = "Amala"
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	female = yes
+	father = 600003
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.4.13 = {
+		death = yes
+	}
+}
+
+610004 = {
+	name = "Qixiang"
+	dynasty = 7105
+	religion = "earth_spirituality"
+	culture = "ba_sing_se_culture"
+	father = 600004
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.5.27 = {
+		death = yes
+	}
+}
+
+610005 = {
+	name = "Goro"
+	dynasty = 2799
+	religion = "omashuan_ethics"
+	culture = "omashuan"
+	father = 600005
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.7.21 = {
+		death = yes
+	}
+}
+
+610006 = {
+	name = "Haoduo"
+	dynasty = 3787
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600006
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.9.21 = {
+		death = yes
+	}
+}
+
+610007 = {
+	name = "Nippikortuyok"
+	dynasty = 2242
+	religion = "tui_and_la"
+	culture = "northern_water_culture"
+	father = 600007
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.10.31 = {
+		death = yes
+	}
+}
+
+610008 = {
+	name = "Aglakti"
+	dynasty = 2238
+	religion = "tui_and_la"
+	culture = "northern_water_culture"
+	father = 600008
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.6.18 = {
+		death = yes
+	}
+}
+
+610009 = {
+	name = "Boku"
+	dynasty = 1950
+	religion = "fire_spirituality"
+	culture = "fire_islander"
+	father = 600009
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.11.20 = {
+		death = yes
+	}
+}
+
+610010 = {
+	name = "Agloolik"
+	dynasty = 2170
+	religion = "witchcraft"
+	culture = "southern_water_culture"
+	father = 600010
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.2.21 = {
+		death = yes
+	}
+}
+
+610011 = {
+	name = "Sevenc"
+	dynasty = 2586
+	religion = "barbarism"
+	culture = "barbarian_culture"
+	father = 600011
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.11.12 = {
+		death = yes
+	}
+}
+
+610012 = {
+	name = "Umeko"
+	dynasty = 2370
+	religion = "earth_spirituality"
+	culture = "earth_islander"
+	female = yes
+	father = 600012
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.8.7 = {
+		death = yes
+	}
+}
+
+610013 = {
+	name = "Tapayaxi"
+	dynasty = 2044
+	religion = "the_eternal_flame"
+	culture = "sun_warrior"
+	father = 650003
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.8.8 = {
+		death = yes
+	}
+}
+
+610014 = {
+	name = "Ke"
+	dynasty = 2929
+	religion = "fortune_telling"
+	culture = "northern_earth_culture"
+	father = 600013
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.8.15 = {
+		death = yes
+	}
+}
+
+610015 = {
+	name = "Bie"
+	dynasty = 3680
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600014
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.10.15 = {
+		death = yes
+	}
+}
+
+610016 = {
+	name = "Songzim"
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	father = 600015
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.12.5 = {
+		death = yes
+	}
+}
+
+610017 = {
+	name = "Namgeon"
+	dynasty = 3347
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600016
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.9.10 = {
+		death = yes
+	}
+}
+
+610018 = {
+	name = "Tokitaka"
+	dynasty = 3915
+	religion = "pirates_code"
+	culture = "pirate_culture"
+	father = 600017
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.2.2 = {
+		death = yes
+	}
+}
+
+610019 = {
+	name = "Longlong"
+	dynasty = 2985
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600018
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.6.2 = {
+		death = yes
+	}
+}
+
+610020 = {
+	name = "Jinnu"
+	dynasty = 2565
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	female = yes
+	father = 600019
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.7.6 = {
+		death = yes
+	}
+}
+
+610021 = {
+	name = "Muhyul"
+	dynasty = 3429
+	religion = "the_great_serpent"
+	culture = "eastern_earth_culture"
+	father = 600020
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.9.26 = {
+		death = yes
+	}
+}
+
+610022 = {
+	name = "Maereuk"
+	dynasty = 3290
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600021
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.9.13 = {
+		death = yes
+	}
+}
+
+610023 = {
+	name = "Leelo"
+	dynasty = 2617
+	religion = "earth_spirituality"
+	culture = "western_earth_culture"
+	female = yes
+	father = 600022
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.3.25 = {
+		death = yes
+	}
+}
+
+610024 = {
+	name = "Dharmasome"
+	religion = "air_spirituality"
+	culture = "northern_air_nomad"
+	father = 600023
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.3.10 = {
+		death = yes
+	}
+}
+
+610025 = {
+	name = "Ganwigeo"
+	dynasty = 3318
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600024
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.1.26 = {
+		death = yes
+	}
+}
+
+610026 = {
+	name = "Shongyuan"
+	dynasty = 2789
+	religion = "omashuan_ethics"
+	culture = "omashuan"
+	father = 600025
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.1.5 = {
+		death = yes
+	}
+}
+
+610027 = {
+	name = "Aeru"
+	dynasty = 3413
+	religion = "the_great_serpent"
+	culture = "eastern_earth_culture"
+	father = 600026
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.7.12 = {
+		death = yes
+	}
+}
+
+610028 = {
+	name = "Yanfan"
+	dynasty = 2918
+	religion = "fortune_telling"
+	culture = "northern_earth_culture"
+	father = 600027
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.8.16 = {
+		death = yes
+	}
+}
+
+610029 = {
+	name = "Bobang"
+	dynasty = 3456
+	religion = "the_great_serpent"
+	culture = "eastern_earth_culture"
+	father = 600028
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.4.10 = {
+		death = yes
+	}
+}
+
+610030 = {
+	name = "Daichi"
+	dynasty = 3533
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600029
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.12.21 = {
+		death = yes
+	}
+}
+
+610031 = {
+	name = "Inauesanmatsu"
+	dynasty = 2450
+	religion = "earth_spirituality"
+	culture = "earth_islander"
+	female = yes
+	father = 600030
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.6.11 = {
+		death = yes
+	}
+}
+
+610032 = {
+	name = "Natsuki"
+	dynasty = 3622
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600031
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.12.1 = {
+		death = yes
+	}
+}
+
+610033 = {
+	name = "Tsunaki"
+	dynasty = 3009
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600032
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.12.12 = {
+		death = yes
+	}
+}
+
+610034 = {
+	name = "Huojin"
+	dynasty = 2501
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600033
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.6.23 = {
+		death = yes
+	}
+}
+
+610035 = {
+	name = "Jiangqing"
+	dynasty = 2518
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	female = yes
+	father = 600034
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.2.15 = {
+		death = yes
+	}
+}
+
+610036 = {
+	name = "Acalan"
+	dynasty = 2051
+	religion = "the_eternal_flame"
+	culture = "sun_warrior"
+	father = 600035
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.11.12 = {
+		death = yes
+	}
+}
+
+610037 = {
+	name = "Aihou"
+	dynasty = 2962
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600036
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.4.4 = {
+		death = yes
+	}
+}
+
+610038 = {
+	name = "Saedeul"
+	dynasty = 2000
+	religion = "fire_spirituality"
+	culture = "tenri_culture"
+	father = 600037
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.8.19 = {
+		death = yes
+	}
+}
+
+610039 = {
+	name = "Ahan"
+	dynasty = 3490
+	religion = "the_great_serpent"
+	culture = "eastern_earth_culture"
+	father = 600039
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.6.9 = {
+		death = yes
+	}
+}
+
+610040 = {
+	name = "Yiyang"
+	dynasty = 3094
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	female = yes
+	father = 600040
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.8.10 = {
+		death = yes
+	}
+}
+
+610041 = {
+	name = "Joji"
+	dynasty = 3561
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600041
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.5.20 = {
+		death = yes
+	}
+}
+
+610042 = {
+	name = "Binna"
+	dynasty = 3202
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	female = yes
+	father = 600042
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.1.12 = {
+		death = yes
+	}
+}
+
+610043 = {
+	name = "Gareuk"
+	dynasty = 3285
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600043
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.1.17 = {
+		death = yes
+	}
+}
+
+610044 = {
+	name = "Anirudh"
+	dynasty = 3887
+	religion = "earth_spirituality"
+	culture = "huizhou_culture"
+	father = 600044
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.12.26 = {
+		death = yes
+	}
+}
+
+610045 = {
+	name = "Gshi"
+	dynasty = 2344
+	religion = "earth_spirituality"
+	culture = "earth_islander"
+	father = 600045
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.6.25 = {
+		death = yes
+	}
+}
+
+610046 = {
+	name = "Mao"
+	dynasty = 3101
+	religion = "fortune_telling"
+	culture = "northern_earth_culture"
+	father = 600046
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.2.2 = {
+		death = yes
+	}
+}
+
+610047 = {
+	name = "Aki"
+	dynasty = 3680
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	female = yes
+	father = 600509
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	515.12.13 = {
+		death = yes
+	}
+}
+
+610048 = {
+	name = "Mayeo"
+	dynasty = 3302
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600048
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.4.24 = {
+		death = yes
+	}
+}
+
+610049 = {
+	name = "Sangye"
+	dynasty = 969
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	father = 600049
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.7.19 = {
+		death = yes
+	}
+}
+
+610050 = {
+	name = "Gawa"
+	religion = "air_spirituality"
+	culture = "western_air_nomad"
+	female = yes
+	father = 600050
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.10.24 = {
+		death = yes
+	}
+}
+
+610051 = {
+	name = "Yaozu"
+	dynasty = 2836
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600051
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.5.7 = {
+		death = yes
+	}
+}
+
+610052 = {
+	name = "Shung"
+	dynasty = 969
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	father = 600052
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.7.19 = {
+		death = yes
+	}
+}
+
+610053 = {
+	name = "Ito"
+	dynasty = 2455
+	religion = "pirates_code"
+	culture = "earth_islander"
+	female = yes
+	father = 600053
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.2.16 = {
+		death = yes
+	}
+}
+
+610054 = {
+	name = "Ang"
+	dynasty = 2488
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600054
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.11.17 = {
+		death = yes
+	}
+}
+
+610055 = {
+	name = "Lobsang"
+	religion = "air_spirituality"
+	culture = "northern_air_nomad"
+	father = 600056
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.3.9 = {
+		death = yes
+	}
+}
+
+610056 = {
+	name = "Nobunasa"
+	dynasty = 2675
+	religion = "the_great_serpent"
+	culture = "western_earth_culture"
+	father = 600057
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.1.8 = {
+		death = yes
+	}
+}
+
+610057 = {
+	name = "Norio"
+	dynasty = 2609
+	religion = "earth_spirituality"
+	culture = "western_earth_culture"
+	father = 600058
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.3.11 = {
+		death = yes
+	}
+}
+
+610058 = {
+	name = "Goi"
+	dynasty = 3359
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600059
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.9.10 = {
+		death = yes
+	}
+}
+
+610059 = {
+	name = "Pugen"
+	dynasty = 2709
+	religion = "earth_spirituality"
+	culture = "western_earth_culture"
+	father = 600060
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.4.26 = {
+		death = yes
+	}
+}
+
+610060 = {
+	name = "Bora"
+	dynasty = 3465
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	female = yes
+	father = 600061
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.2.14 = {
+		death = yes
+	}
+}
+
+610061 = {
+	name = "Aili"
+	dynasty = 2551
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	female = yes
+	father = 600062
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.10.13 = {
+		death = yes
+	}
+}
+
+610062 = {
+	name = "Boxian"
+	dynasty = 3129
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600063
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.5.14 = {
+		death = yes
+	}
+}
+
+610063 = {
+	name = "Buliji"
+	dynasty = 3243
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600064
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.6.22 = {
+		death = yes
+	}
+}
+
+610064 = {
+	name = "Yen"
+	dynasty = 1197
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	female = yes
+	father = 600065
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.10.28 = {
+		death = yes
+	}
+}
+
+610065 = {
+	name = "Anjang"
+	dynasty = 3238
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600066
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.6.11 = {
+		death = yes
+	}
+}
+
+610066 = {
+	name = "Prakash"
+	dynasty = 3516
+	religion = "earth_spirituality"
+	culture = "huizhou_culture"
+	father = 600067
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.11.27 = {
+		death = yes
+	}
+}
+
+610067 = {
+	name = "Oki"
+	dynasty = 3603
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600068
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.9.8 = {
+		death = yes
+	}
+}
+
+610068 = {
+	name = "Solla"
+	dynasty = 3405
+	religion = "the_great_serpent"
+	culture = "eastern_earth_culture"
+	father = 600069
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.9.23 = {
+		death = yes
+	}
+}
+
+610069 = {
+	name = "Hideo"
+	dynasty = 2626
+	religion = "the_divided"
+	culture = "western_earth_culture"
+	father = 600070
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.6.13 = {
+		death = yes
+	}
+}
+
+610070 = {
+	name = "Rabten"
+	religion = "air_spirituality"
+	culture = "northern_air_nomad"
+	father = 600071
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.3.7 = {
+		death = yes
+	}
+}
+
+610071 = {
+	name = "Garkan"
+	dynasty = 969
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	father = 600072
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.7.19 = {
+		death = yes
+	}
+}
+
+610072 = {
+	name = "Kaba"
+	religion = "air_spirituality"
+	culture = "northern_air_nomad"
+	father = 600073
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.3.7 = {
+		death = yes
+	}
+}
+
+610073 = {
+	name = "Sui"
+	dynasty = 3062
+	religion = "fortune_telling"
+	culture = "northern_earth_culture"
+	father = 600074
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.3.5 = {
+		death = yes
+	}
+}
+
+610074 = {
+	name = "Xiangxian"
+	dynasty = 2464
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600075
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.10.31 = {
+		death = yes
+	}
+}
+
+610075 = {
+	name = "Seito"
+	dynasty = 3723
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600076
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.5.12 = {
+		death = yes
+	}
+}
+
+610076 = {
+	name = "Sircan"
+	dynasty = 2844
+	religion = "barbarism"
+	culture = "barbarian_culture"
+	father = 600077
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.12.18 = {
+		death = yes
+	}
+}
+
+610077 = {
+	name = "Umitukuju"
+	dynasty = 1873
+	religion = "fire_spirituality"
+	culture = "fire_islander"
+	father = 600078
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.6.11 = {
+		death = yes
+	}
+}
+
+610078 = {
+	name = "Lha-Mo"
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	father = 600079
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.3.20 = {
+		death = yes
+	}
+}
+
+610079 = {
+	name = "Gyatso"
+	religion = "nomadic_nihilism"
+	culture = "southern_air_nomad"
+	father = 600080
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.1.4 = {
+		death = yes
+	}
+}
+
+610080 = {
+	name = "Songzaang"
+	religion = "air_spirituality"
+	culture = "eastern_air_nomad"
+	father = 600081
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.7.24 = {
+		death = yes
+	}
+}
+
+610081 = {
+	name = "Hanbo"
+	dynasty = 3162
+	religion = "fortune_telling"
+	culture = "northern_earth_culture"
+	father = 600082
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.10.6 = {
+		death = yes
+	}
+}
+
+610082 = {
+	name = "Yusuf"
+	dynasty = 1891
+	religion = "the_eternal_flame"
+	culture = "ember_islander"
+	father = 600083
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.12.15 = {
+		death = yes
+	}
+}
+
+610083 = {
+	name = "Gongsi"
+	dynasty = 2514
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600084
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.9.10 = {
+		death = yes
+	}
+}
+
+610084 = {
+	name = "Yixing"
+	dynasty = 2565
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600085
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.7.5 = {
+		death = yes
+	}
+}
+
+610085 = {
+	name = "Boguo"
+	dynasty = 2536
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600086
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.10.7 = {
+		death = yes
+	}
+}
+
+610086 = {
+	name = "Ken"
+	dynasty = 2933
+	religion = "pirates_code"
+	culture = "pirate_culture"
+	father = 600087
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.8.15 = {
+		death = yes
+	}
+}
+
+610087 = {
+	name = "Ei"
+	dynasty = 1918
+	religion = "the_eternal_flame"
+	culture = "fire_islander"
+	father = 600088
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.8.31 = {
+		death = yes
+	}
+}
+
+610088 = {
+	name = "Ailing"
+	dynasty = 2555
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	female = yes
+	father = 600089
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.8.11 = {
+		death = yes
+	}
+}
+
+610089 = {
+	name = "Xueqin"
+	dynasty = 2527
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600090
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.3.27 = {
+		death = yes
+	}
+}
+
+610090 = {
+	name = "Boram"
+	dynasty = 3448
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	female = yes
+	father = 600091
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.4.17 = {
+		death = yes
+	}
+}
+
+610091 = {
+	name = "Uija"
+	dynasty = 3393
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600092
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.8.9 = {
+		death = yes
+	}
+}
+
+610092 = {
+	name = "Shuode"
+	dynasty = 3781
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600093
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.12.23 = {
+		death = yes
+	}
+}
+
+610093 = {
+	name = "Xiaochang"
+	dynasty = 3032
+	religion = "fortune_telling"
+	culture = "northern_earth_culture"
+	father = 600094
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.5.16 = {
+		death = yes
+	}
+}
+
+610094 = {
+	name = "Yongrui"
+	dynasty = 2971
+	religion = "fortune_telling"
+	culture = "northern_earth_culture"
+	father = 600095
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.12.11 = {
+		death = yes
+	}
+}
+
+610095 = {
+	name = "Aranbul"
+	dynasty = 3341
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600096
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.1.21 = {
+		death = yes
+	}
+}
+
+610096 = {
+	name = "Seres"
+	dynasty = 784
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600097
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.7.8 = {
+		death = yes
+	}
+}
+
+610097 = {
+	name = "Qianwang"
+	dynasty = 2646
+	religion = "the_divided"
+	culture = "southern_earth_culture"
+	father = 650001
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.7.12 = {
+		death = yes
+	}
+}
+
+610098 = {
+	name = "Sora"
+	dynasty = 1
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600098
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	492.3.2 = {
+		death = yes
+	}
+}
+
+610099 = {
+	name = "Anguo"
+	dynasty = 3014
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600099
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.1.15 = {
+		death = yes
+	}
+}
+
+610100 = {
+	name = "Anle"
+	dynasty = 2906
+	religion = "the_great_serpent"
+	culture = "northern_earth_culture"
+	father = 600100
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.1.21 = {
+		death = yes
+	}
+}
+
+610101 = {
+	name = "Bohao"
+	dynasty = 2967
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600510
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	495.1.1 = {
+		death = yes
+	}
+}
+
+610102 = {
+	name = "Bohe"
+	dynasty = 2967
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 610101
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	470.1.1 = {
+		birth = yes
+	}
+	515.1.1 = {
+		death = yes
+	}
+}
+
+610103 = {
+	name = "Bohua"
+	dynasty = 2967
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	female = yes
+	father = 610102
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	490.1.1 = {
+		birth = yes
+	}
+	535.1.1 = {
+		death = yes
+	}
+}
+
+610104 = {
+	name = "Aimei"
+	dynasty = 2967
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	female = yes
+	mother = 610103
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	510.1.1 = {
+		birth = yes
+	}
+	560.12.12 = {
+		death = yes
+	}
+}
+
+610105 = {
+	name = "Zapa"
+	religion = "air_spirituality"
+	culture = "eastern_air_nomad"
+	father = 600102
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.8.21 = {
+		death = yes
+	}
+}
+
+610106 = {
+	name = "Yeshe"
+	religion = "nomadic_nihilism"
+	culture = "northern_air_nomad"
+	father = 600103
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.1.19 = {
+		death = yes
+	}
+}
+
+610107 = {
+	name = "Yuyan"
+	dynasty = 2693
+	religion = "earth_spirituality"
+	culture = "western_earth_culture"
+	father = 600104
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.9.14 = {
+		death = yes
+	}
+}
+
+610108 = {
+	name = "Neelam"
+	dynasty = 3861
+	religion = "earth_spirituality"
+	culture = "huizhou_culture"
+	female = yes
+	father = 600105
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.4.14 = {
+		death = yes
+	}
+}
+
+610109 = {
+	name = "Gongju"
+	dynasty = 2510
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600106
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.1.1 = {
+		death = yes
+	}
+}
+
+610110 = {
+	name = "Kasuto"
+	dynasty = 2735
+	religion = "earth_spirituality"
+	culture = "western_earth_culture"
+	father = 600107
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.10.2 = {
+		death = yes
+	}
+}
+
+610111 = {
+	name = "Jampo"
+	religion = "air_spirituality"
+	culture = "eastern_air_nomad"
+	father = 600108
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.7.16 = {
+		death = yes
+	}
+}
+
+610112 = {
+	name = "Isamu"
+	dynasty = 2605
+	religion = "earth_spirituality"
+	culture = "western_earth_culture"
+	father = 600109
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.4.26 = {
+		death = yes
+	}
+}
+
+610113 = {
+	name = "Chaniandoufa"
+	dynasty = 2753
+	religion = "omashuan_ethics"
+	culture = "omashuan"
+	father = 600110
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.9.19 = {
+		death = yes
+	}
+}
+
+610114 = {
+	name = "Haofeng"
+	dynasty = 3540
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600111
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.1.8 = {
+		death = yes
+	}
+}
+
+610115 = {
+	name = "Asin"
+	dynasty = 3296
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600112
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.6.11 = {
+		death = yes
+	}
+}
+
+610116 = {
+	name = "Yoten"
+	religion = "air_spirituality"
+	culture = "western_air_nomad"
+	father = 600113
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.11.24 = {
+		death = yes
+	}
+}
+
+610117 = {
+	name = "Hongda"
+	dynasty = 2475
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600114
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.2.3 = {
+		death = yes
+	}
+}
+
+610118 = {
+	name = "Souta"
+	dynasty = 3812
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600115
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.10.26 = {
+		death = yes
+	}
+}
+
+610119 = {
+	name = "Chuna"
+	dynasty = 3058
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600116
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.9.23 = {
+		death = yes
+	}
+}
+
+610120 = {
+	name = "Songzaen"
+	dynasty = 2339
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600117
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.7.12 = {
+		death = yes
+	}
+}
+
+610121 = {
+	name = "Ruomei"
+	dynasty = 2857
+	religion = "the_great_serpent"
+	culture = "northern_earth_culture"
+	female = yes
+	father = 600118
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.4.1 = {
+		death = yes
+	}
+}
+
+610122 = {
+	name = "Asul"
+	dynasty = 3268
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600119
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.4.2 = {
+		death = yes
+	}
+}
+
+610123 = {
+	name = "Deguang"
+	dynasty = 810
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600120
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.2.10 = {
+		death = yes
+	}
+}
+
+610124 = {
+	name = "Suresh"
+	dynasty = 3508
+	religion = "earth_spirituality"
+	culture = "huizhou_culture"
+	father = 600121
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.6.15 = {
+		death = yes
+	}
+}
+
+610125 = {
+	name = "Hoyngik"
+	dynasty = 2577
+	religion = "barbarism"
+	culture = "barbarian_culture"
+	father = 600122
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.3.18 = {
+		death = yes
+	}
+}
+
+610126 = {
+	name = "Won"
+	dynasty = 3471
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600123
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.1.25 = {
+		death = yes
+	}
+}
+
+610127 = {
+	name = "Keiko"
+	dynasty = 2662
+	religion = "the_great_serpent"
+	culture = "western_earth_culture"
+	female = yes
+	father = 600124
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.3.16 = {
+		death = yes
+	}
+}
+
+610128 = {
+	name = "Nuwa"
+	dynasty = 2876
+	religion = "the_great_serpent"
+	culture = "northern_earth_culture"
+	female = yes
+	father = 600125
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.7.25 = {
+		death = yes
+	}
+}
+
+610129 = {
+	name = "Kiua"
+	dynasty = 2455
+	religion = "pirates_code"
+	culture = "earth_islander"
+	father = 600126
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.2.15 = {
+		death = yes
+	}
+}
+
+610130 = {
+	name = "Anliang"
+	dynasty = 2551
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600127
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.10.12 = {
+		death = yes
+	}
+}
+
+610131 = {
+	name = "Qiang"
+	dynasty = 1823
+	religion = "bhanti_spirituality"
+	culture = "far_islander"
+	father = 600128
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.10.25 = {
+		death = yes
+	}
+}
+
+610132 = {
+	name = "Kiyomi"
+	dynasty = 2614
+	religion = "earth_spirituality"
+	culture = "western_earth_culture"
+	female = yes
+	father = 600129
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.2.7 = {
+		death = yes
+	}
+}
+
+610133 = {
+	name = "Kiyoshi"
+	dynasty = 3573
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600130
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.9.25 = {
+		death = yes
+	}
+}
+
+610134 = {
+	name = "Belch"
+	dynasty = 3582
+	religion = "the_great_swamp"
+	culture = "swampfolk"
+	father = 600131
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.6.11 = {
+		death = yes
+	}
+}
+
+610135 = {
+	name = "Ezhesai"
+	dynasty = 3667
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600132
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.3.13 = {
+		death = yes
+	}
+}
+
+610136 = {
+	name = "Mahesh"
+	dynasty = 3871
+	religion = "earth_spirituality"
+	culture = "huizhou_culture"
+	father = 600133
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.4.27 = {
+		death = yes
+	}
+}
+
+610137 = {
+	name = "Tortogul"
+	dynasty = 2574
+	religion = "barbarism"
+	culture = "barbarian_culture"
+	father = 600134
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.12.19 = {
+		death = yes
+	}
+}
+
+610138 = {
+	name = "Xiaoping"
+	dynasty = 2985
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600135
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.6.2 = {
+		death = yes
+	}
+}
+
+610139 = {
+	name = "Takatoki"
+	dynasty = 2344
+	religion = "earth_spirituality"
+	culture = "earth_islander"
+	father = 600136
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.6.25 = {
+		death = yes
+	}
+}
+
+610140 = {
+	name = "Hao"
+	dynasty = 7101
+	religion = "fire_spirituality"
+	culture = "far_islander"
+	father = 600137
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.3.6 = {
+		death = yes
+	}
+}
+
+610141 = {
+	name = "Iem"
+	dynasty = 3156
+	religion = "fortune_telling"
+	culture = "northern_earth_culture"
+	father = 600138
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.2.6 = {
+		death = yes
+	}
+}
+
+610142 = {
+	name = "Aguta"
+	dynasty = 2228
+	religion = "tui_and_la"
+	culture = "northern_water_culture"
+	father = 600139
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.9.27 = {
+		death = yes
+	}
+}
+
+610143 = {
+	name = "Assiminik"
+	dynasty = 2213
+	religion = "tui_and_la"
+	culture = "northern_water_culture"
+	father = 600140
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.7.14 = {
+		death = yes
+	}
+}
+
+610144 = {
+	name = "Aipalovik"
+	dynasty = 2216
+	religion = "tui_and_la"
+	culture = "northern_water_culture"
+	father = 600141
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.9.14 = {
+		death = yes
+	}
+}
+
+610145 = {
+	name = "Aituserk"
+	dynasty = 2221
+	religion = "tui_and_la"
+	culture = "northern_water_culture"
+	father = 600142
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.7.16 = {
+		death = yes
+	}
+}
+
+610146 = {
+	name = "Tiilaqiia"
+	dynasty = 2130
+	religion = "southern_spirituality"
+	culture = "southern_water_culture"
+	father = 600143
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.1.1 = {
+		death = yes
+	}
+}
+
+610147 = {
+	name = "Akkikiktok"
+	dynasty = 2152
+	religion = "southern_spirituality"
+	culture = "southern_water_culture"
+	father = 600144
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.2.6 = {
+		death = yes
+	}
+}
+
+610148 = {
+	name = "You"
+	dynasty = 1804
+	religion = "bhanti_spirituality"
+	culture = "far_islander"
+	father = 600145
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.4.24 = {
+		death = yes
+	}
+}
+
+610149 = {
+	name = "Kinekurain"
+	dynasty = 2344
+	religion = "earth_spirituality"
+	culture = "earth_islander"
+	father = 600146
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.6.25 = {
+		death = yes
+	}
+}
+
+610150 = {
+	name = "Hanyu"
+	dynasty = 3150
+	religion = "fortune_telling"
+	culture = "northern_earth_culture"
+	father = 600147
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.3.25 = {
+		death = yes
+	}
+}
+
+610151 = {
+	name = "Mitsuyoshi"
+	dynasty = 1931
+	religion = "bhanti_spirituality"
+	culture = "shimane_culture"
+	father = 600148
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.10.16 = {
+		death = yes
+	}
+}
+
+610152 = {
+	name = "Duyi"
+	dynasty = 2521
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600149
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.4.4 = {
+		death = yes
+	}
+}
+
+610153 = {
+	name = "Pabu"
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	father = 600150
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.2.19 = {
+		death = yes
+	}
+}
+
+610154 = {
+	name = "Quan"
+	dynasty = 1834
+	religion = "fire_spirituality"
+	culture = "far_islander"
+	father = 600151
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.10.16 = {
+		death = yes
+	}
+}
+
+610155 = {
+	name = "Anagui"
+	dynasty = 2783
+	religion = "omashuan_ethics"
+	culture = "omashuan"
+	father = 600152
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.5.24 = {
+		death = yes
+	}
+}
+
+610156 = {
+	name = "Anluochen"
+	dynasty = 2617
+	religion = "earth_spirituality"
+	culture = "western_earth_culture"
+	father = 600153
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.3.24 = {
+		death = yes
+	}
+}
+
+610157 = {
+	name = "Yanlin"
+	dynasty = 3129
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	female = yes
+	father = 600154
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.5.15 = {
+		death = yes
+	}
+}
+
+610158 = {
+	name = "Maojiang"
+	dynasty = 2470
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600155
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.4.4 = {
+		death = yes
+	}
+}
+
+610159 = {
+	name = "Kokochan"
+	dynasty = 2980
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600156
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.2.2 = {
+		death = yes
+	}
+}
+
+610160 = {
+	name = "Yagu"
+	dynasty = 3477
+	religion = "the_great_serpent"
+	culture = "eastern_earth_culture"
+	father = 600157
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.1.19 = {
+		death = yes
+	}
+}
+
+610161 = {
+	name = "Yuri"
+	dynasty = 2439
+	religion = "earth_spirituality"
+	culture = "earth_islander"
+	female = yes
+	father = 600158
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.3.4 = {
+		death = yes
+	}
+}
+
+610162 = {
+	name = "Sapsiru"
+	dynasty = 3277
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600159
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.4.5 = {
+		death = yes
+	}
+}
+
+610163 = {
+	name = "Boneng"
+	dynasty = 2951
+	religion = "fortune_telling"
+	culture = "northern_earth_culture"
+	father = 600160
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.12.20 = {
+		death = yes
+	}
+}
+
+610164 = {
+	name = "Fuji"
+	dynasty = 2667
+	religion = "the_great_serpent"
+	culture = "western_earth_culture"
+	female = yes
+	father = 600161
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.5.18 = {
+		death = yes
+	}
+}
+
+610165 = {
+	name = "Jiangui"
+	dynasty = 2830
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	female = yes
+	father = 600162
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.6.6 = {
+		death = yes
+	}
+}
+
+610166 = {
+	name = "Chamsae"
+	dynasty = 3168
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	female = yes
+	father = 600163
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.7.24 = {
+		death = yes
+	}
+}
+
+610167 = {
+	name = "Baeguk"
+	dynasty = 3465
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600164
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.2.13 = {
+		death = yes
+	}
+}
+
+610168 = {
+	name = "Ghashiun"
+	dynasty = 779
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600165
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.3.24 = {
+		death = yes
+	}
+}
+
+610169 = {
+	name = "Agui"
+	dynasty = 3827
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600166
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.7.5 = {
+		death = yes
+	}
+}
+
+610170 = {
+	name = "Boshen"
+	dynasty = 3098
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600167
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.5.14 = {
+		death = yes
+	}
+}
+
+610171 = {
+	name = "Balgi"
+	dynasty = 3366
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600168
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.9.15 = {
+		death = yes
+	}
+}
+
+610172 = {
+	name = "Ciyang"
+	dynasty = 2991
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600169
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.7.5 = {
+		death = yes
+	}
+}
+
+610173 = {
+	name = "Danu"
+	dynasty = 1898
+	religion = "the_eternal_flame"
+	culture = "ember_islander"
+	father = 600170
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.3.14 = {
+		death = yes
+	}
+}
+
+610174 = {
+	name = "Aiping"
+	dynasty = 3833
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600171
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.3.11 = {
+		death = yes
+	}
+}
+
+610175 = {
+	name = "Boma"
+	dynasty = 969
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	father = 600172
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.7.19 = {
+		death = yes
+	}
+}
+
+610176 = {
+	name = "Bage"
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	female = yes
+	father = 600173
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.3.21 = {
+		death = yes
+	}
+}
+
+610177 = {
+	name = "Choden"
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	father = 600174
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.3.20 = {
+		death = yes
+	}
+}
+
+610178 = {
+	name = "Denpo"
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	father = 600175
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.6.6 = {
+		death = yes
+	}
+}
+
+610179 = {
+	name = "Haneol"
+	dynasty = 2018
+	religion = "fire_spirituality"
+	culture = "tenri_culture"
+	father = 600176
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.9.18 = {
+		death = yes
+	}
+}
+
+610180 = {
+	name = "Eki"
+	dynasty = 1852
+	religion = "bhanti_spirituality"
+	culture = "fire_islander"
+	father = 600177
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.5.8 = {
+		death = yes
+	}
+}
+
+610181 = {
+	name = "Garugaru"
+	dynasty = 2394
+	religion = "earth_spirituality"
+	culture = "earth_islander"
+	father = 600178
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.10.20 = {
+		death = yes
+	}
+}
+
+610182 = {
+	name = "Liangsi"
+	dynasty = 3144
+	religion = "fortune_telling"
+	culture = "northern_earth_culture"
+	father = 600179
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.8.2 = {
+		death = yes
+	}
+}
+
+610183 = {
+	name = "Kaskae"
+	dynasty = 2260
+	religion = "tui_and_la"
+	culture = "northern_water_culture"
+	father = 600180
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.10.15 = {
+		death = yes
+	}
+}
+
+610184 = {
+	name = "Choken"
+	dynasty = 1961
+	religion = "fire_spirituality"
+	culture = "fire_islander"
+	father = 600181
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.2.22 = {
+		death = yes
+	}
+}
+
+610185 = {
+	name = "Akar"
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	father = 600182
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.2.19 = {
+		death = yes
+	}
+}
+
+610186 = {
+	name = "Nertornartok"
+	dynasty = 2116
+	religion = "witchcraft"
+	culture = "southern_water_culture"
+	father = 600183
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.8.13 = {
+		death = yes
+	}
+}
+
+610187 = {
+	name = "Chiying"
+	dynasty = 2498
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	female = yes
+	father = 600184
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.10.24 = {
+		death = yes
+	}
+}
+
+610188 = {
+	name = "Bangnu"
+	dynasty = 3352
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600185
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.3.7 = {
+		death = yes
+	}
+}
+
+610189 = {
+	name = "Anzhou"
+	dynasty = 2726
+	religion = "omashuan_ethics"
+	culture = "omashuan"
+	father = 600186
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.1.6 = {
+		death = yes
+	}
+}
+
+610190 = {
+	name = "Asfru"
+	dynasty = 2301
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600187
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.6.21 = {
+		death = yes
+	}
+}
+
+610191 = {
+	name = "Anmin"
+	dynasty = 3141
+	religion = "fortune_telling"
+	culture = "northern_earth_culture"
+	father = 600188
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.1.10 = {
+		death = yes
+	}
+}
+
+610192 = {
+	name = "Kannuku"
+	dynasty = 2424
+	religion = "earth_spirituality"
+	culture = "earth_islander"
+	father = 600189
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.12.17 = {
+		death = yes
+	}
+}
+
+610193 = {
+	name = "Tare"
+	dynasty = 2394
+	religion = "earth_spirituality"
+	culture = "earth_islander"
+	female = yes
+	father = 600190
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.10.21 = {
+		death = yes
+	}
+}
+
+610194 = {
+	name = "Anqi"
+	dynasty = 3123
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600192
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.3.14 = {
+		death = yes
+	}
+}
+
+610195 = {
+	name = "Samten"
+	religion = "nomadic_nihilism"
+	culture = "western_air_nomad"
+	father = 600193
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.2.9 = {
+		death = yes
+	}
+}
+
+610196 = {
+	name = "Po-Po"
+	religion = "air_spirituality"
+	culture = "northern_air_nomad"
+	father = 600194
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.2.16 = {
+		death = yes
+	}
+}
+
+610197 = {
+	name = "Ban"
+	dynasty = 3611
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600195
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.5.23 = {
+		death = yes
+	}
+}
+
+610198 = {
+	name = "Amta"
+	dynasty = 2570
+	religion = "the_great_serpent"
+	culture = "barbarian_culture"
+	father = 600196
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.11.24 = {
+		death = yes
+	}
+}
+
+610199 = {
+	name = "Tan"
+	dynasty = 2467
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600197
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	495.1.1 = {
+		death = yes
+	}
+}
+
+610200 = {
+	name = "Taotu"
+	dynasty = 2467
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 610199
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	470.1.1 = {
+		birth = yes
+	}
+	538.9.13 = {
+		death = yes
+	}
+}
+
+610201 = {
+	name = "Tinley"
+	religion = "air_spirituality"
+	culture = "western_air_nomad"
+	father = 600198
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.8.8 = {
+		death = yes
+	}
+}
+
+610202 = {
+	name = "Yeke"
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	father = 600199
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.8.8 = {
+		death = yes
+	}
+}
+
+610203 = {
+	name = "Gopala"
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	father = 600200
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.2.19 = {
+		death = yes
+	}
+}
+
+610204 = {
+	name = "Tang-Xu"
+	religion = "air_spirituality"
+	culture = "western_air_nomad"
+	father = 600201
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.8.8 = {
+		death = yes
+	}
+}
+
+610205 = {
+	name = "Denpa"
+	religion = "air_spirituality"
+	culture = "western_air_nomad"
+	father = 600202
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.5.9 = {
+		death = yes
+	}
+}
+
+610206 = {
+	name = "Wenshu"
+	dynasty = 2876
+	religion = "the_great_serpent"
+	culture = "northern_earth_culture"
+	father = 600203
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.7.24 = {
+		death = yes
+	}
+}
+
+610207 = {
+	name = "Jinxian"
+	dynasty = 2811
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	female = yes
+	father = 600204
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.5.25 = {
+		death = yes
+	}
+}
+
+610208 = {
+	name = "Baochi"
+	dynasty = 3761
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600205
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.11.15 = {
+		death = yes
+	}
+}
+
+610209 = {
+	name = "Sha-Mo"
+	dynasty = 1197
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600206
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.10.27 = {
+		death = yes
+	}
+}
+
+610210 = {
+	name = "Wenyan"
+	dynasty = 2493
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600207
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.1.14 = {
+		death = yes
+	}
+}
+
+610211 = {
+	name = "Baozhou"
+	dynasty = 2632
+	religion = "earth_spirituality"
+	culture = "western_earth_culture"
+	father = 600208
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.2.29 = {
+		death = yes
+	}
+}
+
+610212 = {
+	name = "Kalden"
+	religion = "air_spirituality"
+	culture = "eastern_air_nomad"
+	father = 600209
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.3.13 = {
+		death = yes
+	}
+}
+
+610213 = {
+	name = "Anil"
+	religion = "air_spirituality"
+	culture = "eastern_air_nomad"
+	father = 600210
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.5.3 = {
+		death = yes
+	}
+}
+
+610214 = {
+	name = "Wai"
+	dynasty = 3047
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600211
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.10.22 = {
+		death = yes
+	}
+}
+
+610215 = {
+	name = "Lou"
+	dynasty = 3771
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600212
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.9.12 = {
+		death = yes
+	}
+}
+
+610216 = {
+	name = "Fu"
+	dynasty = 2299
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	female = yes
+	father = 600213
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.2.1 = {
+		death = yes
+	}
+}
+
+610217 = {
+	name = "Ankit"
+	dynasty = 3805
+	religion = "earth_spirituality"
+	culture = "huizhou_culture"
+	father = 600214
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.8.25 = {
+		death = yes
+	}
+}
+
+610218 = {
+	name = "Baohe"
+	dynasty = 3707
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600215
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.4.4 = {
+		death = yes
+	}
+}
+
+610219 = {
+	name = "Chobu"
+	dynasty = 1861
+	religion = "bhanti_spirituality"
+	culture = "fire_islander"
+	father = 600216
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.4.24 = {
+		death = yes
+	}
+}
+
+610220 = {
+	name = "Gulcicek"
+	dynasty = 2584
+	religion = "barbarism"
+	culture = "barbarian_culture"
+	female = yes
+	father = 600217
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.2.27 = {
+		death = yes
+	}
+}
+
+610221 = {
+	name = "Pinghua"
+	dynasty = 3025
+	religion = "fortune_telling"
+	culture = "northern_earth_culture"
+	female = yes
+	father = 600218
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.6.6 = {
+		death = yes
+	}
+}
+
+610222 = {
+	name = "Amayas"
+	dynasty = 770
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600219
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.6.15 = {
+		death = yes
+	}
+}
+
+610223 = {
+	name = "Baozong"
+	dynasty = 3653
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600220
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.6.13 = {
+		death = yes
+	}
+}
+
+610224 = {
+	name = "Kalden"
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	father = 600221
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.3.16 = {
+		death = yes
+	}
+}
+
+610225 = {
+	name = "Aghilas"
+	dynasty = 2326
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600222
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.4.21 = {
+		death = yes
+	}
+}
+
+610226 = {
+	name = "Qimukti"
+	dynasty = 2208
+	religion = "tui_and_la"
+	culture = "northern_water_culture"
+	father = 600223
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.8.27 = {
+		death = yes
+	}
+}
+
+610227 = {
+	name = "Bi"
+	dynasty = 3819
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600224
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.7.11 = {
+		death = yes
+	}
+}
+
+610228 = {
+	name = "Bixie"
+	dynasty = 3752
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600225
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.10.24 = {
+		death = yes
+	}
+}
+
+610229 = {
+	name = "Pianhe"
+	dynasty = 2719
+	religion = "the_great_serpent"
+	culture = "western_earth_culture"
+	father = 600226
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.12.17 = {
+		death = yes
+	}
+}
+
+610230 = {
+	name = "Ayi"
+	dynasty = 2912
+	religion = "fortune_telling"
+	culture = "northern_earth_culture"
+	father = 600227
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.12.27 = {
+		death = yes
+	}
+}
+
+610231 = {
+	name = "Yun-Sakimino"
+	dynasty = 2358
+	religion = "earth_spirituality"
+	culture = "earth_islander"
+	father = 600228
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.6.8 = {
+		death = yes
+	}
+}
+
+610232 = {
+	name = "Rinchen"
+	religion = "air_spirituality"
+	culture = "western_air_nomad"
+	father = 600229
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.8.8 = {
+		death = yes
+	}
+}
+
+610233 = {
+	name = "Akkilokipok"
+	dynasty = 2106
+	religion = "witchcraft"
+	culture = "southern_water_culture"
+	father = 600230
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.12.19 = {
+		death = yes
+	}
+}
+
+610234 = {
+	name = "En"
+	dynasty = 1970
+	religion = "bhanti_spirituality"
+	culture = "fire_islander"
+	father = 600231
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.5.13 = {
+		death = yes
+	}
+}
+
+610235 = {
+	name = "Chier"
+	dynasty = 3592
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600232
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.6.10 = {
+		death = yes
+	}
+}
+
+610236 = {
+	name = "Shori"
+	dynasty = 1913
+	religion = "the_eternal_flame"
+	culture = "fire_islander"
+	father = 600233
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.4.4 = {
+		death = yes
+	}
+}
+
+610237 = {
+	name = "Bati"
+	dynasty = 2662
+	religion = "the_great_serpent"
+	culture = "western_earth_culture"
+	father = 600234
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.3.15 = {
+		death = yes
+	}
+}
+
+610238 = {
+	name = "Tonrar"
+	dynasty = 2102
+	religion = "witchcraft"
+	culture = "southern_water_culture"
+	father = 600235
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.8.12 = {
+		death = yes
+	}
+}
+
+610239 = {
+	name = "Bunseo"
+	dynasty = 3499
+	religion = "the_great_serpent"
+	culture = "eastern_earth_culture"
+	father = 600236
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.9.11 = {
+		death = yes
+	}
+}
+
+610240 = {
+	name = "Abaoji"
+	dynasty = 2316
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600237
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.11.23 = {
+		death = yes
+	}
+}
+
+610241 = {
+	name = "Saandu"
+	dynasty = 2334
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600238
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.4.7 = {
+		death = yes
+	}
+}
+
+610242 = {
+	name = "Chongzu"
+	dynasty = 3630
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600239
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.9.14 = {
+		death = yes
+	}
+}
+
+610243 = {
+	name = "Ikik"
+	religion = "air_spirituality"
+	culture = "western_air_nomad"
+	female = yes
+	father = 600240
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.5.10 = {
+		death = yes
+	}
+}
+
+610244 = {
+	name = "Akosh"
+	dynasty = 2439
+	religion = "earth_spirituality"
+	culture = "earth_islander"
+	father = 600241
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.3.3 = {
+		death = yes
+	}
+}
+
+610245 = {
+	name = "Karma"
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	female = yes
+	father = 600242
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.3.17 = {
+		death = yes
+	}
+}
+
+610246 = {
+	name = "Baqi"
+	dynasty = 3199
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600243
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.12.10 = {
+		death = yes
+	}
+}
+
+610247 = {
+	name = "Ayu"
+	dynasty = 2524
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600244
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.11.8 = {
+		death = yes
+	}
+}
+
+610248 = {
+	name = "Chihui"
+	dynasty = 3260
+	religion = "the_great_serpent"
+	culture = "eastern_earth_culture"
+	female = yes
+	father = 600245
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.1.13 = {
+		death = yes
+	}
+}
+
+610249 = {
+	name = "Ziri"
+	dynasty = 799
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600246
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.10.1 = {
+		death = yes
+	}
+}
+
+610250 = {
+	name = "Weimin"
+	dynasty = 2478
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600247
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.1.23 = {
+		death = yes
+	}
+}
+
+610251 = {
+	name = "Nygvik"
+	dynasty = 2578
+	religion = "barbarism"
+	culture = "barbarian_culture"
+	father = 600248
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.10.6 = {
+		death = yes
+	}
+}
+
+610252 = {
+	name = "Gusu"
+	dynasty = 3220
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600249
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.10.31 = {
+		death = yes
+	}
+}
+
+610253 = {
+	name = "Shimoi"
+	dynasty = 2377
+	religion = "earth_spirituality"
+	culture = "earth_islander"
+	female = yes
+	father = 600250
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.6.19 = {
+		death = yes
+	}
+}
+
+610254 = {
+	name = "Manhwa"
+	dynasty = 3484
+	religion = "the_great_serpent"
+	culture = "eastern_earth_culture"
+	father = 600251
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.6.4 = {
+		death = yes
+	}
+}
+
+610255 = {
+	name = "Aiqin"
+	dynasty = 2558
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	female = yes
+	father = 600252
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.2.28 = {
+		death = yes
+	}
+}
+
+610256 = {
+	name = "Loudeng"
+	dynasty = 3699
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600253
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.1.26 = {
+		death = yes
+	}
+}
+
+610257 = {
+	name = "Popo"
+	religion = "air_spirituality"
+	culture = "western_air_nomad"
+	female = yes
+	father = 600254
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.12.28 = {
+		death = yes
+	}
+}
+
+610258 = {
+	name = "Skamar"
+	religion = "air_spirituality"
+	culture = "northern_air_nomad"
+	father = 600255
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.3.7 = {
+		death = yes
+	}
+}
+
+610259 = {
+	name = "Akkituyok"
+	dynasty = 2205
+	religion = "tui_and_la"
+	culture = "northern_water_culture"
+	father = 600256
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.3.31 = {
+		death = yes
+	}
+}
+
+610260 = {
+	name = "Xiang"
+	dynasty = 1814
+	religion = "fire_spirituality"
+	culture = "far_islander"
+	father = 600257
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.11.23 = {
+		death = yes
+	}
+}
+
+610261 = {
+	name = "Baihu"
+	dynasty = 2882
+	religion = "the_great_serpent"
+	culture = "northern_earth_culture"
+	father = 600258
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.2.3 = {
+		death = yes
+	}
+}
+
+610262 = {
+	name = "Pattangayok"
+	dynasty = 2244
+	religion = "tui_and_la"
+	culture = "northern_water_culture"
+	father = 600259
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.4.13 = {
+		death = yes
+	}
+}
+
+610263 = {
+	name = "Gyeong"
+	dynasty = 3398
+	religion = "the_great_serpent"
+	culture = "eastern_earth_culture"
+	father = 600260
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.10.31 = {
+		death = yes
+	}
+}
+
+610264 = {
+	name = "Ruoer"
+	dynasty = 3569
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600261
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.12.19 = {
+		death = yes
+	}
+}
+
+610265 = {
+	name = "Boe"
+	dynasty = 3583
+	religion = "the_great_swamp"
+	culture = "swampfolk"
+	father = 600262
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.7.3 = {
+		death = yes
+	}
+}
+
+610266 = {
+	name = "Kuitou"
+	religion = "path_of_wei_jin"
+	culture = "western_earth_culture"
+	father = 600263
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.9.18 = {
+		death = yes
+	}
+}
+
+610267 = {
+	name = "Alika"
+	dynasty = 2032
+	religion = "fire_spirituality"
+	culture = "hono_islander"
+	father = 600264
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.8.27 = {
+		death = yes
+	}
+}
+
+610268 = {
+	name = "Akluitok"
+	dynasty = 2269
+	religion = "tui_and_la"
+	culture = "northern_water_culture"
+	father = 600265
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.11.12 = {
+		death = yes
+	}
+}
+
+610269 = {
+	name = "Beop"
+	dynasty = 3421
+	religion = "the_great_serpent"
+	culture = "eastern_earth_culture"
+	father = 600266
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.9.4 = {
+		death = yes
+	}
+}
+
+610270 = {
+	name = "Bitna"
+	dynasty = 3302
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	female = yes
+	father = 600267
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.4.25 = {
+		death = yes
+	}
+}
+
+610271 = {
+	name = "Yanchege"
+	religion = "air_spirituality"
+	culture = "northern_air_nomad"
+	father = 600268
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.1.16 = {
+		death = yes
+	}
+}
+
+610272 = {
+	name = "Anernerk"
+	dynasty = 2266
+	religion = "tui_and_la"
+	culture = "northern_water_culture"
+	female = yes
+	father = 600269
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	479.1.1 = {
+		birth = yes
+	}
+	514.7.25 = {
+		death = yes
+	}
+}
+
+610273 = {
+	name = "Noatak"
+	dynasty = 2160
+	religion = "southern_spirituality"
+	culture = "southern_water_culture"
+	father = 600270
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.7.20 = {
+		death = yes
+	}
+}
+
+610274 = {
+	name = "Nagojut"
+	dynasty = 2186
+	religion = "tui_and_la"
+	culture = "northern_water_culture"
+	father = 600271
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.7.8 = {
+		death = yes
+	}
+}
+
+610275 = {
+	name = "Aang"
+	religion = "air_spirituality"
+	culture = "western_air_nomad"
+	father = 600272
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.12.27 = {
+		death = yes
+	}
+}
+
+610276 = {
+	name = "Yanchege"
+	religion = "air_spirituality"
+	culture = "eastern_air_nomad"
+	father = 600273
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.2.11 = {
+		death = yes
+	}
+}
+
+610277 = {
+	name = "Goba"
+	religion = "air_spirituality"
+	culture = "eastern_air_nomad"
+	father = 600274
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.6.25 = {
+		death = yes
+	}
+}
+
+610278 = {
+	name = "Palani"
+	dynasty = 2036
+	religion = "fire_spirituality"
+	culture = "hono_islander"
+	father = 600275
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.5.10 = {
+		death = yes
+	}
+}
+
+610279 = {
+	name = "Antaino"
+	dynasty = 2344
+	religion = "earth_spirituality"
+	culture = "earth_islander"
+	father = 600276
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.6.25 = {
+		death = yes
+	}
+}
+
+610280 = {
+	name = "Ataciara"
+	dynasty = 2190
+	religion = "witchcraft"
+	culture = "northern_water_culture"
+	father = 600277
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.11.4 = {
+		death = yes
+	}
+}
+
+610281 = {
+	name = "Due"
+	dynasty = 3921
+	religion = "the_great_swamp"
+	culture = "swampfolk"
+	father = 600278
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.9.30 = {
+		death = yes
+	}
+}
+
+610282 = {
+	name = "Nunataq"
+	dynasty = 2181
+	religion = "tui_and_la"
+	culture = "northern_water_culture"
+	father = 600279
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.8.18 = {
+		death = yes
+	}
+}
+
+610283 = {
+	name = "Tokihira"
+	dynasty = 1942
+	religion = "fire_spirituality"
+	culture = "shimane_culture"
+	father = 600280
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.7.1 = {
+		death = yes
+	}
+}
+
+610284 = {
+	name = "Yonten"
+	religion = "air_spirituality"
+	culture = "western_air_nomad"
+	father = 600281
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.2.12 = {
+		death = yes
+	}
+}
+
+610285 = {
+	name = "Palden"
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	father = 600282
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.6.6 = {
+		death = yes
+	}
+}
+
+610286 = {
+	name = "Gawa"
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	female = yes
+	father = 600283
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.12.6 = {
+		death = yes
+	}
+}
+
+610287 = {
+	name = "Baochou"
+	dynasty = 2870
+	religion = "the_great_serpent"
+	culture = "northern_earth_culture"
+	father = 600284
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.4.26 = {
+		death = yes
+	}
+}
+
+610288 = {
+	name = "Qoynyt"
+	dynasty = 2581
+	religion = "barbarism"
+	culture = "barbarian_culture"
+	father = 600285
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.3.12 = {
+		death = yes
+	}
+}
+
+610289 = {
+	name = "Xu"
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	father = 600286
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.3.16 = {
+		death = yes
+	}
+}
+
+610290 = {
+	name = "Zhen"
+	dynasty = 1808
+	religion = "fire_spirituality"
+	culture = "far_islander"
+	father = 600287
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.8.26 = {
+		death = yes
+	}
+}
+
+610291 = {
+	name = "Kiyoko"
+	dynasty = 2344
+	religion = "earth_spirituality"
+	culture = "earth_islander"
+	female = yes
+	father = 600288
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.6.26 = {
+		death = yes
+	}
+}
+
+610292 = {
+	name = "Changwen"
+	dynasty = 2975
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600289
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.3.15 = {
+		death = yes
+	}
+}
+
+610293 = {
+	name = "Anand"
+	dynasty = 3903
+	religion = "earth_spirituality"
+	culture = "huizhou_culture"
+	father = 600290
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.6.8 = {
+		death = yes
+	}
+}
+
+610294 = {
+	name = "Menokoshirima"
+	dynasty = 2445
+	religion = "earth_spirituality"
+	culture = "earth_islander"
+	female = yes
+	father = 600291
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.2.14 = {
+		death = yes
+	}
+}
+
+610295 = {
+	name = "Tiquana"
+	dynasty = 2196
+	religion = "tui_and_la"
+	culture = "northern_water_culture"
+	father = 600292
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.9.16 = {
+		death = yes
+	}
+}
+
+610296 = {
+	name = "Yanbo"
+	dynasty = 2967
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 650004
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.12.19 = {
+		death = yes
+	}
+}
+
+610297 = {
+	name = "Akrittok"
+	dynasty = 2256
+	religion = "tui_and_la"
+	culture = "northern_water_culture"
+	father = 600293
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.1.1 = {
+		death = yes
+	}
+}
+
+610298 = {
+	name = "Ataneq"
+	dynasty = 2133
+	religion = "southern_spirituality"
+	culture = "southern_water_culture"
+	father = 600294
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.7.31 = {
+		death = yes
+	}
+}
+
+610299 = {
+	name = "Maeseuk"
+	dynasty = 3233
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600295
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.6.21 = {
+		death = yes
+	}
+}
+
+610300 = {
+	name = "Sha-Rong"
+	dynasty = 795
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600296
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.7.14 = {
+		death = yes
+	}
+}
+
+610301 = {
+	name = "Tiguaq"
+	dynasty = 2140
+	religion = "southern_spirituality"
+	culture = "southern_water_culture"
+	father = 600297
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.8.21 = {
+		death = yes
+	}
+}
+
+610302 = {
+	name = "Bhaskar"
+	dynasty = 3883
+	religion = "earth_spirituality"
+	culture = "huizhou_culture"
+	father = 600298
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.11.21 = {
+		death = yes
+	}
+}
+
+610303 = {
+	name = "Gongran"
+	dynasty = 3094
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600299
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.8.9 = {
+		death = yes
+	}
+}
+
+610304 = {
+	name = "Bin"
+	dynasty = 2601
+	religion = "the_divided"
+	culture = "western_earth_culture"
+	father = 600300
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.8.12 = {
+		death = yes
+	}
+}
+
+610305 = {
+	name = "Takubvik"
+	dynasty = 2128
+	religion = "southern_spirituality"
+	culture = "southern_water_culture"
+	father = 600302
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.1.2 = {
+		death = yes
+	}
+}
+
+610306 = {
+	name = "Buyong"
+	dynasty = 3393
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	female = yes
+	father = 600303
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.8.10 = {
+		death = yes
+	}
+}
+
+610307 = {
+	name = "Baojian"
+	dynasty = 3065
+	religion = "fortune_telling"
+	culture = "northern_earth_culture"
+	father = 600304
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.2.26 = {
+		death = yes
+	}
+}
+
+610308 = {
+	name = "Shung"
+	religion = "air_spirituality"
+	culture = "northern_air_nomad"
+	father = 600305
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.11.14 = {
+		death = yes
+	}
+}
+
+610309 = {
+	name = "Alornerk"
+	dynasty = 2175
+	religion = "witchcraft"
+	culture = "southern_water_culture"
+	father = 600306
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.10.31 = {
+		death = yes
+	}
+}
+
+610310 = {
+	name = "Qatqain"
+	dynasty = 2200
+	religion = "tui_and_la"
+	culture = "northern_water_culture"
+	father = 600307
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.4.30 = {
+		death = yes
+	}
+}
+
+610311 = {
+	name = "Chuan"
+	dynasty = 3843
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600308
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.11.4 = {
+		death = yes
+	}
+}
+
+610312 = {
+	name = "Amar"
+	dynasty = 3847
+	religion = "earth_spirituality"
+	culture = "huizhou_culture"
+	father = 600309
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.11.18 = {
+		death = yes
+	}
+}
+
+610313 = {
+	name = "Xuande"
+	dynasty = 3135
+	religion = "fortune_telling"
+	culture = "northern_earth_culture"
+	father = 600310
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.3.8 = {
+		death = yes
+	}
+}
+
+610314 = {
+	name = "Wohande"
+	dynasty = 2344
+	religion = "earth_spirituality"
+	culture = "earth_islander"
+	father = 600311
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.6.25 = {
+		death = yes
+	}
+}
+
+610315 = {
+	name = "Gyatso"
+	religion = "air_spirituality"
+	culture = "western_air_nomad"
+	father = 600312
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.9.25 = {
+		death = yes
+	}
+}
+
+610316 = {
+	name = "Tseten"
+	religion = "air_spirituality"
+	culture = "eastern_air_nomad"
+	father = 600313
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.12.22 = {
+		death = yes
+	}
+}
+
+610317 = {
+	name = "Wenhong"
+	dynasty = 3729
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600314
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.2.18 = {
+		death = yes
+	}
+}
+
+610318 = {
+	name = "Bada"
+	dynasty = 1975
+	religion = "bhanti_spirituality"
+	culture = "tenri_culture"
+	father = 600315
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.1.3 = {
+		death = yes
+	}
+}
+
+610319 = {
+	name = "Hannuri"
+	dynasty = 2022
+	religion = "fire_spirituality"
+	culture = "tenri_culture"
+	father = 600316
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.11.22 = {
+		death = yes
+	}
+}
+
+610320 = {
+	name = "Saehan"
+	dynasty = 2005
+	religion = "fire_spirituality"
+	culture = "tenri_culture"
+	father = 600317
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.12.9 = {
+		death = yes
+	}
+}
+
+610321 = {
+	name = "Samten"
+	religion = "nomadic_nihilism"
+	culture = "southern_air_nomad"
+	father = 600318
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.11.11 = {
+		death = yes
+	}
+}
+
+610322 = {
+	name = "Byeolmu"
+	dynasty = 1988
+	religion = "fire_spirituality"
+	culture = "tenri_culture"
+	father = 600319
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.8.5 = {
+		death = yes
+	}
+}
+
+610323 = {
+	name = "Beigong"
+	dynasty = 2901
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600320
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.5.17 = {
+		death = yes
+	}
+}
+
+610324 = {
+	name = "Etsu"
+	dynasty = 1906
+	religion = "the_eternal_flame"
+	culture = "fire_islander"
+	father = 600321
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.2.19 = {
+		death = yes
+	}
+}
+
+610325 = {
+	name = "Wangdue"
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	father = 600322
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.4.12 = {
+		death = yes
+	}
+}
+
+610326 = {
+	name = "Kipu"
+	dynasty = 969
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	female = yes
+	father = 600323
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.7.20 = {
+		death = yes
+	}
+}
+
+610327 = {
+	name = "Cuan"
+	dynasty = 3746
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600324
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.2.6 = {
+		death = yes
+	}
+}
+
+610328 = {
+	name = "Suinnak"
+	dynasty = 2234
+	religion = "tui_and_la"
+	culture = "northern_water_culture"
+	father = 600325
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.5.10 = {
+		death = yes
+	}
+}
+
+610329 = {
+	name = "Dan"
+	dynasty = 3795
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600326
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.5.1 = {
+		death = yes
+	}
+}
+
+610330 = {
+	name = "Chengqing"
+	dynasty = 2547
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600327
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.7.17 = {
+		death = yes
+	}
+}
+
+610331 = {
+	name = "Jingde"
+	dynasty = 3105
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600328
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.7.15 = {
+		death = yes
+	}
+}
+
+610332 = {
+	name = "Eriko"
+	dynasty = 2605
+	religion = "earth_spirituality"
+	culture = "western_earth_culture"
+	female = yes
+	father = 600329
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.4.27 = {
+		death = yes
+	}
+}
+
+610333 = {
+	name = "Michiharu"
+	dynasty = 2445
+	religion = "earth_spirituality"
+	culture = "earth_islander"
+	father = 600330
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.2.13 = {
+		death = yes
+	}
+}
+
+610334 = {
+	name = "Ben"
+	dynasty = 2850
+	religion = "the_great_serpent"
+	culture = "northern_earth_culture"
+	father = 600331
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.5.2 = {
+		death = yes
+	}
+}
+
+610335 = {
+	name = "Damu"
+	dynasty = 3647
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600332
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.10.25 = {
+		death = yes
+	}
+}
+
+610336 = {
+	name = "Huangdi"
+	dynasty = 3615
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600333
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.6.9 = {
+		death = yes
+	}
+}
+
+610337 = {
+	name = "De"
+	dynasty = 3765
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600334
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.6.20 = {
+		death = yes
+	}
+}
+
+610338 = {
+	name = "Sayu"
+	dynasty = 3211
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600335
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.9.11 = {
+		death = yes
+	}
+}
+
+610339 = {
+	name = "Biyu"
+	dynasty = 3393
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600336
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.8.9 = {
+		death = yes
+	}
+}
+
+610340 = {
+	name = "Hisayoshi"
+	dynasty = 2370
+	religion = "earth_spirituality"
+	culture = "earth_islander"
+	father = 600337
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.8.6 = {
+		death = yes
+	}
+}
+
+610341 = {
+	name = "Liao"
+	dynasty = 3020
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600338
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.11.25 = {
+		death = yes
+	}
+}
+
+610342 = {
+	name = "Deshi"
+	dynasty = 3926
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600339
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.12.1 = {
+		death = yes
+	}
+}
+
+610343 = {
+	name = "Bogo"
+	dynasty = 3168
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600340
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.7.23 = {
+		death = yes
+	}
+}
+
+610344 = {
+	name = "Bojang"
+	dynasty = 3302
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600341
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.4.24 = {
+		death = yes
+	}
+}
+
+610345 = {
+	name = "Sinmun"
+	dynasty = 3448
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600342
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.4.16 = {
+		death = yes
+	}
+}
+
+610346 = {
+	name = "Bosheng"
+	dynasty = 3075
+	religion = "fortune_telling"
+	culture = "northern_earth_culture"
+	father = 600343
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.2.9 = {
+		death = yes
+	}
+}
+
+610347 = {
+	name = "Hanulbit"
+	dynasty = 2029
+	religion = "fire_spirituality"
+	culture = "tenri_culture"
+	father = 600344
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.2.25 = {
+		death = yes
+	}
+}
+
+610348 = {
+	name = "Sokhatai"
+	religion = "air_spirituality"
+	culture = "western_air_nomad"
+	female = yes
+	father = 600345
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.7.8 = {
+		death = yes
+	}
+}
+
+610349 = {
+	name = "Nobuyori"
+	dynasty = 1938
+	religion = "fire_spirituality"
+	culture = "shimane_culture"
+	father = 600346
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.8.1 = {
+		death = yes
+	}
+}
+
+610350 = {
+	name = "Guang"
+	dynasty = 1828
+	religion = "fire_spirituality"
+	culture = "far_islander"
+	father = 600347
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.10.19 = {
+		death = yes
+	}
+}
+
+610351 = {
+	name = "Bookon"
+	dynasty = 2584
+	religion = "barbarism"
+	culture = "barbarian_culture"
+	father = 600348
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.2.26 = {
+		death = yes
+	}
+}
+
+610352 = {
+	name = "Tsangyang"
+	religion = "air_spirituality"
+	culture = "western_air_nomad"
+	father = 600349
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.5.9 = {
+		death = yes
+	}
+}
+
+610353 = {
+	name = "Amrita"
+	religion = "air_spirituality"
+	culture = "western_air_nomad"
+	female = yes
+	father = 600350
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.11.25 = {
+		death = yes
+	}
+}
+
+610354 = {
+	name = "Guangshi"
+	dynasty = 2862
+	religion = "the_great_serpent"
+	culture = "northern_earth_culture"
+	father = 600351
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.4.18 = {
+		death = yes
+	}
+}
+
+610355 = {
+	name = "Danbi"
+	dynasty = 1980
+	religion = "fire_spirituality"
+	culture = "tenri_culture"
+	father = 600352
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.4.18 = {
+		death = yes
+	}
+}
+
+610356 = {
+	name = "Bojeong"
+	dynasty = 3324
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600353
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.10.18 = {
+		death = yes
+	}
+}
+
+610357 = {
+	name = "Mohuba"
+	dynasty = 3977
+	religion = "path_of_jin_wei"
+	culture = "western_earth_culture"
+	father = 600354
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.9.18 = {
+		death = yes
+	}
+}
+
+610358 = {
+	name = "Amaguq"
+	dynasty = 2124
+	religion = "witchcraft"
+	culture = "southern_water_culture"
+	father = 600355
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.3.14 = {
+		death = yes
+	}
+}
+
+610359 = {
+	name = "Datan"
+	dynasty = 2667
+	religion = "the_great_serpent"
+	culture = "western_earth_culture"
+	father = 600356
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.5.17 = {
+		death = yes
+	}
+}
+
+610360 = {
+	name = "Wangdue"
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	father = 600357
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.6.6 = {
+		death = yes
+	}
+}
+
+610361 = {
+	name = "Kattituyok"
+	dynasty = 2093
+	religion = "southern_spirituality"
+	culture = "southern_water_culture"
+	father = 600358
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.1.23 = {
+		death = yes
+	}
+}
+
+610362 = {
+	name = "Sirmiq"
+	dynasty = 2096
+	religion = "southern_spirituality"
+	culture = "southern_water_culture"
+	father = 600359
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.7.13 = {
+		death = yes
+	}
+}
+
+610363 = {
+	name = "Boksin"
+	dynasty = 3260
+	religion = "the_great_serpent"
+	culture = "eastern_earth_culture"
+	father = 600360
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.1.12 = {
+		death = yes
+	}
+}
+
+610364 = {
+	name = "Boya"
+	dynasty = 2759
+	religion = "omashuan_ethics"
+	culture = "omashuan"
+	father = 600361
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.2.29 = {
+		death = yes
+	}
+}
+
+610365 = {
+	name = "Govind"
+	dynasty = 3876
+	religion = "earth_spirituality"
+	culture = "huizhou_culture"
+	father = 600362
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.2.13 = {
+		death = yes
+	}
+}
+
+610366 = {
+	name = "Rinzin"
+	religion = "air_spirituality"
+	culture = "western_air_nomad"
+	father = 600363
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.7.7 = {
+		death = yes
+	}
+}
+
+610367 = {
+	name = "Zhuge"
+	dynasty = 2542
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600364
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.10.18 = {
+		death = yes
+	}
+}
+
+610368 = {
+	name = "Ajay"
+	dynasty = 3504
+	religion = "earth_spirituality"
+	culture = "huizhou_culture"
+	father = 600365
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.4.12 = {
+		death = yes
+	}
+}
+
+610369 = {
+	name = "Sukunabikona"
+	dynasty = 1925
+	religion = "bhanti_spirituality"
+	culture = "shimane_culture"
+	father = 600366
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.5.6 = {
+		death = yes
+	}
+}
+
+610370 = {
+	name = "Arun"
+	dynasty = 3891
+	religion = "earth_spirituality"
+	culture = "huizhou_culture"
+	father = 600367
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.2.7 = {
+		death = yes
+	}
+}
+
+610371 = {
+	name = "Hui"
+	dynasty = 2811
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600368
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.5.24 = {
+		death = yes
+	}
+}
+
+610372 = {
+	name = "Vinay"
+	dynasty = 3900
+	religion = "earth_spirituality"
+	culture = "huizhou_culture"
+	father = 600369
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.6.21 = {
+		death = yes
+	}
+}
+
+610373 = {
+	name = "Ikniqpalagaq"
+	dynasty = 2250
+	religion = "tui_and_la"
+	culture = "northern_water_culture"
+	father = 600370
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.7.20 = {
+		death = yes
+	}
+}
+
+610374 = {
+	name = "Hanzong"
+	dynasty = 2893
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600371
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.7.14 = {
+		death = yes
+	}
+}
+
+610375 = {
+	name = "Bongsang"
+	dynasty = 3190
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600372
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.4.8 = {
+		death = yes
+	}
+}
+
+610376 = {
+	name = "Seiko"
+	dynasty = 1955
+	religion = "fire_spirituality"
+	culture = "fire_islander"
+	father = 600373
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.7.21 = {
+		death = yes
+	}
+}
+
+610377 = {
+	name = "Kinalik"
+	dynasty = 2276
+	religion = "tui_and_la"
+	culture = "northern_water_culture"
+	father = 600374
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.1.10 = {
+		death = yes
+	}
+}
+
+610378 = {
+	name = "Di"
+	dynasty = 7103
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 650000
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.9.27 = {
+		death = yes
+	}
+}
+
+610379 = {
+	name = "Takayasu"
+	dynasty = 2377
+	religion = "earth_spirituality"
+	culture = "earth_islander"
+	father = 600375
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.6.18 = {
+		death = yes
+	}
+}
+
+610380 = {
+	name = "Bubenyi"
+	dynasty = 2614
+	religion = "earth_spirituality"
+	culture = "western_earth_culture"
+	father = 600376
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.2.6 = {
+		death = yes
+	}
+}
+
+610381 = {
+	name = "Benchu"
+	dynasty = 2857
+	religion = "the_great_serpent"
+	culture = "northern_earth_culture"
+	father = 600377
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.3.31 = {
+		death = yes
+	}
+}
+
+610382 = {
+	name = "Nita"
+	dynasty = 2385
+	religion = "pirates_code"
+	culture = "earth_islander"
+	father = 600378
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.9.19 = {
+		death = yes
+	}
+}
+
+610383 = {
+	name = "Santosh"
+	dynasty = 3524
+	religion = "earth_spirituality"
+	culture = "huizhou_culture"
+	father = 600379
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.11.6 = {
+		death = yes
+	}
+}
+
+610384 = {
+	name = "Piaktok"
+	dynasty = 2178
+	religion = "tui_and_la"
+	culture = "northern_water_culture"
+	father = 600380
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.6.18 = {
+		death = yes
+	}
+}
+
+610385 = {
+	name = "Deguang"
+	dynasty = 2313
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600381
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.4.24 = {
+		death = yes
+	}
+}
+
+610386 = {
+	name = "Juan"
+	dynasty = 2733
+	religion = "earth_spirituality"
+	culture = "western_earth_culture"
+	father = 600382
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.12.24 = {
+		death = yes
+	}
+}
+
+610387 = {
+	name = "Kue"
+	dynasty = 3577
+	religion = "the_great_swamp"
+	culture = "swampfolk"
+	father = 600384
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.9.20 = {
+		death = yes
+	}
+}
+
+610388 = {
+	name = "Guangting"
+	dynasty = 2504
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600385
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.8.20 = {
+		death = yes
+	}
+}
+
+610389 = {
+	name = "Yulu"
+	dynasty = 2621
+	religion = "earth_spirituality"
+	culture = "western_earth_culture"
+	father = 600386
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.10.11 = {
+		death = yes
+	}
+}
+
+610390 = {
+	name = "Thubten"
+	religion = "air_spirituality"
+	culture = "northern_air_nomad"
+	father = 600387
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.3.7 = {
+		death = yes
+	}
+}
+
+610391 = {
+	name = "Gureum"
+	dynasty = 2011
+	religion = "fire_spirituality"
+	culture = "tenri_culture"
+	father = 600388
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.10.15 = {
+		death = yes
+	}
+}
+
+610392 = {
+	name = "Rei"
+	dynasty = 2424
+	religion = "earth_spirituality"
+	culture = "earth_islander"
+	female = yes
+	father = 600389
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.12.18 = {
+		death = yes
+	}
+}
+
+610393 = {
+	name = "Maki"
+	dynasty = 2402
+	religion = "pirates_code"
+	culture = "earth_islander"
+	female = yes
+	father = 600390
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.3.7 = {
+		death = yes
+	}
+}
+
+610394 = {
+	name = "Bian"
+	dynasty = 2985
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600391
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.6.2 = {
+		death = yes
+	}
+}
+
+610395 = {
+	name = "Karthik"
+	dynasty = 3897
+	religion = "earth_spirituality"
+	culture = "huizhou_culture"
+	father = 600392
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.9.8 = {
+		death = yes
+	}
+}
+
+610396 = {
+	name = "Gue"
+	dynasty = 3545
+	religion = "the_great_swamp"
+	culture = "swampfolk"
+	father = 600393
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.11.20 = {
+		death = yes
+	}
+}
+
+610397 = {
+	name = "Budugen"
+	dynasty = 2595
+	religion = "the_divided"
+	culture = "western_earth_culture"
+	father = 600394
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.9.18 = {
+		death = yes
+	}
+}
+
+610398 = {
+	name = "Gongting"
+	dynasty = 2830
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600395
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.6.5 = {
+		death = yes
+	}
+}
+
+610399 = {
+	name = "Hweonhwa"
+	dynasty = 3429
+	religion = "the_great_serpent"
+	culture = "eastern_earth_culture"
+	female = yes
+	father = 600396
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.9.27 = {
+		death = yes
+	}
+}
+
+610400 = {
+	name = "Mori"
+	dynasty = 2450
+	religion = "earth_spirituality"
+	culture = "earth_islander"
+	father = 600397
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.6.10 = {
+		death = yes
+	}
+}
+
+610401 = {
+	name = "Soshin"
+	dynasty = 1878
+	religion = "fire_spirituality"
+	culture = "fire_islander"
+	father = 600398
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.2.14 = {
+		death = yes
+	}
+}
+
+610402 = {
+	name = "Tashi"
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	female = yes
+	father = 600399
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.2.20 = {
+		death = yes
+	}
+}
+
+610403 = {
+	name = "Jangmu"
+	religion = "air_spirituality"
+	culture = "northern_air_nomad"
+	female = yes
+	father = 600400
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.3.8 = {
+		death = yes
+	}
+}
+
+610404 = {
+	name = "Garkan"
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	father = 600401
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.6.6 = {
+		death = yes
+	}
+}
+
+610405 = {
+	name = "Yange"
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	female = yes
+	father = 600402
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.6.7 = {
+		death = yes
+	}
+}
+
+610406 = {
+	name = "Ziri"
+	dynasty = 775
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600403
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.6.23 = {
+		death = yes
+	}
+}
+
+610407 = {
+	name = "Bufan"
+	dynasty = 2689
+	religion = "the_divided"
+	culture = "western_earth_culture"
+	father = 600404
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.4.15 = {
+		death = yes
+	}
+}
+
+610408 = {
+	name = "Songzaen"
+	dynasty = 768
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600405
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.12.24 = {
+		death = yes
+	}
+}
+
+610409 = {
+	name = "Garkan"
+	religion = "air_spirituality"
+	culture = "western_air_nomad"
+	father = 600406
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.10.23 = {
+		death = yes
+	}
+}
+
+610410 = {
+	name = "Amak"
+	dynasty = 2146
+	religion = "southern_spirituality"
+	culture = "southern_water_culture"
+	father = 600407
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.10.1 = {
+		death = yes
+	}
+}
+
+610411 = {
+	name = "Deming"
+	dynasty = 2065
+	religion = "bhanti_spirituality"
+	culture = "far_islander"
+	father = 600408
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.2.16 = {
+		death = yes
+	}
+}
+
+610412 = {
+	name = "Irdlirvirisissong"
+	dynasty = 2100
+	religion = "southern_spirituality"
+	culture = "southern_water_culture"
+	father = 600409
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.1.22 = {
+		death = yes
+	}
+}
+
+610413 = {
+	name = "Kual"
+	dynasty = 2590
+	religion = "the_divided"
+	culture = "western_earth_culture"
+	father = 600410
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.11.2 = {
+		death = yes
+	}
+}
+
+610414 = {
+	name = "Wu"
+	dynasty = 2319
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600411
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.9.23 = {
+		death = yes
+	}
+}
+
+610415 = {
+	name = "Boxiang"
+	dynasty = 2484
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600412
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.10.18 = {
+		death = yes
+	}
+}
+
+610416 = {
+	name = "Drub"
+	religion = "air_spirituality"
+	culture = "eastern_air_nomad"
+	father = 600413
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.3.8 = {
+		death = yes
+	}
+}
+
+610417 = {
+	name = "Zengguang"
+	dynasty = 2996
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600414
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.3.11 = {
+		death = yes
+	}
+}
+
+610418 = {
+	name = "Buru"
+	dynasty = 3184
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600415
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.2.22 = {
+		death = yes
+	}
+}
+
+610419 = {
+	name = "Buluzhen"
+	dynasty = 2804
+	religion = "earth_spirituality"
+	culture = "western_earth_culture"
+	father = 600416
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.7.5 = {
+		death = yes
+	}
+}
+
+610420 = {
+	name = "Choko"
+	dynasty = 1965
+	religion = "fire_spirituality"
+	culture = "fire_islander"
+	father = 600417
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.1.22 = {
+		death = yes
+	}
+}
+
+610421 = {
+	name = "Diaochan"
+	dynasty = 2870
+	religion = "the_great_serpent"
+	culture = "northern_earth_culture"
+	female = yes
+	father = 600418
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.4.27 = {
+		death = yes
+	}
+}
+
+610422 = {
+	name = "Tang"
+	religion = "air_spirituality"
+	culture = "southern_air_nomad"
+	father = 600419
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.12.5 = {
+		death = yes
+	}
+}
+
+610423 = {
+	name = "Gyatso"
+	religion = "air_spirituality"
+	culture = "western_air_nomad"
+	father = 600420
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.9.25 = {
+		death = yes
+	}
+}
+
+610424 = {
+	name = "Dolma"
+	religion = "nomadic_nihilism"
+	culture = "southern_air_nomad"
+	female = yes
+	father = 600421
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.1.5 = {
+		death = yes
+	}
+}
+
+610425 = {
+	name = "Schmi"
+	religion = "nomadic_nihilism"
+	culture = "southern_air_nomad"
+	father = 600422
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.1.4 = {
+		death = yes
+	}
+}
+
+610426 = {
+	name = "Yanshou"
+	dynasty = 2954
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600423
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.8.22 = {
+		death = yes
+	}
+}
+
+610427 = {
+	name = "Butae"
+	dynasty = 3308
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600424
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.12.15 = {
+		death = yes
+	}
+}
+
+610428 = {
+	name = "Ce"
+	dynasty = 2715
+	religion = "the_divided"
+	culture = "western_earth_culture"
+	father = 600425
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.5.15 = {
+		death = yes
+	}
+}
+
+610429 = {
+	name = "Hue"
+	dynasty = 3556
+	religion = "the_great_swamp"
+	culture = "swampfolk"
+	father = 600426
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.2.20 = {
+		death = yes
+	}
+}
+
+610430 = {
+	name = "Gonggan"
+	dynasty = 2558
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600427
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.2.27 = {
+		death = yes
+	}
+}
+
+610431 = {
+	name = "Biao"
+	dynasty = 3082
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600428
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.11.8 = {
+		death = yes
+	}
+}
+
+610432 = {
+	name = "Kanto"
+	dynasty = 2295
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600429
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.9.26 = {
+		death = yes
+	}
+}
+
+610433 = {
+	name = "Yanwei"
+	dynasty = 2941
+	religion = "fortune_telling"
+	culture = "northern_earth_culture"
+	father = 600430
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.6.23 = {
+		death = yes
+	}
+}
+
+610434 = {
+	name = "Hokum"
+	dynasty = 2293
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600431
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.12.8 = {
+		death = yes
+	}
+}
+
+610435 = {
+	name = "Skamar"
+	religion = "air_spirituality"
+	culture = "northern_air_nomad"
+	father = 600432
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.2.3 = {
+		death = yes
+	}
+}
+
+610436 = {
+	name = "Kunne"
+	dynasty = 2402
+	religion = "pirates_code"
+	culture = "earth_islander"
+	father = 600433
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.3.6 = {
+		death = yes
+	}
+}
+
+610437 = {
+	name = "Chadae"
+	dynasty = 3228
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600434
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.3.5 = {
+		death = yes
+	}
+}
+
+610438 = {
+	name = "Cheluhui"
+	dynasty = 2605
+	religion = "earth_spirituality"
+	culture = "western_earth_culture"
+	father = 600435
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.4.26 = {
+		death = yes
+	}
+}
+
+610439 = {
+	name = "Chanying"
+	dynasty = 2870
+	religion = "the_great_serpent"
+	culture = "northern_earth_culture"
+	father = 600436
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.4.26 = {
+		death = yes
+	}
+}
+
+610440 = {
+	name = "Bojian"
+	dynasty = 3456
+	religion = "the_great_serpent"
+	culture = "northern_earth_culture"
+	father = 650002
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.10.14 = {
+		death = yes
+	}
+}
+
+610441 = {
+	name = "Biecheng"
+	dynasty = 3078
+	religion = "fortune_telling"
+	culture = "northern_earth_culture"
+	father = 600437
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.7.1 = {
+		death = yes
+	}
+}
+
+610442 = {
+	name = "Songyanan"
+	dynasty = 803
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600438
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.5.3 = {
+		death = yes
+	}
+}
+
+610443 = {
+	name = "Chengji"
+	dynasty = 2651
+	religion = "the_divided"
+	culture = "western_earth_culture"
+	father = 600439
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.3.23 = {
+		death = yes
+	}
+}
+
+610444 = {
+	name = "Dianyu"
+	dynasty = 3861
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600440
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.4.13 = {
+		death = yes
+	}
+}
+
+610445 = {
+	name = "Chengzhi"
+	dynasty = 2745
+	religion = "omashuan_ethics"
+	culture = "omashuan"
+	father = 600441
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.2.6 = {
+		death = yes
+	}
+}
+
+610446 = {
+	name = "Chonghuan"
+	dynasty = 3070
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600442
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.7.9 = {
+		death = yes
+	}
+}
+
+610447 = {
+	name = "Binbo"
+	dynasty = 2467
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600443
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.3.27 = {
+		death = yes
+	}
+}
+
+610448 = {
+	name = "Koncek"
+	dynasty = 2572
+	religion = "barbarism"
+	culture = "barbarian_culture"
+	father = 600444
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.3.4 = {
+		death = yes
+	}
+}
+
+610449 = {
+	name = "Joyeong"
+	dynasty = 3202
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600445
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.1.11 = {
+		death = yes
+	}
+}
+
+610450 = {
+	name = "Foe"
+	dynasty = 3551
+	religion = "the_great_swamp"
+	culture = "swampfolk"
+	father = 600446
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.6.12 = {
+		death = yes
+	}
+}
+
+610451 = {
+	name = "Luo"
+	dynasty = 3598
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600447
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.1.2 = {
+		death = yes
+	}
+}
+
+610452 = {
+	name = "Anyang"
+	dynasty = 2967
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	female = yes
+	father = 600448
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.3.19 = {
+		death = yes
+	}
+}
+
+610453 = {
+	name = "Guofan"
+	dynasty = 2507
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600449
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.1.1 = {
+		death = yes
+	}
+}
+
+610454 = {
+	name = "Chounu"
+	dynasty = 2703
+	religion = "earth_spirituality"
+	culture = "western_earth_culture"
+	father = 600450
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.6.1 = {
+		death = yes
+	}
+}
+
+610455 = {
+	name = "Abagha"
+	dynasty = 765
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600451
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.4.5 = {
+		death = yes
+	}
+}
+
+610456 = {
+	name = "Chui"
+	dynasty = 2657
+	religion = "the_divided"
+	culture = "western_earth_culture"
+	father = 600452
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.1.9 = {
+		death = yes
+	}
+}
+
+610457 = {
+	name = "Saandu"
+	dynasty = 2302
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600453
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.5.3 = {
+		death = yes
+	}
+}
+
+610458 = {
+	name = "Kaidu"
+	dynasty = 2299
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600454
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.1.31 = {
+		death = yes
+	}
+}
+
+610459 = {
+	name = "Dachen"
+	religion = "air_spirituality"
+	culture = "western_air_nomad"
+	father = 600455
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.9.25 = {
+		death = yes
+	}
+}
+
+610460 = {
+	name = "Boxiu"
+	dynasty = 3110
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600456
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.5.21 = {
+		death = yes
+	}
+}
+
+610461 = {
+	name = "Zian"
+	dynasty = 3116
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600457
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.5.16 = {
+		death = yes
+	}
+}
+
+610462 = {
+	name = "Cakkin"
+	dynasty = 2575
+	religion = "barbarism"
+	culture = "barbarian_culture"
+	father = 600458
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.7.6 = {
+		death = yes
+	}
+}
+
+610463 = {
+	name = "Kuikoro"
+	dynasty = 2424
+	religion = "earth_spirituality"
+	culture = "earth_islander"
+	father = 600459
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.12.17 = {
+		death = yes
+	}
+}
+
+610464 = {
+	name = "Lhamu"
+	religion = "air_spirituality"
+	culture = "western_air_nomad"
+	female = yes
+	father = 600460
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.9.26 = {
+		death = yes
+	}
+}
+
+610465 = {
+	name = "Jianjun"
+	dynasty = 2923
+	religion = "fortune_telling"
+	culture = "northern_earth_culture"
+	father = 600461
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.6.13 = {
+		death = yes
+	}
+}
+
+610466 = {
+	name = "Yuqiu"
+	dynasty = 2699
+	religion = "earth_spirituality"
+	culture = "western_earth_culture"
+	father = 600462
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.7.16 = {
+		death = yes
+	}
+}
+
+610467 = {
+	name = "Yucheng"
+	dynasty = 2765
+	religion = "omashuan_ethics"
+	culture = "omashuan"
+	father = 600463
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.2.22 = {
+		death = yes
+	}
+}
+
+610468 = {
+	name = "Baekjo"
+	dynasty = 3456
+	religion = "the_great_serpent"
+	culture = "eastern_earth_culture"
+	female = yes
+	father = 600464
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.4.11 = {
+		death = yes
+	}
+}
+
+610469 = {
+	name = "Dorihaeng"
+	dynasty = 3429
+	religion = "the_great_serpent"
+	culture = "eastern_earth_culture"
+	father = 600465
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.9.26 = {
+		death = yes
+	}
+}
+
+610470 = {
+	name = "Nogay"
+	dynasty = 2394
+	religion = "earth_spirituality"
+	culture = "earth_islander"
+	father = 600466
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.10.20 = {
+		death = yes
+	}
+}
+
+610471 = {
+	name = "Guyan"
+	dynasty = 3038
+	religion = "fortune_telling"
+	culture = "northern_earth_culture"
+	father = 600467
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.12.23 = {
+		death = yes
+	}
+}
+
+610472 = {
+	name = "Dianwu"
+	dynasty = 3713
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600468
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.9.5 = {
+		death = yes
+	}
+}
+
+610473 = {
+	name = "Changbalga"
+	dynasty = 3177
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600469
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.3.13 = {
+		death = yes
+	}
+}
+
+610474 = {
+	name = "Furi"
+	dynasty = 1882
+	religion = "fire_spirituality"
+	culture = "fire_islander"
+	father = 600470
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.8.25 = {
+		death = yes
+	}
+}
+
+610475 = {
+	name = "Manoj"
+	dynasty = 3528
+	religion = "earth_spirituality"
+	culture = "huizhou_culture"
+	father = 600471
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.3.15 = {
+		death = yes
+	}
+}
+
+610476 = {
+	name = "Guangyan"
+	dynasty = 2533
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600472
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.9.20 = {
+		death = yes
+	}
+}
+
+610477 = {
+	name = "Abagha"
+	dynasty = 807
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600473
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.1.9 = {
+		death = yes
+	}
+}
+
+610478 = {
+	name = "Vinod"
+	dynasty = 3911
+	religion = "earth_spirituality"
+	culture = "huizhou_culture"
+	father = 600474
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.10.16 = {
+		death = yes
+	}
+}
+
+610479 = {
+	name = "Biegute"
+	dynasty = 790
+	religion = "children_of_si_wong"
+	culture = "sandbender_culture"
+	father = 600476
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.7.20 = {
+		death = yes
+	}
+}
+
+610480 = {
+	name = "Boxi"
+	dynasty = 2824
+	religion = "the_great_serpent"
+	culture = "northern_earth_culture"
+	father = 600477
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.7.2 = {
+		death = yes
+	}
+}
+
+610481 = {
+	name = "Hashi"
+	dynasty = 1884
+	religion = "the_eternal_flame"
+	culture = "fire_islander"
+	father = 600478
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.4.18 = {
+		death = yes
+	}
+}
+
+610482 = {
+	name = "Ziqin"
+	dynasty = 2816
+	religion = "the_great_serpent"
+	culture = "northern_earth_culture"
+	father = 600480
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.12.19 = {
+		death = yes
+	}
+}
+
+610483 = {
+	name = "Diao"
+	dynasty = 3691
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600481
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	510.6.4 = {
+		death = yes
+	}
+}
+
+610484 = {
+	name = "Dian"
+	dynasty = 3129
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600482
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.5.14 = {
+		death = yes
+	}
+}
+
+610485 = {
+	name = "Kaku"
+	dynasty = 1865
+	religion = "fire_spirituality"
+	culture = "fire_islander"
+	father = 600483
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.12.27 = {
+		death = yes
+	}
+}
+
+610486 = {
+	name = "Chongkun"
+	dynasty = 3000
+	religion = "fortune_telling"
+	culture = "northern_earth_culture"
+	father = 600484
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.6.2 = {
+		death = yes
+	}
+}
+
+610487 = {
+	name = "Choe"
+	dynasty = 3495
+	religion = "the_great_serpent"
+	culture = "eastern_earth_culture"
+	father = 600485
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.11.12 = {
+		death = yes
+	}
+}
+
+610488 = {
+	name = "Cheonil"
+	dynasty = 3376
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600486
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.2.14 = {
+		death = yes
+	}
+}
+
+610489 = {
+	name = "Leizu"
+	dynasty = 3774
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600487
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	513.7.6 = {
+		death = yes
+	}
+}
+
+610490 = {
+	name = "Zhicai"
+	dynasty = 2555
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600488
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.8.10 = {
+		death = yes
+	}
+}
+
+610491 = {
+	name = "Jay"
+	dynasty = 3836
+	religion = "pirates_code"
+	culture = "pirate_culture"
+	father = 600489
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	508.3.13 = {
+		death = yes
+	}
+}
+
+610492 = {
+	name = "Chogo"
+	dynasty = 3435
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600490
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.11.3 = {
+		death = yes
+	}
+}
+
+610493 = {
+	name = "Chumil"
+	dynasty = 3279
+	religion = "earth_spirituality"
+	culture = "eastern_earth_culture"
+	father = 600491
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.4.14 = {
+		death = yes
+	}
+}
+
+610494 = {
+	name = "Ekadzati"
+	religion = "air_spirituality"
+	culture = "western_air_nomad"
+	female = yes
+	father = 600492
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.8.9 = {
+		death = yes
+	}
+}
+
+610495 = {
+	name = "Hayan"
+	dynasty = 1993
+	religion = "fire_spirituality"
+	culture = "tenri_culture"
+	father = 600493
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.10.17 = {
+		death = yes
+	}
+}
+
+610496 = {
+	name = "Sifujian"
+	dynasty = 2777
+	religion = "earth_spirituality"
+	culture = "omashuan"
+	father = 600494
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.1.9 = {
+		death = yes
+	}
+}
+
+610497 = {
+	name = "Zue"
+	dynasty = 2562
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	female = yes
+	father = 600495
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.6.28 = {
+		death = yes
+	}
+}
+
+610498 = {
+	name = "Gendun"
+	dynasty = 753
+	religion = "air_spirituality"
+	culture = "northern_air_nomad"
+	father = 600496
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.1.26 = {
+		death = yes
+	}
+}
+
+610499 = {
+	name = "Doumao"
+	dynasty = 3757
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600497
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.10.31 = {
+		death = yes
+	}
+}
+
+610500 = {
+	name = "Jamphel"
+	religion = "air_spirituality"
+	culture = "western_air_nomad"
+	father = 600498
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.11.24 = {
+		death = yes
+	}
+}
+
+610501 = {
+	name = "Gongqing"
+	dynasty = 2562
+	religion = "earth_monarchism"
+	culture = "ba_sing_se_culture"
+	father = 600499
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.6.27 = {
+		death = yes
+	}
+}
+
+610502 = {
+	name = "Chuluohou"
+	dynasty = 2683
+	religion = "the_great_serpent"
+	culture = "western_earth_culture"
+	father = 600500
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.10.12 = {
+		death = yes
+	}
+}
+
+610503 = {
+	name = "Jingming"
+	dynasty = 3734
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600501
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.4.7 = {
+		death = yes
+	}
+}
+
+610504 = {
+	name = "Liwei"
+	dynasty = 2639
+	religion = "the_divided"
+	culture = "western_earth_culture"
+	father = 600502
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.8.7 = {
+		death = yes
+	}
+}
+
+610505 = {
+	name = "Ngaifln"
+	dynasty = 2568
+	religion = "barbarism"
+	culture = "barbarian_culture"
+	father = 600503
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.8.1 = {
+		death = yes
+	}
+}
+
+610506 = {
+	name = "Fengniang"
+	dynasty = 2985
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	female = yes
+	father = 600504
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.6.3 = {
+		death = yes
+	}
+}
+
+610507 = {
+	name = "Xiong"
+	dynasty = 3741
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600505
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.5.16 = {
+		death = yes
+	}
+}
+
+610508 = {
+	name = "Zhaowen"
+	dynasty = 3639
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 600506
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	509.10.22 = {
+		death = yes
+	}
+}
+
+610509 = {
+	name = "Bingwen"
+	dynasty = 3055
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600507
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.7.8 = {
+		death = yes
+	}
+}
+
+610510 = {
+	name = "Bobing"
+	dynasty = 3051
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 600508
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	512.3.7 = {
+		death = yes
+	}
+}
+
+610511 = {
+	name = "Du"
+	dynasty = 7103
+	religion = "earth_spirituality"
+	culture = "southern_earth_culture"
+	father = 650000
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	511.6.5 = {
+		death = yes
+	}
+}
+
+610512 = {
+	name = "Binqing"
+	dynasty = 3456
+	religion = "the_great_serpent"
+	culture = "northern_earth_culture"
+	father = 650002
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	507.4.10 = {
+		death = yes
+	}
+}
+
+610513 = {
+	name = "Xiaotong"
+	dynasty = 2967
+	religion = "earth_spirituality"
+	culture = "northern_earth_culture"
+	father = 650004
+	diplomacy = 5
+	martial = 5
+	intrigue = 5
+	stewardship = 5
+	learning = 5
+	450.1.1 = {
+		birth = yes
+	}
+	514.3.18 = {
+		death = yes
+	}
+}

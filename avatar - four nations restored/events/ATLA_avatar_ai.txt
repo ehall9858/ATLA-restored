@@ -136,6 +136,12 @@ character_event = {
                         is_incapable = no
                         prisoner = no
                         NOT = { character = ROOT }
+                        NOT = {
+                            AND = {
+                                character = 40
+                                NOT = { has_global_flag = chin_marched_south }
+                            }
+                        }
                         OR = {
                             any_realm_province = {
                                 OR = {

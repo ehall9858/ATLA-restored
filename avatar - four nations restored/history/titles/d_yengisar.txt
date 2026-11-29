@@ -7,6 +7,12 @@
 	law = revoke_title_voting_power_1
 	law = execution_voting_power_1
 }
+550.8.1 = {
+	liege = e_chin_empire
+}
+560.12.12 = {
+	liege = 0
+}
 566.4.2 = {
 	holder = 25036
 }

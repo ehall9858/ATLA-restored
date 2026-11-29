@@ -8,6 +8,12 @@
 532.3.26 = {
 	liege = "k_eastern_chin"
 }
+550.6.1 = {
+	liege = e_chin_empire
+}
+560.12.12 = {
+	liege = k_eastern_chin
+}
 573.1.14 = {
 	holder = 42509
 }

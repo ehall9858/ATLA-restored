@@ -14,9 +14,10 @@ b_dabali = castle
 
 # Misc
 culture = southern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 601.2.23 = { b_linbu = temple }
 601.2.23 = { religion = earth_spirituality }
 649.11.14 = { b_zaiao = city }

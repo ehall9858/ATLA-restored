@@ -12,7 +12,7 @@ b_xiee = tribal
 #b_kamekamo_tochi = castle
 
 # Misc
-culture = fire_islander
+culture = tenri_culture
 religion = fire_spirituality
 
 #History

@@ -1,0 +1,254 @@
+namespace = united_republic
+
+character_event = {
+	id = united_republic.1
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		OR = {
+			has_landed_title = e_united_republic
+			has_landed_title = e_united_republic_of_nations
+		}
+		is_alive = yes
+	}
+
+	immediate = {
+		set_government_type = republic_city_government
+		if = {
+			limit = { NOT = { has_character_flag = presidential_term_active } }
+			start_presidential_term_effect = yes
+		}
+		else_if = {
+			limit = { NOT = { has_character_modifier = presidential_term } }
+			character_event = { id = united_republic.10 }
+		}
+	}
+}
+
+character_event = {
+	id = united_republic.10
+	title = united_republic.10.t
+	picture = GFX_evt_council
+	major = yes
+	major_trigger = { ai = no }
+	is_triggered_only = yes
+
+	desc = {
+		trigger = { event_target:election_winner = { character = ROOT } }
+		text = united_republic.10.desc_relected
+	}
+	desc = {
+		trigger = { NOT = { event_target:election_winner = { character = ROOT } } }
+		text = united_republic.10.desc_new
+	}
+
+	immediate = {
+		random_vassal = {
+			limit = {
+				is_powerful_vassal = yes
+				is_adult = yes
+				NOT = { trait = incapable }
+				prisoner = no
+			}
+			save_event_target_as = councilor_1
+		}
+		random_vassal = {
+			limit = {
+				is_powerful_vassal = yes
+				is_adult = yes
+				NOT = { trait = incapable }
+				prisoner = no
+				NOT = { character = event_target:councilor_1 }
+			}
+			save_event_target_as = councilor_2
+		}
+		random_vassal = {
+			limit = {
+				is_powerful_vassal = yes
+				is_adult = yes
+				NOT = { trait = incapable }
+				prisoner = no
+				NOT = { character = event_target:councilor_1 }
+				NOT = { character = event_target:councilor_2 }
+			}
+			save_event_target_as = councilor_3
+		}
+		random_vassal = {
+			limit = {
+				is_powerful_vassal = yes
+				is_adult = yes
+				NOT = { trait = incapable }
+				prisoner = no
+				NOT = { character = event_target:councilor_1 }
+				NOT = { character = event_target:councilor_2 }
+				NOT = { character = event_target:councilor_3 }
+			}
+			save_event_target_as = councilor_4
+		}
+		random_vassal = {
+			limit = {
+				is_powerful_vassal = yes
+				is_adult = yes
+				NOT = { trait = incapable }
+				prisoner = no
+				NOT = { character = event_target:councilor_1 }
+				NOT = { character = event_target:councilor_2 }
+				NOT = { character = event_target:councilor_3 }
+				NOT = { character = event_target:councilor_4 }
+			}
+			save_event_target_as = councilor_5
+		}
+		random_list = {
+			25 = {
+				modifier = {
+					factor = 1.5
+					prestige = 1000
+				}
+				modifier = {
+					factor = 1.5
+					prestige = 2000
+				}
+				save_event_target_as = election_winner
+			}
+			15 = {
+				modifier = {
+					factor = 0
+					NOT = { exists = event_target:councilor_1 }
+				}
+				modifier = {
+					factor = 1.5
+					event_target:councilor_1 = { prestige = 1000 }
+				}
+				modifier = {
+					factor = 1.5
+					event_target:councilor_1 = { realm_size = 15 }
+				}
+				event_target:councilor_1 = { save_event_target_as = election_winner }
+			}
+			15 = {
+				modifier = {
+					factor = 0
+					NOT = { exists = event_target:councilor_2 }
+				}
+				modifier = {
+					factor = 1.5
+					event_target:councilor_2 = { prestige = 1000 }
+				}
+				modifier = {
+					factor = 1.5
+					event_target:councilor_2 = { realm_size = 15 }
+				}
+				event_target:councilor_2 = { save_event_target_as = election_winner }
+			}
+			15 = {
+				modifier = {
+					factor = 0
+					NOT = { exists = event_target:councilor_3 }
+				}
+				modifier = {
+					factor = 1.5
+					event_target:councilor_3 = { prestige = 1000 }
+				}
+				modifier = {
+					factor = 1.5
+					event_target:councilor_3 = { realm_size = 15 }
+				}
+				event_target:councilor_3 = { save_event_target_as = election_winner }
+			}
+			15 = {
+				modifier = {
+					factor = 0
+					NOT = { exists = event_target:councilor_4 }
+				}
+				modifier = {
+					factor = 1.5
+					event_target:councilor_4 = { prestige = 1000 }
+				}
+				modifier = {
+					factor = 1.5
+					event_target:councilor_4 = { realm_size = 15 }
+				}
+				event_target:councilor_4 = { save_event_target_as = election_winner }
+			}
+			15 = {
+				modifier = {
+					factor = 0
+					NOT = { exists = event_target:councilor_5 }
+				}
+				modifier = {
+					factor = 1.5
+					event_target:councilor_5 = { prestige = 1000 }
+				}
+				modifier = {
+					factor = 1.5
+					event_target:councilor_5 = { realm_size = 15 }
+				}
+				event_target:councilor_5 = { save_event_target_as = election_winner }
+			}
+		}
+	}
+
+	option = {
+		name = united_republic.10.a
+		ai_chance = { factor = 100 }
+		if = {
+			limit = { event_target:election_winner = { character = ROOT } }
+			start_presidential_term_effect = yes
+			prestige = 100
+		}
+		else = {
+			hidden_tooltip = { clr_character_flag = presidential_term_active }
+			event_target:election_winner = {
+				hidden_tooltip = {
+					add_pressed_claim = ROOT
+					usurp_title = ROOT
+				}
+			}
+			event_target:election_winner = {
+				if = {
+					limit = { has_landed_title = e_united_republic }
+					hidden_tooltip = { e_united_republic = { make_primary_title = yes } }
+				}
+				if = {
+					limit = { has_landed_title = e_united_republic_of_nations }
+					hidden_tooltip = { e_united_republic_of_nations = { make_primary_title = yes } }
+				}
+				hidden_tooltip = { set_government_type = republic_city_government }
+				start_presidential_term_effect = yes
+			}
+			if = {
+				limit = { ai = no }
+				set_player_character = event_target:election_winner
+			}
+			event_target:election_winner = { character_event = { id = united_republic.11 } }
+		}
+	}
+
+	option = {
+		name = united_republic.10.b
+		trigger = {
+			ai = no
+			NOT = { event_target:election_winner = { character = ROOT } }
+		}
+		add_character_modifier = {
+			modifier = disputed_election
+			years = 10
+		}
+		event_target:election_winner = { add_pressed_claim = ROOT }
+		start_presidential_term_effect = yes
+	}
+}
+
+character_event = {
+	id = united_republic.11
+	title = united_republic.11.t
+	desc = united_republic.11.desc
+	picture = GFX_evt_council
+	is_triggered_only = yes
+
+	option = {
+		name = united_republic.11.a
+		prestige = 100
+	}
+}

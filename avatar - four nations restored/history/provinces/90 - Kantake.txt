@@ -12,7 +12,7 @@ b_kao_mianbao = tribal
 #b_huo_lingzhu = castle
 
 # Misc
-culture = fire_islander
+culture = tenri_culture
 religion = fire_spirituality
 terrain = mountain
 

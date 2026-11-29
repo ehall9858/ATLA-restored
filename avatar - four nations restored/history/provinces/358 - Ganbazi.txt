@@ -13,9 +13,10 @@ b_pak_nam_noy = castle
 
 # Misc
 culture = southern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 583.6.14 = { b_tu_che = temple }
 583.6.14 = { religion = earth_spirituality }
 612.11.14 = { b_ban_deua = city }

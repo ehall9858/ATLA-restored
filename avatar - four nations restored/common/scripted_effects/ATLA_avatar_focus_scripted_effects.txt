@@ -1,0 +1,69 @@
+spiritual_mastery_renewal_effect = {
+	set_character_flag = avatar_spiritual_renewal_done
+	remove_character_modifier = avatar_age_early_decline
+	remove_character_modifier = avatar_age_deepening
+	remove_character_modifier = avatar_age_frail
+	remove_character_modifier = avatar_age_ancient
+	if = {
+		limit = { has_character_flag = avatar_lifespan_short }
+		clr_character_flag = avatar_lifespan_short
+		set_character_flag = avatar_lifespan_normal
+	}
+	else_if = {
+		limit = { has_character_flag = avatar_lifespan_normal }
+		clr_character_flag = avatar_lifespan_normal
+		set_character_flag = avatar_lifespan_long
+	}
+	else_if = {
+		limit = { has_character_flag = avatar_lifespan_long }
+		clr_character_flag = avatar_lifespan_long
+		set_character_flag = avatar_lifespan_legendary
+	}
+}
+
+auto_pursue_avatar_focus_effect = {
+	if = {
+		limit = {
+			has_character_flag = avatar_focus_chosen
+			NOT = { has_character_flag = avatar_focus_activity_cooldown }
+			NOT = { check_variable = { which = avatar_focus_rank value = 5 } }
+			OR = {
+				trait = spiritually_focused_avatar
+				trait = politically_focused_avatar
+				trait = wandering_avatar
+				trait = martial_avatar
+			}
+		}
+		if = {
+			limit = { trait = spiritually_focused_avatar }
+			piety = 20
+			add_character_modifier = { name = avatar_focus_inner_peace duration = 365 }
+		}
+		else_if = {
+			limit = { trait = politically_focused_avatar }
+			prestige = 20
+			add_character_modifier = { name = avatar_focus_orderly_governance duration = 365 }
+		}
+		else_if = {
+			limit = { trait = wandering_avatar }
+			prestige = 20
+			add_character_modifier = { name = avatar_focus_worldly_insight duration = 365 }
+		}
+		else_if = {
+			limit = { trait = martial_avatar }
+			prestige = 15
+			piety = 10
+			add_character_modifier = { name = avatar_focus_shared_training duration = 365 }
+		}
+		set_character_flag = avatar_focus_activity_cooldown
+		custom_tooltip = { text = avatar_focus_point_gain }
+		character_event = { id = avatar_focus.60 days = 180 }
+	}
+}
+
+resume_auto_focus_effect = {
+	if = {
+		limit = { has_character_flag = avatar_focus_auto }
+		auto_pursue_avatar_focus_effect = yes
+	}
+}

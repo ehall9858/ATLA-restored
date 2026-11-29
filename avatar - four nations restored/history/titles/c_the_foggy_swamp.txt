@@ -1,3 +1,13 @@
+440.1.1 = {
+	holder = 600384
+	law = succ_elective_gavelkind
+	law = cognatic_succession
+	law = law_voting_power_1
+	law = war_voting_power_1
+}
+475.1.1 = {
+	holder = 610387
+}
 514.9.21 = {
 	holder = 38129
 	law = succ_elective_gavelkind

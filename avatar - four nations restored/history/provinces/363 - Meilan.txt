@@ -13,9 +13,9 @@ b_bero_zeco = castle
 
 # Misc
 culture = southern_earth_culture
-religion = followers_of_kyoshi
-
+religion = earth_spirituality
 #History
+518.2.13 = { religion = followers_of_kyoshi }
 710.1.4 = { b_lu_ma_jiang_dong_cuo = temple }
 710.1.4 = { religion = earth_spirituality }
 753.2.1 = { b_orba = city }

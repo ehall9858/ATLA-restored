@@ -1,9 +1,28 @@
+440.1.1 = {
+	holder = 600304
+	government = feudal_government_earth_kingdom
+	law = succ_gavelkind
+	law = cognatic_succession
+	law = law_voting_power_1
+	law = war_voting_power_1
+}
+
+
+475.1.1 = {
+	holder = 610307
+}
 514.2.27 = {
 	holder = 29542
 	law = succ_gavelkind
 	law = cognatic_succession
 	law = law_voting_power_1
 	law = war_voting_power_1
+}
+546.12.1 = {
+	liege = e_chin_empire
+}
+560.12.12 = {
+	liege = 0
 }
 576.6.12 = {
 	holder = 29547

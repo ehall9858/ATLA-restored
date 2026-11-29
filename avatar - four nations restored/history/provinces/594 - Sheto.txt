@@ -12,10 +12,11 @@ b_sheto_1 = castle
 
 # Misc
 culture = southern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 terrain = forest
 
 #History
+556.1.1 = { religion = way_of_chin }
 594.4.6 = { b_anshar_1 = temple }
 594.4.6 = { religion = earth_spirituality }
 619.5.16 = { b_erjiegoa_1 = city }

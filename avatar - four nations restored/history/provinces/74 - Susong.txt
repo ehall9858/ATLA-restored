@@ -11,7 +11,7 @@ b_susong = tribal
 #b_tarumi = temple
 
 # Misc
-culture = fire_islander
+culture = shimane_culture
 religion = bhanti_spirituality
 
 #History

@@ -29,7 +29,7 @@ decisions = {
 			character_event = { id = PETS.1 }
 		}
 	}
-	
+
 	show_me_best_benders = {
 		ai = no
 		potential = {
@@ -197,6 +197,10 @@ decisions = {
 						}
 					}
 				}
+			}
+			ROOT = {
+				hidden_tooltip = { set_government_type = republic_city_government }
+				start_presidential_term_effect = yes
 			}
 			any_realm_province = {
 				limit = {

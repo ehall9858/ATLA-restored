@@ -14,7 +14,6 @@
 #		alt_start_achievements = no					# by default alt_start_achievements = yes, allows or disallows achievements in alt start. Note that it defaults to yes even when achievements = no
 #	}
 # }
-
 avatar_system = {
 	name = "RULE_AVATAR_SYSTEM"
 	group = "RULE_GROUP_FOURNATIONS"
@@ -27,6 +26,76 @@ avatar_system = {
 		name = old
 		text = "RULE_AVATAR_SYSTEM_OPTION_OLD"
 		desc = "RULE_AVATAR_SYSTEM_OLD_DESC"
+	}
+}
+
+ai_avatar_villain_judgment = {
+	name = "RULE_AI_AVATAR_VILLAIN_JUDGMENT"
+	group = "RULE_GROUP_FOURNATIONS"
+	option = {
+		name = normal
+		text = "RULE_AI_AVATAR_VILLAIN_JUDGMENT_OPTION_NORMAL"
+		desc = "RULE_AI_AVATAR_VILLAIN_JUDGMENT_NORMAL_DESC"
+	}
+	option = {
+		name = always_shatter
+		text = "RULE_AI_AVATAR_VILLAIN_JUDGMENT_OPTION_ALWAYS_SHATTER"
+		desc = "RULE_AI_AVATAR_VILLAIN_JUDGMENT_ALWAYS_SHATTER_DESC"
+	}
+	option = {
+		name = never_shatter
+		text = "RULE_AI_AVATAR_VILLAIN_JUDGMENT_OPTION_NEVER_SHATTER"
+		desc = "RULE_AI_AVATAR_VILLAIN_JUDGMENT_NEVER_SHATTER_DESC"
+	}
+}
+
+avatar_nicknames = {
+	name = "RULE_AVATAR_NICKNAMES"
+	group = "RULE_GROUP_FOURNATIONS"
+	option = {
+		name = none
+		text = "RULE_AVATAR_NICKNAMES_OPTION_NONE"
+		desc = "RULE_AVATAR_NICKNAMES_NONE_DESC"
+	}
+	option = {
+		name = allowed
+		text = "RULE_AVATAR_NICKNAMES_OPTION_ALLOWED"
+		desc = "RULE_AVATAR_NICKNAMES_ALLOWED_DESC"
+	}
+}
+
+water_tribe_concubines = {
+	name = "RULE_WATER_TRIBE_CONCUBINES"
+	group = "RULE_GROUP_FOURNATIONS"
+	option = {
+		name = disabled
+		text = "RULE_WATER_TRIBE_CONCUBINES_OPTION_DISABLED"
+		desc = "RULE_WATER_TRIBE_CONCUBINES_DISABLED_DESC"
+	}
+	option = {
+		name = enabled
+		text = "RULE_WATER_TRIBE_CONCUBINES_OPTION_ENABLED"
+		desc = "RULE_WATER_TRIBE_CONCUBINES_ENABLED_DESC"
+	}
+}
+
+northern_conqueror = {
+	name = "RULE_NORTHERN_CONQUEROR"
+	group = "RULE_GROUP_FOURNATIONS"
+	option = {
+		name = historical
+		text = "RULE_NORTHERN_CONQUEROR_OPTION_HISTORICAL"
+		desc = "RULE_NORTHERN_CONQUEROR_HISTORICAL_DESC"
+	}
+	option = {
+		name = dynamic
+		text = "RULE_NORTHERN_CONQUEROR_OPTION_DYNAMIC"
+		desc = "RULE_NORTHERN_CONQUEROR_DYNAMIC_DESC"
+	}
+	option = {
+		name = off
+		text = "RULE_NORTHERN_CONQUEROR_OPTION_OFF"
+		desc = "RULE_NORTHERN_CONQUEROR_OFF_DESC"
 	}
 }
 
@@ -43,6 +112,51 @@ campaign_events = {
 		text = "RULE_CAMPAIGN_EVENTS_OPTION_OFF"
 		desc = "RULE_CAMPAIGN_EVENTS_OFF_DESC"
 		achievements = no
+	}
+}
+
+fire_nation_imperial_ambitions = {
+	name = "RULE_FIRE_NATION_IMPERIAL_AMBITIONS"
+	group = "RULE_GROUP_FOURNATIONS"
+	option = {
+		name = canon
+		text = "RULE_FIRE_NATION_IMPERIAL_AMBITIONS_OPTION_CANON"
+		desc = "RULE_FIRE_NATION_IMPERIAL_AMBITIONS_CANON_DESC"
+	}
+	option = {
+		name = unrestricted
+		text = "RULE_FIRE_NATION_IMPERIAL_AMBITIONS_OPTION_UNRESTRICTED"
+		desc = "RULE_FIRE_NATION_IMPERIAL_AMBITIONS_UNRESTRICTED_DESC"
+	}
+}
+
+atla_fire_cultures = {
+	name = "RULE_ATLA_FIRE_CULTURES"
+	group = "RULE_GROUP_FOURNATIONS"
+	option = {
+		name = new_cultures
+		text = "RULE_ATLA_FIRE_CULTURES_OPTION_NEW"
+		desc = "RULE_ATLA_FIRE_CULTURES_NEW_DESC"
+	}
+	option = {
+		name = original
+		text = "RULE_ATLA_FIRE_CULTURES_OPTION_ORIGINAL"
+		desc = "RULE_ATLA_FIRE_CULTURES_ORIGINAL_DESC"
+	}
+}
+
+atla_earth_cultures = {
+	name = "RULE_ATLA_EARTH_CULTURES"
+	group = "RULE_GROUP_FOURNATIONS"
+	option = {
+		name = new_cultures
+		text = "RULE_ATLA_EARTH_CULTURES_OPTION_NEW"
+		desc = "RULE_ATLA_EARTH_CULTURES_NEW_DESC"
+	}
+	option = {
+		name = original
+		text = "RULE_ATLA_EARTH_CULTURES_OPTION_ORIGINAL"
+		desc = "RULE_ATLA_EARTH_CULTURES_ORIGINAL_DESC"
 	}
 }
 

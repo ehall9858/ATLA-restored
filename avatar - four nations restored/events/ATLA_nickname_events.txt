@@ -1,15 +1,16 @@
 #############################################################
-# THE AVATAR IS NEVER KNOWN BY A NICKNAME
+# AVATAR NICKNAMES - controlled by the "Avatar Nicknames" game rule
 #
-# The Avatar is only ever "the Avatar".  Every entry in
-# common/nicknames/ carries NOT = { is_avatar_trigger = yes },
-# so the engine will not roll one for the Avatar - but vanilla
-# and other mods also hand out nicknames from events, so this
-# file is the safety net:
+# None (default): the Avatar is only ever "the Avatar".  Every entry
+# in common/nicknames/ excludes the Avatar unless the rule is set to
+# Allowed, and this file strips any nickname handed out by vanilla
+# or another mod.
+#
+# Allowed: the Avatar can receive and keep nicknames, including
+# nicknames from the normal nickname pool.
 #
 #   atla_nickname.1 - fires from on_acquire_nickname the moment
-#                     anyone is given a nickname.  On the Avatar
-#                     it is taken straight back off again.
+#                     anyone is given a nickname.
 #   atla_nickname.2 - sweeps a nickname the Avatar already had in
 #                     an older save (on_startup + yearly pulse).
 #############################################################
@@ -28,7 +29,15 @@ character_event = {
 	}
 
 	immediate = {
-		remove_nickname = yes
+		if = {
+			limit = {
+				has_game_rule = {
+					name = avatar_nicknames
+					value = none
+				}
+			}
+			remove_nickname = yes
+		}
 	}
 }
 
@@ -44,6 +53,14 @@ character_event = {
 	}
 
 	immediate = {
-		remove_nickname = yes
+		if = {
+			limit = {
+				has_game_rule = {
+					name = avatar_nicknames
+					value = none
+				}
+			}
+			remove_nickname = yes
+		}
 	}
 }

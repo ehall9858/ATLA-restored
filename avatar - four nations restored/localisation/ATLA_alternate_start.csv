@@ -1,0 +1,38 @@
+setting_historical_characters;Historical Characters;;;;;;;;;;;;x
+setting_historical_characters_tooltip;Controls whether characters written into the mod's history, such as Wan Shi Tong, can appear in Random World and Shattered World games. None keeps generated worlds populated by generated characters only, as in vanilla.;;;;;;;;;;;;x
+setting_historical_characters_none;None;;;;;;;;;;;;x
+setting_historical_characters_none_tooltip;Scripted characters are removed at world generation. Random and Shattered Worlds contain only generated characters.;;;;;;;;;;;;x
+setting_historical_characters_historical;Historical;;;;;;;;;;;;x
+setting_historical_characters_historical_tooltip;Scripted characters remain in the world and can be given titles by the alternate start generator.;;;;;;;;;;;;x
+setting_bender_density;Bender Density;;;;;;;;;;;;x
+setting_bender_density_tooltip;Controls how common bending is among generated characters in Random World and Shattered World games. Air Nomads and the Avatar are always benders.;;;;;;;;;;;;x
+setting_bender_density_historical;Historical;;;;;;;;;;;;x
+setting_bender_density_historical_tooltip;Uses the mod normal bending seeding.;;;;;;;;;;;;x
+setting_bender_density_few;Few;;;;;;;;;;;;x
+setting_bender_density_few_tooltip;About one in ten eligible adults is a bender.;;;;;;;;;;;;x
+setting_bender_density_many;Many;;;;;;;;;;;;x
+setting_bender_density_many_tooltip;About half of eligible adults are benders.;;;;;;;;;;;;x
+setting_bender_density_everyone;Everyone;;;;;;;;;;;;x
+setting_bender_density_everyone_tooltip;Every eligible adult is a bender.;;;;;;;;;;;;x
+setting_bender_density_none;None;;;;;;;;;;;;x
+setting_bender_density_none_tooltip;No benders outside the Air Nomads and the Avatar.;;;;;;;;;;;;x
+setting_nation_pool;Nation Pool;;;;;;;;;;;;x
+setting_nation_pool_tooltip;Controls which nations and religions can appear in generated worlds. Scripted characters and special portrait cultures are always excluded.;;;;;;;;;;;;x
+setting_nation_pool_all_nations;All Nations;;;;;;;;;;;;x
+setting_nation_pool_all_nations_tooltip;Earth, Fire, Air, Water and the pirates.;;;;;;;;;;;;x
+setting_nation_pool_four_nations;Four Nations;;;;;;;;;;;;x
+setting_nation_pool_four_nations_tooltip;The four nations, without the pirates.;;;;;;;;;;;;x
+setting_nation_pool_earth_fire;Earth and Fire;;;;;;;;;;;;x
+setting_nation_pool_earth_fire_tooltip;Only Earth Kingdom and Fire Nation cultures and religions.;;;;;;;;;;;;x
+setting_nation_pool_water_air;Water and Air;;;;;;;;;;;;x
+setting_nation_pool_water_air_tooltip;Only Water Tribe and Air Nomad cultures and religions.;;;;;;;;;;;;x
+setting_nation_pool_pirates_only;Pirates Only;;;;;;;;;;;;x
+setting_nation_pool_pirates_only_tooltip;Only the pirate culture and the outlaw religions.;;;;;;;;;;;;x
+setting_avatar_presence;Avatar Presence;;;;;;;;;;;;x
+setting_avatar_presence_tooltip;Controls whether the Avatar exists in Random World and Shattered World games.;;;;;;;;;;;;x
+setting_avatar_presence_historical;Historical;;;;;;;;;;;;x
+setting_avatar_presence_historical_tooltip;Leaves the normal reincarnation cycle alone. If the historical Avatar is removed, a new Avatar is born.;;;;;;;;;;;;x
+setting_avatar_presence_always;Always;;;;;;;;;;;;x
+setting_avatar_presence_always_tooltip;An Avatar always exists. If none is present after world generation, a new one is created.;;;;;;;;;;;;x
+setting_avatar_presence_none;None;;;;;;;;;;;;x
+setting_avatar_presence_none_tooltip;The Avatar is removed and no new Avatar is created.;;;;;;;;;;;;x

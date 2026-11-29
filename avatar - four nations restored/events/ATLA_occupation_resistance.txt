@@ -107,7 +107,7 @@ province_event = {
                 temporary = yes
                 rebel = yes
                 culture = ROOT
-                name = "LIBERATION"
+                name = "Liberation"
                 holder = THIS
             }
 

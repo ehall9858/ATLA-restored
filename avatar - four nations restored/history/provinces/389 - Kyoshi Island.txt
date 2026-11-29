@@ -6,14 +6,16 @@ title = c_kyoshi_island
 # Settlements
 max_settlements = 3
 
-b_kyoshi_island = castle
-b_kyoshi_warrior_lodge = city
-
 # Misc
 culture = earth_islander
-religion = followers_of_kyoshi
+religion = earth_spirituality
 terrain = hills
 
 #History
+518.2.13 = { religion = followers_of_kyoshi }
+560.12.12 = {
+	b_kyoshi_island = castle
+	b_kyoshi_warrior_lodge = city
+}
 748.6.6 = { build_wonder = statue_kyoshi }
 749.6.6 = { set_wonder_stage = 1 }

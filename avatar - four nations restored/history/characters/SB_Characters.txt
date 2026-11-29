@@ -1,6 +1,7 @@
 13000 = {
 	name = "Biegute"
 	dynasty = 765
+	father = 610455
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	509.4.6 = {
@@ -1248,6 +1249,7 @@
 13080 = {
 	name = "Kanto"
 	dynasty = 768
+	father = 610408
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	trait = earthbender
@@ -2602,6 +2604,7 @@
 13159 = {
 	name = "Abaoji"
 	dynasty = 770
+	father = 610222
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	trait = earthbender
@@ -3812,6 +3815,7 @@
 13230 = {
 	name = "Hokum"
 	dynasty = 775
+	father = 610406
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	trait = earthbender
@@ -5470,6 +5474,7 @@
 13326 = {
 	name = "Abaoji"
 	dynasty = 779
+	father = 610168
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	trait = earthbender
@@ -7148,6 +7153,7 @@
 13423 = {
 	name = "Rong"
 	dynasty = 784
+	father = 610096
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	512.7.9 = {
@@ -8782,6 +8788,7 @@
 13521 = {
 	name = "Saandu"
 	dynasty = 790
+	father = 610479
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	509.7.21 = {
@@ -9908,6 +9915,7 @@
 13600 = {
 	name = "Sha"
 	dynasty = 795
+	father = 610300
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	509.7.15 = {
@@ -10869,6 +10877,7 @@
 13678 = {
 	name = "Saandu"
 	dynasty = 799
+	father = 610249
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	trait = earthbender
@@ -12010,6 +12019,7 @@
 13745 = {
 	name = "Karu"
 	dynasty = 803
+	father = 610442
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	trait = earthbender
@@ -13337,6 +13347,7 @@
 13829 = {
 	name = "Abagha"
 	dynasty = 807
+	father = 610477
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	508.1.10 = {
@@ -14762,6 +14773,7 @@
 13919 = {
 	name = "Kaidu"
 	dynasty = 810
+	father = 610123
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	trait = earthbender
@@ -17557,6 +17569,8 @@
 14083 = {
 	name = "Dashi"
 	dynasty = 1197
+	father = 610209
+	mother = 610064
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	trait = earthbender
@@ -20201,6 +20215,7 @@
 14250 = {
 	name = "Deguang"
 	dynasty = 2293
+	father = 610434
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	510.12.9 = {
@@ -21481,6 +21496,7 @@
 14328 = {
 	name = "Hokum"
 	dynasty = 2295
+	father = 610432
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	trait = earthbender
@@ -22984,6 +23000,8 @@
 14421 = {
 	name = "Ziri"
 	dynasty = 2299
+	father = 610458
+	mother = 610216
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	514.2.1 = {
@@ -24291,6 +24309,7 @@
 14506 = {
 	name = "Rong"
 	dynasty = 2301
+	father = 610190
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	trait = earthbender
@@ -25922,6 +25941,7 @@
 14601 = {
 	name = "Kanto"
 	dynasty = 2302
+	father = 610457
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	514.5.4 = {
@@ -28301,6 +28321,7 @@
 14774 = {
 	name = "Ghashiun"
 	dynasty = 2313
+	father = 610385
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	trait = earthbender
@@ -29799,6 +29820,7 @@
 14867 = {
 	name = "Songzan"
 	dynasty = 2316
+	father = 610240
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	trait = earthbender
@@ -31203,6 +31225,7 @@
 14949 = {
 	name = "Asfru"
 	dynasty = 2319
+	father = 610414
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	trait = earthbender
@@ -32433,6 +32456,7 @@
 15021 = {
 	name = "Jin-Wei"
 	dynasty = 2326
+	father = 610225
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	trait = earthbender
@@ -33662,6 +33686,7 @@
 15096 = {
 	name = "Songyanan"
 	dynasty = 2329
+	father = 610000
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	trait = earthbender
@@ -35197,6 +35222,7 @@
 15186 = {
 	name = "Jin-Wei"
 	dynasty = 2334
+	father = 610241
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	trait = earthbender
@@ -36600,6 +36626,7 @@
 15269 = {
 	name = "Karu"
 	dynasty = 2339
+	father = 610120
 	religion = "children_of_si_wong"
 	culture = "sandbender_culture"
 	trait = earthbender

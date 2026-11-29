@@ -8186,6 +8186,12 @@ character_event = {
 		}
 		if = {
 			limit = {
+				trait = master_bender
+			}
+			try_become_legendary_bender_effect = yes
+		}
+		if = {
+			limit = {
 				trait = competent_bender
 			}
 			remove_trait = competent_bender 
@@ -9212,6 +9218,12 @@ character_event = {
 			}
 			try_become_master_bender_effect = yes
 			# The grandmasters push a rare bender past the rank itself.
+			try_become_legendary_bender_effect = yes
+		}
+		if = {
+			limit = {
+				trait = master_bender
+			}
 			try_become_legendary_bender_effect = yes
 		}
 		if = {

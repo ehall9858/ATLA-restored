@@ -1,0 +1,506 @@
+namespace = ATLAK
+
+
+character_event = {
+	id = ATLAK.1
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		ai = no
+		year = 555
+		NOT = { has_global_flag = chin_555_choice }
+		any_character = {
+			character = 40
+			is_alive = yes
+			is_adult = yes
+		}
+	}
+
+	immediate = {
+		set_global_flag = chin_555_choice
+		any_character = {
+			limit = { character = 40 }
+			character_event = { id = ATLAK.2 days = 1 }
+		}
+	}
+}
+
+character_event = {
+	id = ATLAK.2
+	title = ATLAK_2_TITLE
+	desc = ATLAK_2_DESC
+	picture = GFX_evt_battle_finnish_pagan
+	border = GFX_event_normal_frame_war
+	is_triggered_only = yes
+
+	option = {
+		name = ATLAK_2_OPT_A
+		ai_chance = { factor = 80 }
+		set_character_flag = chin_takes_aikou
+		d_yanbian = {
+			holder_scope = {
+				ROOT = {
+					war = {
+						casus_belli = chin_yanbian_war
+						target = PREV
+						thirdparty_title = d_yanbian
+					}
+				}
+			}
+		}
+	}
+
+	option = {
+		name = ATLAK_2_OPT_B
+		ai_chance = { factor = 20 }
+	}
+}
+
+character_event = {
+	id = ATLAK.3
+	title = ATLAK_3_TITLE
+	desc = ATLAK_3_DESC
+	picture = GFX_evt_battle_finnish_pagan
+	border = GFX_event_normal_frame_war
+	is_triggered_only = yes
+
+	option = {
+		name = ATLAK_3_OPT_A
+		ai_chance = { factor = 60 }
+		set_character_flag = chin_march_on_ba_sing_se
+		k_earth_kingdom = {
+			holder_scope = {
+				ROOT = {
+					war = {
+						casus_belli = chin_march_on_ba_sing_se
+						target = PREV
+						thirdparty_title = k_earth_kingdom
+					}
+				}
+			}
+		}
+	}
+
+	option = {
+		name = ATLAK_3_OPT_B
+		ai_chance = { factor = 40 }
+		set_character_flag = chin_duel_avatar
+		set_global_flag = chin_marched_south
+		any_character = {
+			limit = {
+				is_avatar_trigger = yes
+				is_alive = yes
+				NOT = { has_character_flag = avatar_unrevealed }
+			}
+			character_event = { id = ATLAK.9 days = 1 }
+		}
+	}
+}
+
+character_event = {
+	id = ATLAK.4
+	title = ATLAK_4_TITLE
+	desc = ATLAK_4_DESC
+	picture = GFX_evt_battle_finnish_pagan
+	border = GFX_event_normal_frame_war
+	is_triggered_only = yes
+
+	option = {
+		name = ATLAK_4_OPT
+		character_event = { id = ATLAK.5 days = 1 }
+	}
+}
+
+character_event = {
+	id = ATLAK.5
+	title = ATLAK_5_TITLE
+	desc = ATLAK_5_DESC
+	picture = GFX_evt_battle_finnish_pagan
+	border = GFX_event_normal_frame_war
+	is_triggered_only = yes
+
+	immediate = {
+		389 = {
+			build_holding = { type = castle }
+			build_holding = { type = city }
+		}
+		any_character = {
+			limit = { character = 34 }
+			c_kyoshi_island = { grant_title = PREV }
+			d_kyoshi_island = { grant_title = PREV }
+		}
+		any_character = {
+			limit = {
+				is_avatar_trigger = yes
+				is_alive = yes
+				NOT = { has_character_flag = avatar_unrevealed }
+			}
+			character_event = { id = ATLAK.10 days = 1 }
+		}
+	}
+
+	option = {
+		name = ATLAK_5_OPT
+		character_event = { id = ATLAK.6 days = 1 }
+	}
+}
+
+character_event = {
+	id = ATLAK.6
+	title = ATLAK_6_TITLE
+	desc = ATLAK_6_DESC
+	picture = GFX_evt_battle_finnish_pagan
+	border = GFX_event_normal_frame_war
+	is_triggered_only = yes
+
+	option = {
+		name = ATLAK_6_OPT_A
+		random_list = {
+			90 = {
+				character_event = { id = ATLAK.7 }
+			}
+			10 = {
+				character_event = { id = ATLAK.8 }
+			}
+		}
+	}
+
+	option = {
+		name = ATLAK_6_OPT_B
+		prestige = -200
+		any_character = {
+			limit = {
+				is_avatar_trigger = yes
+				is_alive = yes
+				NOT = { has_character_flag = avatar_unrevealed }
+			}
+			character_event = { id = ATLAK.14 days = 1 }
+		}
+	}
+}
+
+character_event = {
+	id = ATLAK.7
+	hide_window = yes
+	is_triggered_only = yes
+
+	immediate = {
+		set_global_flag = chin_succession_done
+		336 = {
+			build_wonder = statue_chin
+			set_wonder_stage = 1
+		}
+		any_vassal = {
+			set_defacto_liege = THIS
+		}
+		e_chin_empire = {
+			unsafe_destroy_landed_title = THIS
+			activate_title = { title = THIS status = no }
+		}
+
+		any_character = {
+			limit = {
+				character = 29966
+				is_alive = yes
+			}
+			c_garsai = { grant_title = PREV }
+			k_northern_chin = { grant_title = PREV }
+			set_defacto_liege = THIS
+
+			c_chailangu = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_gaoqing = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_han_tui = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_jinyingu = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_qingshan = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_shijian = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_wulong_forest = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_xikou = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_zhuwuzhen = { holder_scope = { set_defacto_liege = PREVPREV } }
+			d_yantai = { holder_scope = { set_defacto_liege = PREVPREV } }
+		}
+
+		any_character = {
+			limit = {
+				character = 38990
+				is_alive = yes
+			}
+			c_chin = {
+				grant_title = PREV
+				set_name = "Chin"
+				adjective = COUNTY_CHIN_ADJ
+				location = { set_name = "Chin" }
+			}
+			k_southern_chin = { grant_title = PREV }
+			set_defacto_liege = THIS
+
+			c_biena = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_dashan = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_lale = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_manlincun = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_mojiang = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_najiu = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_shangwan = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_shani = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_xinzhai = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_zhudao = { holder_scope = { set_defacto_liege = PREVPREV } }
+			d_changan = { holder_scope = { set_defacto_liege = PREVPREV } }
+		}
+
+		any_character = {
+			limit = {
+				character = 42083
+				is_alive = yes
+			}
+			c_huanglvezhen = { grant_title = PREV }
+			d_boluo = { grant_title = PREV }
+			k_eastern_chin = { grant_title = PREV }
+			set_defacto_liege = THIS
+
+			c_chenping = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_qingjian = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_renxin = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_suixi = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_tongdoa = { holder_scope = { set_defacto_liege = PREVPREV } }
+			d_tongdoa = { holder_scope = { set_defacto_liege = PREVPREV } }
+		}
+
+		any_player = {
+			limit = { NOT = { character = ROOT } }
+			character_event = { id = ATLAK.11 days = 1 }
+			character_event = { id = ATLAK.13 days = 1 }
+		}
+		any_character = {
+			limit = { character = 29966 }
+			character_event = { id = ATLAK.11 days = 2 }
+			character_event = { id = ATLAK.13 days = 2 }
+		}
+
+		death = {
+			death_reason = death_murder_fall
+			killer = 34
+		}
+	}
+}
+
+character_event = {
+	id = ATLAK.8
+	hide_window = yes
+	is_triggered_only = yes
+
+	immediate = {
+		create_bloodline = { type = the_unbroken_bloodline }
+		prestige = 500
+		any_player = {
+			character_event = { id = ATLAK.12 days = 1 }
+		}
+	}
+}
+
+character_event = {
+	id = ATLAK.9
+	title = ATLAK_9_TITLE
+	desc = ATLAK_9_DESC
+	picture = GFX_evt_battle_finnish_pagan
+	border = GFX_event_normal_frame_war
+	is_triggered_only = yes
+
+	option = {
+		name = ATLAK_9_OPT_A
+		set_global_flag = kyoshi_split_sea
+		any_character = {
+			limit = {
+				character = 40
+				is_alive = yes
+			}
+			character_event = { id = ATLAK.5 days = 1 }
+		}
+	}
+
+	option = {
+		name = ATLAK_9_OPT_B
+		set_global_flag = chin_avatar_duel
+		save_event_target_as = combatant_1
+		any_character = {
+			limit = {
+				character = 40
+				is_alive = yes
+			}
+			set_character_flag = add_duel_xp
+			save_event_target_as = combatant_2
+		}
+		set_character_flag = deadly_duel@event_target:combatant_2
+		character_event = { id = HFP.10096 days = 2 }
+	}
+}
+
+character_event = {
+	id = ATLAK.10
+	title = ATLAK_10_TITLE
+	desc = ATLAK_10_DESC
+	picture = GFX_evt_battle_finnish_pagan
+	border = GFX_event_normal_frame_war
+	is_triggered_only = yes
+
+	option = {
+		name = ATLAK_10_OPT
+	}
+}
+
+character_event = {
+	id = ATLAK.11
+	title = ATLAK_11_TITLE
+	desc = ATLAK_11_DESC
+	picture = GFX_evt_battle_finnish_pagan
+	border = GFX_event_normal_frame_war
+	is_triggered_only = yes
+
+	option = {
+		name = ATLAK_11_OPT
+	}
+}
+
+character_event = {
+	id = ATLAK.12
+	title = ATLAK_12_TITLE
+	desc = ATLAK_12_DESC
+	picture = GFX_evt_battle_finnish_pagan
+	border = GFX_event_normal_frame_war
+	is_triggered_only = yes
+
+	option = {
+		name = ATLAK_12_OPT
+	}
+}
+
+character_event = {
+	id = ATLAK.13
+	title = ATLAK_13_TITLE
+	desc = ATLAK_13_DESC
+	picture = GFX_evt_battle_finnish_pagan
+	border = GFX_event_normal_frame_war
+	is_triggered_only = yes
+
+	option = {
+		name = ATLAK_13_OPT
+	}
+}
+
+character_event = {
+	id = ATLAK.14
+	title = ATLAK_14_TITLE
+	desc = ATLAK_14_DESC
+	picture = GFX_evt_battle_finnish_pagan
+	border = GFX_event_normal_frame_war
+	is_triggered_only = yes
+
+	option = {
+		name = ATLAK_14_OPT
+	}
+}
+
+character_event = {
+	id = ATLAK.15
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		character = 40
+		has_global_flag = chin_avatar_duel
+		NOT = { has_global_flag = chin_succession_done }
+	}
+
+	immediate = {
+		set_global_flag = chin_succession_done
+
+		336 = {
+			build_wonder = statue_chin
+			set_wonder_stage = 1
+		}
+
+		any_vassal = {
+			set_defacto_liege = THIS
+		}
+		e_chin_empire = {
+			unsafe_destroy_landed_title = THIS
+			activate_title = { title = THIS status = no }
+		}
+
+		any_character = {
+			limit = {
+				character = 29966
+				is_alive = yes
+			}
+			c_garsai = { grant_title = PREV }
+			k_northern_chin = { grant_title = PREV }
+			set_defacto_liege = THIS
+
+			c_chailangu = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_gaoqing = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_han_tui = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_jinyingu = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_qingshan = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_shijian = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_wulong_forest = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_xikou = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_zhuwuzhen = { holder_scope = { set_defacto_liege = PREVPREV } }
+			d_yantai = { holder_scope = { set_defacto_liege = PREVPREV } }
+		}
+
+		any_character = {
+			limit = {
+				character = 38990
+				is_alive = yes
+			}
+			c_chin = {
+				grant_title = PREV
+				set_name = "Chin"
+				adjective = COUNTY_CHIN_ADJ
+				location = { set_name = "Chin" }
+			}
+			k_southern_chin = { grant_title = PREV }
+			set_defacto_liege = THIS
+
+			c_biena = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_dashan = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_lale = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_manlincun = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_mojiang = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_najiu = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_shangwan = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_shani = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_xinzhai = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_zhudao = { holder_scope = { set_defacto_liege = PREVPREV } }
+			d_changan = { holder_scope = { set_defacto_liege = PREVPREV } }
+		}
+
+		any_character = {
+			limit = {
+				character = 42083
+				is_alive = yes
+			}
+			c_huanglvezhen = { grant_title = PREV }
+			d_boluo = { grant_title = PREV }
+			k_eastern_chin = { grant_title = PREV }
+			set_defacto_liege = THIS
+
+			c_chenping = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_qingjian = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_renxin = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_suixi = { holder_scope = { set_defacto_liege = PREVPREV } }
+			c_tongdoa = { holder_scope = { set_defacto_liege = PREVPREV } }
+			d_tongdoa = { holder_scope = { set_defacto_liege = PREVPREV } }
+		}
+
+		any_player = {
+			limit = { NOT = { character = ROOT } }
+			character_event = { id = ATLAK.11 days = 1 }
+			character_event = { id = ATLAK.13 days = 1 }
+		}
+		any_character = {
+			limit = { character = 29966 }
+			character_event = { id = ATLAK.11 days = 2 }
+			character_event = { id = ATLAK.13 days = 2 }
+		}
+	}
+}

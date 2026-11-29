@@ -1630,6 +1630,8 @@ character_event = {
 			NOT = { is_inaccessible_trigger = yes }
 		}
 		NOT = { has_character_flag = kidnap_attempt }
+		is_plot_active = no
+		plot_power >= 0.5
 		OR = {
 			is_ruler = yes
 			plot_target_char = {
@@ -4080,7 +4082,7 @@ character_event = {
 		if = {
 			limit = {
 				is_ruler = no
-				is_liege_or_above = FROM
+				is_vassal_or_below_of = FROM
 			}
 			banish = yes
 		}

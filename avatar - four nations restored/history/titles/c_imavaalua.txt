@@ -1,3 +1,15 @@
+440.1.1 = {
+	holder = 600141
+	law = succ_primogeniture
+	law = law_voting_power_1
+	law = war_voting_power_1
+	law = revoke_title_voting_power_1
+	law = imprison_voting_power_1
+	law = execution_voting_power_1
+}
+475.1.1 = {
+	holder = 610144
+}
 510.9.15 = {
 	holder = 4240
 	law = succ_primogeniture

@@ -12,9 +12,10 @@ b_naze_anata = tribal
 
 # Misc
 culture = northern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 620.3.13 = { religion = earth_spirituality }
 620.3.13 = { b_yuiitsu = temple }
 653.5.8 = { b_naze_anata = castle }

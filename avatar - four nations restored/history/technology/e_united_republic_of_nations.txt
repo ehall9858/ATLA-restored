@@ -11,6 +11,11 @@ technology = {
 		d_gangxi
 		d_haiyang
 	}
+	440 = {
+		military = 1.0
+		economy = 1.0
+		culture = 1.0
+	}
 	560 = {
 		military = 1.5
 		economy = 1.5

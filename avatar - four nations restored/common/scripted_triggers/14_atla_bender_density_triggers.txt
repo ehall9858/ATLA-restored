@@ -1,0 +1,12 @@
+# Bender Density alternate-start helpers.
+#
+# The generated-world bender pass (ATLAAS.2) only considers adults who are not
+# already benders, not Air Nomads (who are always benders) and not the Avatar.
+
+atla_bender_density_candidate_trigger = {
+	is_alive = yes
+	age >= 14
+	NOT = { is_any_bender_trigger = yes }
+	NOT = { is_air_nomad_bender_culture_trigger = yes }
+	NOT = { is_avatar_trigger = yes }
+}

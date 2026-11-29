@@ -165,6 +165,29 @@ is_avatar_trigger = {
     }
 }
 
+is_canon_avatar_trigger = {
+    OR = {
+        character = 39
+        character = 38
+        character = 34
+        character = 3
+        character = 59
+        character = 87
+        character = 56
+        trait = canon_character
+        has_character_flag = is_kyoshi
+        has_character_flag = is_roku
+        has_character_flag = is_aang
+        has_character_flag = is_korra
+    }
+}
+
+is_canon_avatar_protected_trigger = {
+    has_game_rule = { name = canon_deaths value = on }
+    is_canon_avatar_trigger = yes
+    NOT = { has_character_flag = avatar_generated_canon }
+}
+
 has_flying_pet_or_artifact_trigger = {
     any_artifact = {
         OR = {

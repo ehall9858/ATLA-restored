@@ -43,6 +43,18 @@ character_event = { #Sprinkle the warrior ladder across the world at game start
 			}
 			grant_starting_warrior_tier_effect = yes
 		}
+		# Anyone who is a bender must not keep a seeded rank, even if the
+		# element trait arrived after the candidate check.
+		any_character = {
+			limit = {
+				is_any_bender_trigger = yes
+				has_warrior_tier_trigger = yes
+			}
+			remove_trait = atla_fighter
+			remove_trait = atla_warrior
+			remove_trait = atla_master
+			remove_trait = atla_grandmaster
+		}
 	}
 }
 
@@ -52,11 +64,11 @@ character_event = { #Strip warrior ranks from anyone who was already a bender
 	is_triggered_only = yes
 
 	trigger = {
-		NOT = { has_global_flag = atla_warrior_bender_cleanup }
+		NOT = { has_global_flag = atla_warrior_bender_cleanup_v2 }
 	}
 
 	immediate = {
-		set_global_flag = atla_warrior_bender_cleanup
+		set_global_flag = atla_warrior_bender_cleanup_v2
 		any_character = {
 			limit = {
 				is_any_bender_trigger = yes
@@ -120,6 +132,7 @@ character_event = { #Won battle - a lesson learned
 
 	trigger = {
 		NOT = { is_any_bender_trigger = yes }
+		NOT = { is_air_nomad_bender_culture_trigger = yes }
 		NOT = { trait = incapable }
 		NOT = { trait = atla_grandmaster }
 	}
@@ -138,6 +151,7 @@ character_event = { #Lost battle - hard experience is still experience
 
 	trigger = {
 		NOT = { is_any_bender_trigger = yes }
+		NOT = { is_air_nomad_bender_culture_trigger = yes }
 		NOT = { trait = incapable }
 		NOT = { trait = atla_grandmaster }
 	}
@@ -158,6 +172,7 @@ character_event = { #The ambition's yearly training opportunity
 	trigger = {
 		has_ambition = obj_master_my_weapon
 		NOT = { is_any_bender_trigger = yes }
+		NOT = { is_air_nomad_bender_culture_trigger = yes }
 		NOT = { trait = atla_grandmaster }
 		NOT = { trait = incapable }
 		prisoner = no

@@ -1,0 +1,158 @@
+namespace = atla_jasmine
+
+character_event = {
+	id = atla_jasmine.1
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		NOT = { has_global_flag = atla_jasmine_house_elements_set }
+	}
+
+	immediate = {
+		set_global_flag = atla_jasmine_house_elements_set
+		any_title = {
+			limit = { title = d_jasmine_island }
+			holder_scope = {
+				character_event = { id = atla_jasmine.2 days = 3 }
+			}
+		}
+	}
+}
+
+character_event = {
+	id = atla_jasmine.2
+	hide_window = yes
+	is_triggered_only = yes
+
+	immediate = {
+		any_title = {
+			limit = { title = d_jasmine_island }
+			holder_scope = {
+
+				if = {
+					limit = { dynasty = 9013 }
+					atla_jasmine_fu_effect = yes
+				}
+
+				any_courtier = {
+					limit = {
+						OR = {
+							dynasty = 9000
+							dynasty = 9013
+							dynasty = 9014
+							dynasty = 9015
+							dynasty = 9016
+						}
+					}
+					culture = jasmine_islander
+					set_graphical_culture = jasmine_islander
+				}
+
+				any_vassal = {
+					limit = { dynasty = 9013 }
+					atla_jasmine_fu_effect = yes
+					any_courtier = {
+						limit = { dynasty = 9013 }
+						atla_jasmine_fu_effect = yes
+					}
+				}
+
+				any_vassal = {
+					limit = { dynasty = 9014 }
+					atla_jasmine_jin_effect = yes
+					any_courtier = {
+						limit = { dynasty = 9014 }
+						atla_jasmine_jin_effect = yes
+					}
+				}
+
+				any_vassal = {
+					limit = { dynasty = 9015 }
+					atla_jasmine_qi_effect = yes
+					any_courtier = {
+						limit = { dynasty = 9015 }
+						atla_jasmine_qi_effect = yes
+					}
+				}
+
+				any_vassal = {
+					limit = {
+						OR = {
+							dynasty = 9000
+							dynasty = 9016
+						}
+					}
+					culture = jasmine_islander
+					set_graphical_culture = jasmine_islander
+					any_courtier = {
+						limit = {
+							OR = {
+								dynasty = 9000
+								dynasty = 9016
+							}
+						}
+						culture = jasmine_islander
+						set_graphical_culture = jasmine_islander
+					}
+				}
+
+				any_vassal = {
+					culture = jasmine_islander
+					set_graphical_culture = jasmine_islander
+				}
+			}
+		}
+	}
+}
+
+character_event = {
+	id = atla_jasmine.3
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		OR = {
+			dynasty = 9000
+			dynasty = 9013
+			dynasty = 9014
+			dynasty = 9015
+			dynasty = 9016
+		}
+	}
+
+	immediate = {
+		if = {
+			limit = { dynasty = 9013 }
+			atla_jasmine_fu_effect = yes
+		}
+		if = {
+			limit = { dynasty = 9014 }
+			atla_jasmine_jin_effect = yes
+		}
+		if = {
+			limit = { dynasty = 9015 }
+			atla_jasmine_qi_effect = yes
+		}
+		if = {
+			limit = {
+				OR = {
+					dynasty = 9000
+					dynasty = 9016
+				}
+			}
+			culture = jasmine_islander
+			set_graphical_culture = jasmine_islander
+		}
+	}
+}
+
+character_event = {
+	id = atla_jasmine.4
+	hide_window = yes
+	is_triggered_only = yes
+
+	immediate = {
+		character_event = { id = atla_jasmine.2 }
+	}
+}

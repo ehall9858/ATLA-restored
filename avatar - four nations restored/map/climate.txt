@@ -52,7 +52,7 @@ mild_winter = {
 	# Dongfang
 	153 154 155 156 157 158
 	# Earth Islands
-	389
+	389 685
 	# Fire Islands
 	105 106 107 108
 	# Fire Nation

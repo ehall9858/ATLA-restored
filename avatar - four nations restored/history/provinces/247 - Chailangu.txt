@@ -13,9 +13,10 @@ b_taihe = castle
 
 # Misc
 culture = northern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 637.8.12 = { religion = earth_spirituality }
 637.8.12 = { b_daxing_2 = temple }
 788.3.4 = { culture = colonial }

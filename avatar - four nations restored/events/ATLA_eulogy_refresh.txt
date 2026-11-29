@@ -1,0 +1,17 @@
+namespace = atla_eulogy
+
+# Keeps the eulogy data (path, origin, living children) up to date while the
+# Avatar is alive, so the death event never has to read a dead character.
+character_event = {
+	id = atla_eulogy.1
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		is_avatar_trigger = yes
+	}
+
+	immediate = {
+		atla_eulogy_setup_effect = yes
+	}
+}

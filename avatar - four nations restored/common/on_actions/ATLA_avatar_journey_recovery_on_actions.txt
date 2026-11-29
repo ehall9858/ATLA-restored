@@ -4,5 +4,6 @@
 on_yearly_pulse = {
 	events = {
 		atla_avatar_recovery.1 # unsticks an abandoned element-training chain
+		atla_avatar_recovery.2
 	}
 }

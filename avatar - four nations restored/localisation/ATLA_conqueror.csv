@@ -1,0 +1,18 @@
+atla_claim_the_mantle;Claim the Mantle of the Conqueror;;;;;;;;;;x
+atla_claim_the_mantle_desc;Proclaim yourself the Conqueror. You will take up the Way of the Conqueror, raise a host, and win the right to take land by force. Your sons will divide what you leave behind unless you hold Ba Sing Se.;;;;;;;;;;x
+atla_claim_the_mantle_requires_xin;Hold at least two kingdom titles that are de jure part of Greater Xin;;;;;;;;;;x
+atla_conqueror.1.desc;The old stories speak of Chin, who came within a breath of the Earth Throne. That road is open again, and your name could stand beside his. Take up the mantle and the world becomes a prize to be taken.;;;;;;;;;;x
+atla_conqueror.2.desc;You cast aside the faith of your fathers and take up the Way of the Conqueror. The host gathers, the fleets are readied, and the world takes note.;;;;;;;;;;x
+atla_conqueror.10.desc;Word of your conquests has reached the Avatar. The bridge between worlds has turned their eyes upon you, and the spirits are uneasy.;;;;;;;;;;x
+atla_conqueror.20.desc;The Avatar has named you a danger to the balance. Your vassals whisper, your neighbours arm, and the world braces for what you will do next.;;;;;;;;;;x
+atla_conqueror_accept;Take up the mantle;;;;;;;;;;x
+atla_conqueror_refuse;Not yet;;;;;;;;;;x
+atla_conqueror_acknowledge;So be it;;;;;;;;;;x
+atla_claim_earth_kingdom;Claim the Earth King Title;;;;;;;;;;x
+atla_claim_earth_kingdom_desc;You hold Ba Sing Se. Claim the Earth Throne itself.;;;;;;;;;;x
+CB_CONQUEROR_DUCHY;Conquer Duchy;;;;;;;;;;x
+WAR_CONQUEROR_DUCHY;Conquest of a Duchy;;;;;;;;;;x
+CB_CONQUEROR_KINGDOM;Conquer Kingdom;;;;;;;;;;x
+WAR_CONQUEROR_KINGDOM;Conquest of a Kingdom;;;;;;;;;;x
+conqueror_mantle;Conqueror;;;;;;;;;;;x
+conqueror_mantle_desc;This ruler has taken up the mantle of the Conqueror. The world is a prize to be taken, and only the strong have the right to rule it.;;;;;;;;;;;x

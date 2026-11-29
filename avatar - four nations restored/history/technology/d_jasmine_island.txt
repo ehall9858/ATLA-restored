@@ -1,0 +1,34 @@
+technology = {
+	titles = {
+		d_jasmine_island
+	}
+	440 = {
+		military = 0.5
+		economy = 0.5
+		culture = 0.5
+		TECH_NAVAL = 1.5
+	}
+	560 = {
+		military = 1.0
+		economy = 1.0
+		culture = 1.0
+		TECH_NAVAL = 2.0
+	}
+	720 = {
+		military = 2.0
+		economy = 2.0
+		culture = 2.0
+		TECH_NAVAL = 3.0
+	}
+	1000 = {
+		military = 5.0
+		economy = 5.6
+		culture = 5.6
+		TECH_NAVAL = 6.0
+	}
+	1100 = {
+		military = 7.5
+		economy = 7.5
+		culture = 7.5
+	}
+}

@@ -1,0 +1,43 @@
+namespace = atla_firerule
+
+# Reverts the regional Fire cultures to the original single Fire Islander
+# culture when the game rule is set to Original.
+character_event = {
+	id = atla_firerule.1
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		has_game_rule = {
+			name = atla_fire_cultures
+			value = original
+		}
+	}
+
+	immediate = {
+		any_province = {
+			limit = {
+				OR = {
+					culture = ember_islander
+					culture = tenri_culture
+					culture = shimane_culture
+					culture = hono_islander
+					culture = far_islander
+				}
+			}
+			culture = fire_islander
+		}
+		any_character = {
+			limit = {
+				OR = {
+					culture = ember_islander
+					culture = tenri_culture
+					culture = shimane_culture
+					culture = hono_islander
+					culture = far_islander
+				}
+			}
+			culture = fire_islander
+		}
+	}
+}

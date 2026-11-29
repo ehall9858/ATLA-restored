@@ -13,7 +13,7 @@ b_haizimen = tribal
 #b_shiqing = city
 
 # Misc
-culture = fire_islander
+culture = tenri_culture
 religion = fire_spirituality
 
 #History

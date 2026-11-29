@@ -1,3 +1,14 @@
+440.1.1 = {
+	holder = 600408
+	liege = d_shuhon_island
+	law = law_voting_power_1
+	law = war_voting_power_1
+	law = revoke_title_voting_power_1
+	law = execution_voting_power_1
+}
+475.1.1 = {
+	holder = 610411
+}
 508.2.17 = {
 	holder = 9917
 	law = law_voting_power_1

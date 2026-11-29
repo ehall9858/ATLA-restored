@@ -1,4 +1,4 @@
-max_provinces = 685
+max_provinces = 686
 definitions = "definition.csv"
 provinces = "provinces.bmp"
 positions = "positions.txt"

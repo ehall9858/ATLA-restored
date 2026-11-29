@@ -42,33 +42,37 @@ character_event = {
         name = avatar_focus.1.a
         ai_chance = { factor = 10 modifier = { factor = 3 trait = zealous } modifier = { factor = 2 trait = just } modifier = { factor = 2 trait = charitable } modifier = { factor = 2 trait = patient } modifier = { factor = 3 learning = 12 } }
         add_trait = spiritually_focused_avatar
-        change_variable = { which = spirit_focus value = 1 }
+        hidden_tooltip = { change_variable = { which = spirit_focus value = 1 } }
         set_character_flag = avatar_focus_chosen
         clr_character_flag = avatar_focus_choice_pending
+        resume_auto_focus_effect = yes
     }
     option = {
         name = avatar_focus.1.b
         ai_chance = { factor = 10 modifier = { factor = 3 trait = ambitious } modifier = { factor = 2 trait = just } modifier = { factor = 2 trait = diligent } modifier = { factor = 3 diplomacy = 12 } modifier = { factor = 2 stewardship = 10 } }
         add_trait = politically_focused_avatar
-        change_variable = { which = political_focus value = 1 }
+        hidden_tooltip = { change_variable = { which = political_focus value = 1 } }
         set_character_flag = avatar_focus_chosen
         clr_character_flag = avatar_focus_choice_pending
+        resume_auto_focus_effect = yes
     }
     option = {
         name = avatar_focus.1.c
         ai_chance = { factor = 10 modifier = { factor = 3 trait = brave } modifier = { factor = 2 trait = kind } modifier = { factor = 2 trait = gregarious } modifier = { factor = 3 diplomacy = 10 } }
         add_trait = wandering_avatar
-        change_variable = { which = wandering_focus value = 1 }
+        hidden_tooltip = { change_variable = { which = wandering_focus value = 1 } }
         set_character_flag = avatar_focus_chosen
         clr_character_flag = avatar_focus_choice_pending
+        resume_auto_focus_effect = yes
     }
     option = {
         name = avatar_focus.1.d
         ai_chance = { factor = 10 modifier = { factor = 3 trait = brave } modifier = { factor = 3 trait = wroth } modifier = { factor = 2 trait = ambitious } modifier = { factor = 3 martial = 12 } }
         add_trait = martial_avatar
-        change_variable = { which = martial_focus value = 1 }
+        hidden_tooltip = { change_variable = { which = martial_focus value = 1 } }
         set_character_flag = avatar_focus_chosen
         clr_character_flag = avatar_focus_choice_pending
+        resume_auto_focus_effect = yes
     }
 }
 
@@ -126,8 +130,8 @@ character_event = {
     option = {
         name = avatar_focus.20.a
         piety = 40
-        set_variable = { which = avatar_focus_activity_count value = 1 }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
     option = {
@@ -135,6 +139,7 @@ character_event = {
         add_character_modifier = { name = avatar_focus_inner_peace duration = 365 }
         piety = 20
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
 }
@@ -151,6 +156,7 @@ character_event = {
         prestige = 40
         add_character_modifier = { name = avatar_focus_diplomatic_momentum duration = 365 }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
     option = {
@@ -158,6 +164,7 @@ character_event = {
         add_character_modifier = { name = avatar_focus_orderly_governance duration = 365 }
         prestige = 20
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
 }
@@ -175,6 +182,7 @@ character_event = {
         piety = 15
         add_character_modifier = { name = avatar_focus_people_first duration = 365 }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
     option = {
@@ -182,6 +190,7 @@ character_event = {
         add_character_modifier = { name = avatar_focus_worldly_insight duration = 365 }
         prestige = 20
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
 }
@@ -198,6 +207,7 @@ character_event = {
         add_character_modifier = { name = avatar_focus_combat_discipline duration = 365 }
         prestige = 25
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
     option = {
@@ -206,6 +216,7 @@ character_event = {
         prestige = 15
         piety = 10
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
 }
@@ -272,6 +283,22 @@ character_event = {
             set_variable = { which = avatar_focus_rank value = 2 }
             character_event = { id = avatar_focus.205 }
         }
+        if = {
+            limit = {
+                has_character_flag = avatar_focus_auto
+                is_incapable = no
+                NOT = { prisoner = yes }
+                has_character_flag = avatar_focus_chosen
+                NOT = { check_variable = { which = avatar_focus_rank value = 5 } }
+                OR = {
+                    trait = spiritually_focused_avatar
+                    trait = politically_focused_avatar
+                    trait = wandering_avatar
+                    trait = martial_avatar
+                }
+            }
+            auto_pursue_avatar_focus_effect = yes
+        }
     }
 }
 
@@ -302,6 +329,7 @@ character_event = {
     is_triggered_only = yes
     trigger = {
         trait = fullyrealisedavatar
+        NOT = { has_character_flag = avatar_focus_auto }
         OR = {
             trait = spiritually_focused_avatar
             trait = politically_focused_avatar
@@ -837,12 +865,14 @@ character_event = {
         prestige = 35
         add_character_modifier = { name = avatar_focus_combat_discipline duration = 365 }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
     option = {
         name = avatar_focus.124.b
         add_character_modifier = { name = avatar_focus_shared_training duration = 365 }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
         character_event = { id = avatar_focus.125 days = 7 }
     }
@@ -909,6 +939,7 @@ character_event = {
         piety = 25
         add_character_modifier = { name = avatar_focus_inner_peace duration = 365 }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
     option = {
@@ -922,6 +953,7 @@ character_event = {
             }
         }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
 }
@@ -939,6 +971,7 @@ character_event = {
         prestige = 15
         add_character_modifier = { name = avatar_focus_orderly_governance duration = 365 }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
     option = {
@@ -952,6 +985,7 @@ character_event = {
             }
         }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
 }
@@ -969,6 +1003,7 @@ character_event = {
         prestige = 15
         add_character_modifier = { name = avatar_focus_people_first duration = 365 }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
     option = {
@@ -982,6 +1017,7 @@ character_event = {
             }
         }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
 }
@@ -999,6 +1035,7 @@ character_event = {
         piety = 25
         add_character_modifier = { name = avatar_focus_inner_peace duration = 365 }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
     option = {
@@ -1006,6 +1043,7 @@ character_event = {
         piety = 15
         add_character_modifier = { name = avatar_focus_worldly_insight duration = 365 }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
 }
@@ -1023,6 +1061,7 @@ character_event = {
         prestige = 25
         add_character_modifier = { name = avatar_focus_diplomatic_momentum duration = 365 }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
     option = {
@@ -1030,6 +1069,7 @@ character_event = {
         prestige = 15
         add_character_modifier = { name = avatar_focus_orderly_governance duration = 365 }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
 }
@@ -1048,6 +1088,7 @@ character_event = {
         prestige = 10
         add_character_modifier = { name = avatar_focus_people_first duration = 365 }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
     option = {
@@ -1055,6 +1096,7 @@ character_event = {
         prestige = 15
         add_character_modifier = { name = avatar_focus_worldly_insight duration = 365 }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
 }
@@ -1072,6 +1114,7 @@ character_event = {
         prestige = 20
         add_character_modifier = { name = avatar_focus_combat_discipline duration = 365 }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
     option = {
@@ -1079,6 +1122,7 @@ character_event = {
         prestige = 15
         add_character_modifier = { name = avatar_focus_shared_training duration = 365 }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
 }
@@ -1141,6 +1185,7 @@ character_event = {
         set_variable = { which = avatar_focus_rank value = 1 }
         set_variable = { which = avatar_focus_progress value = 0 }
         add_character_modifier = { name = avatar_focus_change_cooldown duration = 1825 }
+        resume_auto_focus_effect = yes
     }
     option = {
         name = avatar_focus.2.b
@@ -1153,6 +1198,7 @@ character_event = {
         set_variable = { which = avatar_focus_rank value = 1 }
         set_variable = { which = avatar_focus_progress value = 0 }
         add_character_modifier = { name = avatar_focus_change_cooldown duration = 1825 }
+        resume_auto_focus_effect = yes
     }
     option = {
         name = avatar_focus.2.c
@@ -1165,6 +1211,7 @@ character_event = {
         set_variable = { which = avatar_focus_rank value = 1 }
         set_variable = { which = avatar_focus_progress value = 0 }
         add_character_modifier = { name = avatar_focus_change_cooldown duration = 1825 }
+        resume_auto_focus_effect = yes
     }
     option = {
         name = avatar_focus.2.d
@@ -1177,6 +1224,7 @@ character_event = {
         set_variable = { which = avatar_focus_rank value = 1 }
         set_variable = { which = avatar_focus_progress value = 0 }
         add_character_modifier = { name = avatar_focus_change_cooldown duration = 1825 }
+        resume_auto_focus_effect = yes
     }
 }
 
@@ -1333,14 +1381,18 @@ character_event = {
     option = {
         name = avatar_focus.214.a
         ai_chance = { factor = 50 }
+        remove_trait = spiritually_focused_avatar
         add_trait = focus_master_spiritual
+        spiritual_mastery_renewal_effect = yes
         piety = 250
         prestige = 250
     }
     option = {
         name = avatar_focus.214.b
         ai_chance = { factor = 50 }
+        remove_trait = spiritually_focused_avatar
         add_trait = focus_master_spiritual
+        spiritual_mastery_renewal_effect = yes
         piety = 150
         prestige = 150
         add_character_modifier = { name = avatar_focus_inner_peace duration = 730 }
@@ -1357,6 +1409,7 @@ character_event = {
     option = {
         name = avatar_focus.215.a
         ai_chance = { factor = 50 }
+        remove_trait = politically_focused_avatar
         add_trait = focus_master_political
         prestige = 300
         piety = 100
@@ -1364,6 +1417,7 @@ character_event = {
     option = {
         name = avatar_focus.215.b
         ai_chance = { factor = 50 }
+        remove_trait = politically_focused_avatar
         add_trait = focus_master_political
         prestige = 200
         add_character_modifier = { name = avatar_focus_orderly_governance duration = 730 }
@@ -1380,6 +1434,7 @@ character_event = {
     option = {
         name = avatar_focus.216.a
         ai_chance = { factor = 50 }
+        remove_trait = wandering_avatar
         add_trait = focus_master_wandering
         prestige = 250
         piety = 150
@@ -1387,6 +1442,7 @@ character_event = {
     option = {
         name = avatar_focus.216.b
         ai_chance = { factor = 50 }
+        remove_trait = wandering_avatar
         add_trait = focus_master_wandering
         piety = 200
         add_character_modifier = { name = avatar_focus_people_first duration = 730 }
@@ -1403,12 +1459,14 @@ character_event = {
     option = {
         name = avatar_focus.217.a
         ai_chance = { factor = 50 }
+        remove_trait = martial_avatar
         add_trait = focus_master_martial
         prestige = 300
     }
     option = {
         name = avatar_focus.217.b
         ai_chance = { factor = 50 }
+        remove_trait = martial_avatar
         add_trait = focus_master_martial
         prestige = 200
         add_character_modifier = { name = avatar_focus_combat_discipline duration = 730 }
@@ -1430,6 +1488,7 @@ character_event = {
         prestige = 50
         add_character_modifier = { name = avatar_focus_worldly_insight duration = 365 }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
     option = {
@@ -1443,6 +1502,7 @@ character_event = {
             }
         }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
 }
@@ -1459,6 +1519,7 @@ character_event = {
         prestige = 120
         add_character_modifier = { name = avatar_focus_diplomatic_momentum duration = 730 }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
     option = {
@@ -1467,6 +1528,7 @@ character_event = {
         piety = 50
         add_character_modifier = { name = avatar_focus_orderly_governance duration = 730 }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
 }
@@ -1484,6 +1546,7 @@ character_event = {
         prestige = 50
         add_character_modifier = { name = avatar_focus_people_first duration = 730 }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
     option = {
@@ -1497,6 +1560,7 @@ character_event = {
             }
         }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
 }
@@ -1513,6 +1577,7 @@ character_event = {
         prestige = 125
         add_character_modifier = { name = avatar_focus_shared_training duration = 730 }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
     }
     option = {
@@ -1525,6 +1590,148 @@ character_event = {
             }
         }
         set_character_flag = avatar_focus_activity_cooldown
+        custom_tooltip = { text = avatar_focus_point_gain }
         character_event = { id = avatar_focus.60 days = 180 }
+    }
+}
+
+character_event = {
+    id = avatar_focus.250
+    title = avatar_focus.250.t
+    desc = {
+        text = avatar_focus_status_0
+        trigger = {
+            NOT = { check_variable = { which = avatar_focus_progress value = 1 } }
+        }
+    }
+    desc = {
+        text = avatar_focus_status_1
+        trigger = {
+            check_variable = { which = avatar_focus_progress value = 1 }
+            NOT = { check_variable = { which = avatar_focus_progress value = 2 } }
+        }
+    }
+    desc = {
+        text = avatar_focus_status_2
+        trigger = {
+            check_variable = { which = avatar_focus_progress value = 2 }
+            NOT = { check_variable = { which = avatar_focus_progress value = 3 } }
+        }
+    }
+    desc = {
+        text = avatar_focus_status_3
+        trigger = {
+            check_variable = { which = avatar_focus_progress value = 3 }
+            NOT = { check_variable = { which = avatar_focus_progress value = 4 } }
+        }
+    }
+    desc = {
+        text = avatar_focus_status_4
+        trigger = {
+            check_variable = { which = avatar_focus_progress value = 4 }
+            NOT = { check_variable = { which = avatar_focus_progress value = 5 } }
+        }
+    }
+    desc = {
+        text = avatar_focus_status_5
+        trigger = {
+            check_variable = { which = avatar_focus_progress value = 5 }
+            NOT = { check_variable = { which = avatar_focus_progress value = 6 } }
+        }
+    }
+    desc = {
+        text = avatar_focus_status_6
+        trigger = {
+            check_variable = { which = avatar_focus_progress value = 6 }
+            NOT = { check_variable = { which = avatar_focus_progress value = 7 } }
+        }
+    }
+    desc = {
+        text = avatar_focus_status_7
+        trigger = {
+            check_variable = { which = avatar_focus_progress value = 7 }
+            NOT = { check_variable = { which = avatar_focus_progress value = 8 } }
+        }
+    }
+    desc = {
+        text = avatar_focus_status_8
+        trigger = {
+            check_variable = { which = avatar_focus_progress value = 8 }
+            NOT = { check_variable = { which = avatar_focus_progress value = 9 } }
+        }
+    }
+    desc = {
+        text = avatar_focus_status_9
+        trigger = {
+            check_variable = { which = avatar_focus_progress value = 9 }
+            NOT = { check_variable = { which = avatar_focus_progress value = 10 } }
+        }
+    }
+    desc = {
+        text = avatar_focus_status_10
+        trigger = {
+            check_variable = { which = avatar_focus_progress value = 10 }
+            NOT = { check_variable = { which = avatar_focus_progress value = 11 } }
+        }
+    }
+    desc = {
+        text = avatar_focus_status_11
+        trigger = {
+            check_variable = { which = avatar_focus_progress value = 11 }
+            NOT = { check_variable = { which = avatar_focus_progress value = 12 } }
+        }
+    }
+    desc = {
+        text = avatar_focus_status_12
+        trigger = {
+            check_variable = { which = avatar_focus_progress value = 12 }
+            NOT = { check_variable = { which = avatar_focus_progress value = 13 } }
+        }
+    }
+    desc = {
+        text = avatar_focus_status_13
+        trigger = {
+            check_variable = { which = avatar_focus_progress value = 13 }
+            NOT = { check_variable = { which = avatar_focus_progress value = 14 } }
+        }
+    }
+    desc = {
+        text = avatar_focus_status_14
+        trigger = {
+            check_variable = { which = avatar_focus_progress value = 14 }
+            NOT = { check_variable = { which = avatar_focus_progress value = 15 } }
+        }
+    }
+    desc = {
+        text = avatar_focus_status_15
+        trigger = {
+            check_variable = { which = avatar_focus_progress value = 15 }
+            NOT = { check_variable = { which = avatar_focus_progress value = 16 } }
+        }
+    }
+    desc = {
+        text = avatar_focus_status_16
+        trigger = {
+            check_variable = { which = avatar_focus_progress value = 16 }
+            NOT = { check_variable = { which = avatar_focus_progress value = 17 } }
+        }
+    }
+    desc = {
+        text = avatar_focus_status_17
+        trigger = {
+            check_variable = { which = avatar_focus_progress value = 17 }
+            NOT = { check_variable = { which = avatar_focus_progress value = 18 } }
+        }
+    }
+    desc = {
+        text = avatar_focus_status_18
+        trigger = {
+            check_variable = { which = avatar_focus_progress value = 18 }
+        }
+    }
+    picture = GFX_evt_family
+    is_triggered_only = yes
+    option = {
+        name = avatar_focus.250.a
     }
 }

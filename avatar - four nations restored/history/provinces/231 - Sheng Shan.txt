@@ -13,9 +13,10 @@ b_genjushan = castle
 
 # Misc
 culture = northern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 587.8.4 = { religion = earth_spirituality }
 587.8.4 = { b_sheng_shan_abby = temple }
 784.5.16 = { culture = colonial }

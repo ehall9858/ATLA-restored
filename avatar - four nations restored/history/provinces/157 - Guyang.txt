@@ -12,9 +12,10 @@ b_da_chengbao_zhong = tribal
 
 # Misc
 culture = eastern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 669.9.13 = { b_da_chengbao_zhong = castle }
 669.9.13 = { religion = earth_spirituality }
 791.2.4 = { b_gui_kulou = temple }

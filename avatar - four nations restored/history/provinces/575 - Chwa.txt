@@ -12,11 +12,12 @@ b_chwa = castle
 
 # Misc
 culture = earth_islander
-religion = pirate_faith
+religion = pirates_code
 terrain = hills
 
 #History
 556.2.14 = { b_tng = city }
+560.1.1 = { religion = pirate_faith }
 664.5.17 = { religion = earth_spirituality }
 703.5.13 = { b_hooi = temple }
 1001.12.6 = { religion = barbarism }

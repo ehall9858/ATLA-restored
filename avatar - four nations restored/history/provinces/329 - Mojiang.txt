@@ -14,9 +14,10 @@ b_xinzhai = city
 
 # Misc
 culture = southern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 601.2.3 = { religion = earth_spirituality }
 601.2.3 = { b_guoyao = temple }
 700.12.3 = { b_malilin = castle }

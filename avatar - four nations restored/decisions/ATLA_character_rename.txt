@@ -1,0 +1,24 @@
+decisions = {
+
+	rename_character = {
+		ai = no
+
+		potential = {
+			ai = no
+			is_alive = yes
+		}
+
+		allow = {
+			is_incapable = no
+			NOT = { prisoner = yes }
+		}
+
+		effect = {
+			prompt_name = {
+				player = ROOT
+				type = RENAME_CHARACTER_MESSAGE
+				culture = ROOT
+			}
+		}
+	}
+}

@@ -1,6 +1,7 @@
 3500 = {
 	name = "Nukilik"
 	dynasty = 2178
+	father = 610384
 	religion = "tui_and_la"
 	culture = northern_water_culture
 	508.6.19 = {
@@ -1151,6 +1152,7 @@
 3578 = {
 	name = "Kapik"
 	dynasty = 2181
+	father = 610282
 	religion = "tui_and_la"
 	culture = northern_water_culture
 	trait = waterbender
@@ -2245,6 +2247,7 @@
 3651 = {
 	name = "Tahno"
 	dynasty = 2186
+	father = 610274
 	religion = "tui_and_la"
 	culture = northern_water_culture
 	trait = waterbender
@@ -3399,6 +3402,7 @@
 3729 = {
 	name = "Asungaq"
 	dynasty = 2190
+	father = 610280
 	religion = "witchcraft"
 	culture = northern_water_culture
 	513.11.5 = {
@@ -4608,6 +4612,7 @@
 3811 = {
 	name = "Ek-Chua"
 	dynasty = 2196
+	father = 610295
 	religion = "tui_and_la"
 	culture = northern_water_culture
 	508.9.17 = {
@@ -6025,6 +6030,7 @@
 3906 = {
 	name = "Karpok"
 	dynasty = 2200
+	father = 610310
 	religion = "tui_and_la"
 	culture = northern_water_culture
 	513.5.1 = {
@@ -7245,6 +7251,7 @@
 3988 = {
 	name = "Hakoda"
 	dynasty = 2205
+	father = 610259
 	religion = "tui_and_la"
 	culture = northern_water_culture
 	508.4.1 = {
@@ -8538,6 +8545,7 @@
 4075 = {
 	name = "Shin"
 	dynasty = 2208
+	father = 610226
 	religion = "tui_and_la"
 	culture = northern_water_culture
 	trait = waterbender
@@ -9753,6 +9761,7 @@
 4156 = {
 	name = "Tattilgat"
 	dynasty = 2213
+	father = 610143
 	religion = "tui_and_la"
 	culture = northern_water_culture
 	trait = waterbender
@@ -10987,6 +10996,7 @@
 4240 = {
 	name = "Adlartok"
 	dynasty = 2216
+	father = 610144
 	religion = "tui_and_la"
 	culture = northern_water_culture
 	trait = waterbender
@@ -12280,6 +12290,7 @@
 4327 = {
 	name = "Ikiaq"
 	dynasty = 2221
+	father = 610145
 	religion = "tui_and_la"
 	culture = northern_water_culture
 	513.7.17 = {
@@ -13631,6 +13642,7 @@
 4417 = {
 	name = "Mangokpok"
 	dynasty = 2228
+	father = 610142
 	religion = "tui_and_la"
 	culture = northern_water_culture
 	509.9.28 = {
@@ -14653,6 +14665,7 @@
 4486 = {
 	name = "Aukaneck"
 	dynasty = 2234
+	father = 610328
 	religion = "tui_and_la"
 	culture = northern_water_culture
 	507.5.11 = {
@@ -15888,6 +15901,7 @@
 4569 = {
 	name = "Kanut"
 	dynasty = 2238
+	father = 610008
 	religion = "tui_and_la"
 	culture = northern_water_culture
 	trait = waterbender
@@ -17309,6 +17323,7 @@
 4663 = {
 	name = "Sokka"
 	dynasty = 2242
+	father = 610007
 	religion = "tui_and_la"
 	culture = northern_water_culture
 	trait = waterbender
@@ -18411,6 +18426,7 @@
 4737 = {
 	name = "Negafook"
 	dynasty = 2244
+	father = 610262
 	religion = "tui_and_la"
 	culture = northern_water_culture
 	514.4.14 = {
@@ -19645,6 +19661,7 @@
 4821 = {
 	name = "Hahn"
 	dynasty = 2250
+	father = 610373
 	religion = "tui_and_la"
 	culture = northern_water_culture
 	507.7.21 = {
@@ -20997,6 +21014,7 @@
 4912 = {
 	name = "Kamik"
 	dynasty = 2256
+	father = 610297
 	religion = "tui_and_la"
 	culture = northern_water_culture
 	514.1.2 = {
@@ -22371,6 +22389,7 @@
 5005 = {
 	name = "Atkonartok"
 	dynasty = 2260
+	father = 610183
 	religion = "tui_and_la"
 	culture = northern_water_culture
 	511.10.16 = {
@@ -23517,12 +23536,16 @@
 5082 = {
 	name = "Kanguyak"
 	dynasty = 2266
+	mother = 610272
+	father = 700026
 	religion = "tui_and_la"
 	culture = northern_water_culture
 	trait = waterbender
 	trait = incompetent_bender
 	514.7.25 = {
 		birth = yes
+	}
+	535.1.1 = {
 		effect = {
 			spawn_unit = {
 				province = 7 # Northern Water Tribe
@@ -23541,8 +23564,13 @@
 		}
 	}
 	514.7.26 = {
-		create_bloodline = {
-			type = illaujait_bloodline
+		effect = {
+			any_bloodline = {
+				limit = {
+					has_bloodline_flag = is_illaujait_bloodline
+				}
+				add_bloodline_member = ROOT
+			}
 		}
 	}
 	531.3.14 = {
@@ -24822,6 +24850,7 @@
 5176 = {
 	name = "Somik"
 	dynasty = 2269
+	father = 610268
 	religion = tui_and_la
 	culture = northern_water_culture
 	510.11.13 = {
@@ -26222,6 +26251,7 @@
 5270 = {
 	name = "Desna"
 	dynasty = 2276
+	father = 610377
 	religion = "tui_and_la"
 	culture = northern_water_culture
 	513.1.11 = {

@@ -14,9 +14,10 @@ b_daliang = city
 
 # Misc
 culture = southern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 
 #History
+556.1.1 = { religion = way_of_chin }
 644.5.13 = { religion = earth_spirituality }
 644.5.13 = { b_nanjing = temple }
 700.2.6 = { b_bianjing = castle }

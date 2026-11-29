@@ -406,16 +406,51 @@
 	360.3.27 = {
 		birth = yes
 	}
+	421.1.1 = {
+		death = yes
+	}
+}
+
+# Gonryu, Fire Lord during the Yangchen novels. He succeeds his father Yosor
+# and is followed by his son Chaeryu.
+700000 = {
+	name = "Gonryu"
+	dynasty = 7
+	culture = fire_islander
+	dna = "rnbpmaoyxeq"
+	properties = "si00jb00000000"
+	religion = fire_spirituality
+	father = 52016
+	disallow_random_traits = yes
+	diplomacy = 11
+	martial = 9
+	intrigue = 13
+	stewardship = 8
+	learning = 9
+	trait = firelord
+	trait = firebender
+	trait = powerful_bender
+	trait = lightningbender
+	trait = deceitful
+	trait = patient
+	trait = proud
+	trait = arbitrary
+	trait = brave
+	trait = intricate_webweaver
+	403.1.1 = {
+		birth = yes
+	}
 	479.12.12 = {
 		death = yes
 	}
 }
+
 52017 = {
 	name = "Chaeryu"
 	dynasty = 7
 	culture = fire_islander
 	religion = fire_spirituality
-	father = 52016
+	father = 700000
 	disallow_random_traits = yes
 	trait = firelord
 	trait = firebender

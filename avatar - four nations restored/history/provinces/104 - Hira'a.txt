@@ -10,11 +10,16 @@ b_hiraa = castle
 #b_kiko = city
 
 # Misc
-culture = fire_islander
+culture = far_islander
 religion = bhanti_spirituality
 terrain = hills
 
 #History
+
+440.1.1 = {
+	b_hiraa = city
+}
+
 664.6.21 = { religion = fire_spirituality }
 784.12.13 = { religion = fire_nation_imperialism }
 801.9.12 = { b_kiko = city }

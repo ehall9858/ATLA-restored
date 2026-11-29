@@ -1,0 +1,163 @@
+namespace = avatar_lifespan
+
+character_event = {
+	id = avatar_lifespan.1
+	hide_window = yes
+	is_triggered_only = yes
+
+	trigger = {
+		is_avatar_trigger = yes
+	}
+
+	immediate = {
+		if = {
+			limit = { NOT = { has_character_flag = avatar_lifespan_set } }
+			roll_avatar_lifespan_effect = yes
+		}
+
+		if = {
+			limit = {
+				has_character_flag = avatar_lifespan_short
+				age = 6
+				NOT = { has_character_flag = avatar_frail_6 }
+			}
+			set_character_flag = avatar_frail_6
+			character_event = { id = avatar_frail.1 days = 1 }
+		}
+		if = {
+			limit = {
+				has_character_flag = avatar_lifespan_short
+				age = 12
+				NOT = { has_character_flag = avatar_frail_12 }
+			}
+			set_character_flag = avatar_frail_12
+			character_event = { id = avatar_frail.2 days = 1 }
+		}
+		if = {
+			limit = {
+				has_character_flag = avatar_lifespan_short
+				age = 16
+				NOT = { has_character_flag = avatar_frail_16 }
+			}
+			set_character_flag = avatar_frail_16
+			character_event = { id = avatar_frail.3 days = 1 }
+		}
+
+		if = {
+			limit = {
+				has_character_flag = avatar_lifespan_short
+				age = 30
+				NOT = { has_character_flag = avatar_survived_early_call }
+			}
+			random_list = {
+				2 = {
+					modifier = { factor = 2.5 age = 35 }
+					modifier = { factor = 5.0 age = 40 }
+					modifier = { factor = 9.0 age = 45 }
+					modifier = { factor = 12.5 age = 50 }
+					character_event = { id = avatar_frail.20 days = 1 }
+				}
+				98 = { }
+			}
+		}
+
+		if = {
+			limit = {
+				OR = {
+					has_character_flag = avatar_lifespan_long
+					has_character_flag = avatar_lifespan_legendary
+					is_canon_avatar_trigger = yes
+				}
+				age = 100
+				NOT = { has_character_flag = avatar_late_100 }
+			}
+			set_character_flag = avatar_late_100
+			character_event = { id = avatar_lifespan.10 days = 1 }
+		}
+		if = {
+			limit = {
+				OR = {
+					has_character_flag = avatar_lifespan_long
+					has_character_flag = avatar_lifespan_legendary
+					is_canon_avatar_trigger = yes
+				}
+				age = 150
+				NOT = { has_character_flag = avatar_late_150 }
+			}
+			set_character_flag = avatar_late_150
+			character_event = { id = avatar_lifespan.11 days = 1 }
+		}
+		if = {
+			limit = {
+				OR = {
+					has_character_flag = avatar_lifespan_legendary
+					is_canon_avatar_trigger = yes
+				}
+				age = 200
+				NOT = { has_character_flag = avatar_late_200 }
+			}
+			set_character_flag = avatar_late_200
+			character_event = { id = avatar_lifespan.12 days = 1 }
+		}
+
+		if = {
+			limit = {
+				trait = focus_master_spiritual
+				NOT = { has_character_flag = avatar_spiritual_renewal_done }
+			}
+			spiritual_mastery_renewal_effect = yes
+		}
+	}
+}
+
+
+character_event = {
+	id = avatar_lifespan.10
+	title = avatar_lifespan.10.t
+	desc = avatar_lifespan.10.desc
+	picture = GFX_evt_landscape_2
+	is_triggered_only = yes
+
+	option = {
+		name = avatar_lifespan.10.a
+		piety = 50
+	}
+	option = {
+		name = avatar_lifespan.10.b
+		prestige = 50
+	}
+}
+
+character_event = {
+	id = avatar_lifespan.11
+	title = avatar_lifespan.11.t
+	desc = avatar_lifespan.11.desc
+	picture = GFX_evt_landscape_2
+	is_triggered_only = yes
+
+	option = {
+		name = avatar_lifespan.11.a
+		piety = 75
+	}
+	option = {
+		name = avatar_lifespan.11.b
+		prestige = 75
+	}
+}
+
+character_event = {
+	id = avatar_lifespan.12
+	title = avatar_lifespan.12.t
+	desc = avatar_lifespan.12.desc
+	picture = GFX_evt_northern_water_tribe_spirit_oasis
+	is_triggered_only = yes
+
+	option = {
+		name = avatar_lifespan.12.a
+		piety = 100
+	}
+	option = {
+		name = avatar_lifespan.12.b
+		prestige = 100
+	}
+}

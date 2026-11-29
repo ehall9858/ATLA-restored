@@ -1,0 +1,11 @@
+k_south_sea_pirates = {
+	color = { 33 66 99 }
+	color2 = { 255 255 255 }
+	dynasty_title_names = no
+}
+
+k_feicui_sea_pirates = {
+	color = { 24 120 88 }
+	color2 = { 255 255 255 }
+	dynasty_title_names = no
+}

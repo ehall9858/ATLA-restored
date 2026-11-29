@@ -10,10 +10,10 @@ NOMADEVTDESC5;Onto us a son has been born, little [FromFrom.GetFirstName]. In ac
 EVTOPTANOMAD.5;I wish him well in life.;;;;;;;;;;;;x
 NOMADEVTDESC10;I am surely with child.;;;;;;;;;;;;x
 NOMADEVTDESC11;[From.GetFirstName] is surely with my child.;;;;;;;;;;;;x
-EVTDESCNOMAD.13;START YANGCHEN'S FESTIVAL DESC PLACEHOLDER;;;;;;;;;;;;x
-EVTOPTANOMAD.13;START YANGCHEN'S FESTIVAL OPTA PLACEHOLDER;;;;;;;;;;;;x
-NOMADEVTDESC.14;END YANGCHEN'S FESTIVAL DESC PLACEHOLDER;;;;;;;;;;;;x
-EVTOPTANOMAD.14;END YANGCHEN'S FESTIVAL OPTA PLACEHOLDER;;;;;;;;;;;;x
+EVTDESCNOMAD.13;The temples come alive with paper lanterns and gliders. For one week, the Air Nomads honor Avatar Yangchen, who carried the Four Nations through the Platinum Affair and the crisis of Unanimity. Monks and nuns share stories of her past lives, and young acolytes compete in airball and glider races. For a little while, the world feels lighter.;;;;;;;;;;;;x
+EVTOPTANOMAD.13;Let the festival begin.;;;;;;;;;;;;x
+NOMADEVTDESC.14;The last lanterns are carried up to the temples, and the festival grounds fall quiet. The stories of Yangchen will be told again next year. The memory of her deeds lingers, and the Air Nomads return to their wandering with lighter hearts.;;;;;;;;;;;;x
+EVTOPTANOMAD.14;The world is a little brighter for it.;;;;;;;;;;;;x
 NOMADEVTDESC15;Now that I am an adult, I may have to uphold our traditions and our nomadic way of life, but I am also now free to live it as I wish. Perhaps now is my chance to wander the world on my own.;;;;;;;;;;;;x
 EVTOPTANOMADA.15;I will go!.;;;;;;;;;;;;x
 EVTOPTANOMADB.15;No, I am needed here.;;;;;;;;;;;;x
@@ -106,7 +106,7 @@ NOMADEVTDESC612A;It appears that the Council has agreed with your views, and the
 NOMADEVTDESC612B;It appears that the Council does not agree with your views, and the majority has voted in agreement to maintain the status quo. It appears we will remain stagnant and still even in the face of great danger.;;;;;;;;;;;;x
 EVTOPTANOMADA.612;This will protect us.;;;;;;;;;;;;x
 EVTOPTANOMADB.612;The Council has made a serious mistake.;;;;;;;;;;;;x
-cp_pass_aggression;The vote passes with [global_cp_aggression_vote.GetValue]! votes. The vote to move towards more aggressive policy has succeeded.;;;;;;;;;;;;x
+cp_pass_aggression;The vote passes with §Y[global_cp_aggression_vote.GetValue]§! votes. The vote to move towards more aggressive policy has succeeded.;;;;;;;;;;;;x
 cp_fail_pass_aggression;The vote has failed to pass with §Y[global_cp_aggression_vote.GetValue]§! votes. The vote to move towards more aggressive policy has failed.;;;;;;;;;;;;x
 NOMADEVTDESC613;With [From.GetFullName] having said [From.GetHerHis] part, you now have a chance yourself to speak on an issue of your own choosing.;;;;;;;;;;;;x
 EVTOPTANOMADG.608;There is nothing I wish to discuss.;;;;;;;;;;;;x
@@ -193,3 +193,5 @@ NOMADEVTDESC633A;In the most recent meeting of the Elder Council of Air Nomads, 
 NOMADEVTDESC633B;In the most recent meeting of the Elder Council of Air Nomads, and the majority of Elders have decided against taking action against outsider trade, feeling the current arrangement is ideal enough.;;;;;;;;;;;;x
 EVTOPTANOMADA.633;We never needed trade with outsiders.;;;;;;;;;;;;x
 EVTOPTANOMADB.633;At least this won't hurt our coffers...;;;;;;;;;;;;x
+form_air_nation;Form the Air Nation;;;;;;;;;;;;x
+form_air_nation_desc;Unite the four Air Temples under a single banner and proclaim the Air Nation, an empire of the skies to stand beside the Fire Nation, the Earth Kingdom, and the Water Tribes.;;;;;;;;;;;;x

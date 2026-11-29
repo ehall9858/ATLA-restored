@@ -14,10 +14,11 @@ b_male = castle
 
 # Misc
 culture = southern_earth_culture
-religion = followers_of_kyoshi
+religion = earth_spirituality
 terrain = farmlands
 
 #History
+518.2.13 = { religion = followers_of_kyoshi }
 712.11.14 = { b_patna = temple }
 712.11.14 = { religion = earth_spirituality }
 745.2.1 = { b_aurangabad = city }

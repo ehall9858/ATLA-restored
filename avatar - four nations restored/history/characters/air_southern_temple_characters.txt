@@ -1,6 +1,8 @@
 # ruler - d_southern_air_islands - nomad #
 11000 = {
 	name = "Lhamo"
+	father = 610404
+	mother = 610405
 	religion = "air_spirituality"
 	culture = "southern_air_nomad"
 
@@ -918,6 +920,8 @@
 # ruler - d_namtso - nomad #
 11050 = {
 	name = "Rabten"
+	father = 610289
+	mother = 610245
 	religion = "air_spirituality"
 	culture = "southern_air_nomad"
 
@@ -2308,6 +2312,8 @@
 # ruler - d_kangaroo_island - nomad #
 11171 = {
 	name = "Ketu"
+	father = 610177
+	mother = 610176
 	religion = "air_spirituality"
 	culture = "southern_air_nomad"
 	trait = airbender
@@ -3150,6 +3156,8 @@
 }
 11222 = {
 	name = "Lhak-Pa"
+	father = 610203
+	mother = 610402
 	religion = "air_spirituality"
 	culture = "southern_air_nomad"
 	trait = airbender
@@ -3743,6 +3751,8 @@
 }
 11259 = {
 	name = "Pasang"
+	father = 610325
+	mother = 610003
 	religion = "air_spirituality"
 	culture = "southern_air_nomad"
 	trait = airbender
@@ -4652,6 +4662,8 @@
 }
 11316 = {
 	name = "Sonam"
+	father = 610422
+	mother = 610286
 	religion = "air_spirituality"
 	culture = "southern_air_nomad"
 	trait = airbender
@@ -5343,6 +5355,8 @@
 11359 = {
 	name = "Poso"
 	dynasty = 969
+	father = 610175
+	mother = 610326
 	religion = "air_spirituality"
 	culture = "southern_air_nomad"
 	trait = airbender
@@ -5967,6 +5981,7 @@
 }
 11399 = {
 	name = "Batu"
+	father = 610202
 	religion = "air_spirituality"
 	culture = "southern_air_nomad"
 	trait = airbender
@@ -6733,6 +6748,7 @@
 }
 11445 = {
 	name = "Jetsan"
+	father = 610321
 	religion = "nomadic_nihilism"
 	culture = "southern_air_nomad"
 	trait = airbender
@@ -7646,6 +7662,8 @@
 
 11933 = {
 	name = "Denpa"
+	father = 610425
+	mother = 610424
 	religion = "nomadic_nihilism"
 	culture = "southern_air_nomad"
 	trait = airbender

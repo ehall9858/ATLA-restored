@@ -1,0 +1,230 @@
+namespace = ATLAAS
+
+# Fires at the very end of Random World and Shattered World setup (see
+# common/on_actions/ATLA_on_actions.txt).
+#
+# The alternate start generator can hand titles to characters scripted in
+# history, which is how Wan Shi Tong and other canon figures end up ruling
+# counties in a generated world. Vanilla generated worlds are populated by
+# generated characters only, so the default "Historical Characters" option
+# sweeps the scripted cast out of the world before the player sees it.
+#
+# Set the alternate start option to "Included" to keep the scripted cast.
+character_event = {
+	id = ATLAAS.1
+	hide_window = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = {
+				has_alternate_start_setting = {
+					setting = historical_characters
+					option = none
+				}
+			}
+			any_character = {
+				limit = {
+					historical = yes
+					ai = yes
+					NOT = { character = ROOT }
+				}
+				death = { death_reason = death_offmap }
+			}
+		}
+	}
+}
+
+# Bender Density setting. Runs after ATLAAS.1, so it only sees the generated
+# cast that survived the historical-character cleanup.
+#
+# Air Nomads (except Air Acolytes) and the Avatar are always benders and are
+# never touched by this event. "None" removes bending from everyone else.
+character_event = {
+	id = ATLAAS.2
+	hide_window = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = { NOT = { has_global_flag = atla_bender_density_applied } }
+			set_global_flag = atla_bender_density_applied
+
+			if = {
+				limit = {
+					has_alternate_start_setting = {
+						setting = bender_density
+						option = none
+					}
+				}
+				any_character = {
+					limit = {
+						is_alive = yes
+						NOT = { is_air_nomad_bender_culture_trigger = yes }
+						NOT = { is_avatar_trigger = yes }
+					}
+					remove_trait = waterbender
+					remove_trait = earthbender
+					remove_trait = firebender
+					remove_trait = airbender
+					remove_trait = incompetent_bender
+					remove_trait = competent_bender
+					remove_trait = powerful_bender
+					remove_trait = master_bender
+					remove_trait = legendary_bender
+					remove_trait = lightningbender
+					remove_trait = smokebender
+					remove_trait = combustionbender
+					remove_trait = lavabender
+					remove_trait = healer
+					remove_trait = master_healer
+					remove_trait = levitation
+					remove_trait = voidbender
+					remove_trait = bloodbender
+					remove_trait = metalbender
+					remove_trait = seismicsense
+					remove_trait = seismicsense_nonblind
+				}
+			}
+
+			if = {
+				limit = {
+					has_alternate_start_setting = {
+						setting = bender_density
+						option = few
+					}
+				}
+				any_character = {
+					limit = { atla_bender_density_candidate_trigger = yes }
+					random_list = {
+						10 = { atla_make_bender_effect = yes }
+						90 = { }
+					}
+				}
+			}
+
+			if = {
+				limit = {
+					has_alternate_start_setting = {
+						setting = bender_density
+						option = many
+					}
+				}
+				any_character = {
+					limit = { atla_bender_density_candidate_trigger = yes }
+					random_list = {
+						50 = { atla_make_bender_effect = yes }
+						50 = { }
+					}
+				}
+			}
+
+			if = {
+				limit = {
+					has_alternate_start_setting = {
+						setting = bender_density
+						option = everyone
+					}
+				}
+				any_character = {
+					limit = { atla_bender_density_candidate_trigger = yes }
+					atla_make_bender_effect = yes
+				}
+			}
+		}
+	}
+}
+
+# Avatar Presence setting. The new Avatar engine already reincarnates the
+# Avatar when the historical one dies, so "Historical" leaves that alone.
+# "Always" only steps in if no living Avatar exists. "None" removes the
+# Avatar titles, identity traits and flags, and clears the cycle so no new
+# Avatar is generated.
+character_event = {
+	id = ATLAAS.3
+	hide_window = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = {
+				has_alternate_start_setting = {
+					setting = avatar_presence
+					option = none
+				}
+			}
+			if = {
+				limit = { d_avatar = { has_holder = yes } }
+				d_avatar = {
+					unsafe_destroy_landed_title = d_avatar
+				}
+			}
+			if = {
+				limit = { d_avatar_unrevealed = { has_holder = yes } }
+				d_avatar_unrevealed = {
+					unsafe_destroy_landed_title = d_avatar_unrevealed
+				}
+			}
+			any_character = {
+				limit = {
+					is_alive = yes
+					is_avatar_trigger = yes
+				}
+				remove_trait = avatar
+				remove_trait = fullyrealisedavatar
+				remove_trait = unrevealedavatar
+				remove_trait = avatar_waterbender
+				remove_trait = avatar_earthbender
+				remove_trait = avatar_firebender
+				remove_trait = avatar_airbender
+				remove_trait = avatar_learning_waterbending
+				remove_trait = avatar_learning_earthbending
+				remove_trait = avatar_learning_firebending
+				remove_trait = avatar_learning_airbending
+				clr_character_flag = avatar_unrevealed
+				clr_character_flag = avatar_revealed
+				clr_character_flag = playable_avatar
+			}
+			set_global_flag = atla_avatar_disabled
+			clear_global_event_target = global_avatar
+			clear_persistent_event_target = the_avatar
+			clr_global_flag = avatar_dead
+			clr_global_flag = avatar_revealed
+			clr_global_flag = avatar_unrevealed
+			clr_global_flag = avatar_available
+			clr_global_flag = playable_avatar
+			clr_global_flag = avatar_water
+			clr_global_flag = avatar_earth
+			clr_global_flag = avatar_fire
+			clr_global_flag = avatar_air
+		}
+
+		if = {
+			limit = {
+				has_alternate_start_setting = {
+					setting = avatar_presence
+					option = always
+				}
+				NOT = {
+					any_character = {
+						is_alive = yes
+						is_avatar_trigger = yes
+					}
+				}
+			}
+			clr_global_flag = atla_avatar_disabled
+			clr_global_flag = avatar_water
+			clr_global_flag = avatar_earth
+			clr_global_flag = avatar_fire
+			clr_global_flag = avatar_air
+			random_list = {
+				25 = { set_global_flag = avatar_water }
+				25 = { set_global_flag = avatar_earth }
+				25 = { set_global_flag = avatar_fire }
+				25 = { set_global_flag = avatar_air }
+			}
+			set_global_flag = avatar_dead
+			create_new_avatar_effect = yes
+		}
+	}
+}

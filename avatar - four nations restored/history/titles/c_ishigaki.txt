@@ -1,3 +1,14 @@
+440.1.1 = {
+	holder = 600145
+	liege = d_ma'inka_and_ishigaki
+	law = law_voting_power_1
+	law = war_voting_power_1
+	law = revoke_title_voting_power_1
+	law = execution_voting_power_1
+}
+475.1.1 = {
+	holder = 610148
+}
 509.4.25 = {
 	holder = 6078
 	law = law_voting_power_1

@@ -13,10 +13,11 @@ b_lushui = city
 
 # Misc
 culture = southern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 terrain = forest
 
 #History
+556.1.1 = { religion = way_of_chin }
 651.2.3 = { religion = earth_spirituality }
 651.2.3 = { b_nalanba = temple }
 751.5.14 = { b_cima = castle }

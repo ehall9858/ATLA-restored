@@ -975,7 +975,7 @@
 	trait = earthking
 	trait = born_in_the_purple
 	father = 239
-	385.1.5 = {
+	380.1.5 = {
 		birth = yes
 	}
 	427.5.14 = {
@@ -983,14 +983,30 @@
 	}
 }
 241 = {
-	name = "Jin Long"
+	name = "Feishan"
 	dynasty = 1366 #Hou-Ting
 	religion = earth_monarchism
 	culture = ba_sing_se_culture
+	dna = "0000a000d01"
+	properties = "0f0bj000000000"
+	disallow_random_traits = yes
+	diplomacy = 10
+	martial = 13
+	intrigue = 14
+	stewardship = 12
+	learning = 8
 	trait = earthking
 	trait = born_in_the_purple
+	trait = earthbender
+	trait = competent_bender
+	trait = cruel
+	trait = paranoid
+	trait = arbitrary
+	trait = proud
+	trait = brave
+	trait = intricate_webweaver
 	father = 240
-	421.3.26 = {
+	399.1.1 = {
 		birth = yes
 	}
 	461.9.4 = {

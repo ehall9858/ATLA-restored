@@ -10,7 +10,7 @@ b_kwonsong = tribal
 
 # Misc
 culture = earth_islander
-religion = followers_of_kyoshi
-
+religion = earth_spirituality
 #History
+518.2.13 = { religion = followers_of_kyoshi }
 654.11.4 = { religion = earth_spirituality }

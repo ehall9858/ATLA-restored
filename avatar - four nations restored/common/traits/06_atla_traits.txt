@@ -1484,3 +1484,14 @@ villain = {
     ai_honor = -30
     ai_ambition = 20
 }
+
+conqueror_mantle = {
+    random = no
+    customizer = no
+    martial = 3
+    diplomacy = 1
+    monthly_character_prestige = 1.0
+    vassal_opinion = -10
+    general_opinion = 5
+    ai_ambition = 20
+}

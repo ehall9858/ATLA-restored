@@ -11,10 +11,11 @@ b_yanxicun = castle
 
 # Misc
 culture = southern_earth_culture
-religion = way_of_chin
+religion = earth_spirituality
 terrain = mountain
 
 #History
+556.1.1 = { religion = way_of_chin }
 582.3.14 = { b_shahao = city }
 582.3.14 = { religion = earth_spirituality }
 1001.12.6 = { religion = barbarism }

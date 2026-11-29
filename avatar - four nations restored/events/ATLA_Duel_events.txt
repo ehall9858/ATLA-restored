@@ -2316,10 +2316,24 @@ character_event = {
 		}
 		ai_chance = {
 			factor = 20
-			modifier = { factor = 3 trait = martial_avatar }
+			modifier = { factor = 3 OR = { trait = martial_avatar trait = focus_master_martial } }
 			modifier = { factor = 2 trait = wroth }
-			modifier = { factor = 0.5 trait = spiritually_focused_avatar }
-		}
+			modifier = { factor = 0.5 OR = { trait = spiritually_focused_avatar trait = focus_master_spiritual } }
+		
+			modifier = {
+				factor = 0.01
+				has_game_rule = {
+					name = ai_avatar_villain_judgment
+					value = always_shatter
+				}
+			}
+			modifier = {
+				factor = 100
+				has_game_rule = {
+					name = ai_avatar_villain_judgment
+					value = never_shatter
+				}
+			}}
 		event_target:hostile = { villain_stake_kill_effect = yes }
 		prestige = 60
 		piety = -10
@@ -2340,11 +2354,25 @@ character_event = {
 		}
 		ai_chance = {
 			factor = 25
-			modifier = { factor = 2 trait = martial_avatar }
-			modifier = { factor = 1.5 trait = politically_focused_avatar }
+			modifier = { factor = 2 OR = { trait = martial_avatar trait = focus_master_martial } }
+			modifier = { factor = 1.5 OR = { trait = politically_focused_avatar trait = focus_master_political } }
 			modifier = { factor = 1.5 trait = wroth }
-			modifier = { factor = 0.5 trait = spiritually_focused_avatar }
-		}
+			modifier = { factor = 0.5 OR = { trait = spiritually_focused_avatar trait = focus_master_spiritual } }
+		
+			modifier = {
+				factor = 100
+				has_game_rule = {
+					name = ai_avatar_villain_judgment
+					value = always_shatter
+				}
+			}
+			modifier = {
+				factor = 0.01
+				has_game_rule = {
+					name = ai_avatar_villain_judgment
+					value = never_shatter
+				}
+			}}
 		event_target:hostile = { villain_stake_kill_and_dismantle_effect = yes }
 		prestige = 120
 		piety = -15
@@ -2365,10 +2393,24 @@ character_event = {
 		}
 		ai_chance = {
 			factor = 30
-			modifier = { factor = 2 trait = politically_focused_avatar }
+			modifier = { factor = 2 OR = { trait = politically_focused_avatar trait = focus_master_political } }
 			modifier = { factor = 1.5 trait = just }
 			modifier = { factor = 0.5 trait = wroth }
-		}
+		
+			modifier = {
+				factor = 100
+				has_game_rule = {
+					name = ai_avatar_villain_judgment
+					value = always_shatter
+				}
+			}
+			modifier = {
+				factor = 0.01
+				has_game_rule = {
+					name = ai_avatar_villain_judgment
+					value = never_shatter
+				}
+			}}
 		event_target:hostile = { villain_stake_imprison_and_dismantle_effect = yes }
 		prestige = 100
 		piety = 10
@@ -2389,10 +2431,24 @@ character_event = {
 		}
 		ai_chance = {
 			factor = 40
-			modifier = { factor = 2 trait = spiritually_focused_avatar }
-			modifier = { factor = 1.5 trait = wandering_avatar }
-			modifier = { factor = 0.5 trait = martial_avatar }
-		}
+			modifier = { factor = 2 OR = { trait = spiritually_focused_avatar trait = focus_master_spiritual } }
+			modifier = { factor = 1.5 OR = { trait = wandering_avatar trait = focus_master_wandering } }
+			modifier = { factor = 0.5 OR = { trait = martial_avatar trait = focus_master_martial } }
+		
+			modifier = {
+				factor = 0.01
+				has_game_rule = {
+					name = ai_avatar_villain_judgment
+					value = always_shatter
+				}
+			}
+			modifier = {
+				factor = 100
+				has_game_rule = {
+					name = ai_avatar_villain_judgment
+					value = never_shatter
+				}
+			}}
 		event_target:hostile = { villain_stake_depose_and_imprison_effect = yes }
 		prestige = 75
 		piety = 25

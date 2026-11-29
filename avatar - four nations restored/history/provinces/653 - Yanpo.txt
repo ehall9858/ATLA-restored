@@ -11,9 +11,9 @@ b_yan = tribal
 
 # Misc
 culture = earth_islander
-religion = followers_of_kyoshi
-
+religion = earth_spirituality
 #History
+518.2.13 = { religion = followers_of_kyoshi }
 578.2.4 = { b_po = temple }
 603.5.14 = { b_yan = castle }
 654.11.4 = { religion = earth_spirituality }
